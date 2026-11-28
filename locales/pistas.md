@@ -139,3 +139,9 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Belisario Frías (San Miguelito): un minisúper vende solo el local, «no el negocio ni aviso de operación». Preguntar si el dueño lo alquilaría. No salió el enlace del aviso; buscar en inmopanama.com/locales-san-miguelito o bienesonline.com.pa.
 - Supermercados cerrados fuera de zona: en vía Porras (San Francisco) alquilan un local de 1,860 m² a US$5,600 que «estaba ocupado como supermercado». En Carrasquilla hay otro inmueble de 1,860.52 m² «acondicionado para operar como supermercado». Son muy grandes, pero sirven como señal del mercado.
 - Antes de llamar, confirmar en el A de Plaza Premier (Encuentra24 32691244) si el «primer piso» del aviso es planta baja. En el A de 340 m² (33141622), confirmar que es un local comercial y no una galera.
+
+## Oeste (corrida del 28 nov, ángulo «para supermercado»)
+
+- Centro Comercial Vacamonte: sigue sin confirmarse que se construyó ni quién usa el local de minisúper de 376 m². El estudio de 2019 (documentoesia 5920) lo promueve una persona natural, no una sociedad. Hay otro estudio de una «Plaza Vacamonte» de Plaza Comercial Vacamonte, S.A. (documentoesia 20678, 89247 u 86915); no se sabe si es el mismo proyecto. Lo siguiente es ir a verlo en el recorrido.
+- El Trapichito (corregimiento Herrera, La Chorrera): entraron cuatro anuncios. Son dos locales de 320 y 400 m² en Plaza Trapichito (Inmopanama), la plaza de 10 locales de Rent-A-House (PA 24-5587 a 24-5590) y Bienes Online LOA69199, «ideal para supermercado». Puede que sean la misma plaza: confirmarlo en una sola llamada. Pesa en contra el futuro Súper Carnes de la calle El Trapichito (estudio ambiental ya anotado): averiguar si abrió.
+- Avenida Libertador (La Chorrera): ahí están Plaza La Onda, El Fuerte, el aviso de Anuncio Gangas «350 con depósito» y el posible antiguo Justo & Bueno «El Libertador» (Waze, no confirmado). Conviene recorrer el corredor.
