@@ -152,3 +152,13 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - CAT Realty, 304 m², US$5,550, 6 estacionamientos: Mitula lo pone en «Sector 4, Tocumen», pero la ficha de CAT Realty en Compreoalquile lo ubica en Obarrio. No se cargó para no meter un A fuera de zona; una llamada a CAT Realty lo aclara.
 - Plaza Canaima (Felipillo): hay un local de 140 m² en planta baja en alquiler (Inmopanama P22469) y uno de esquina de 280 m² en venta. En una sola llamada, preguntar si hay locales contiguos o si alquilarían el de 280 m².
 - Ningún anuncio del Este dice «para supermercado» ni «cuarto frío». Lo único con cuarto frío son galeras de más de 4,700 m² en Juan Díaz.
+
+## Norte y San Miguelito (corrida del 29 nov, ángulo administradoras de plazas)
+
+- Villa Lucre Mall (Encuentra24 31382153, B): un resumen da «Local #10 – 342 m²» a US$12/m² más US$1.75/m² de mantenimiento, con 447 estacionamientos. Serían ~US$4,104 al mes más ~US$599 de mantenimiento, pero no se sabe de qué página sale el dato. Confirmar con Ventaviv (ventaviv.com, proyecto villa-lucre-mall, US$13/m² en planta baja) o con la administración del mall: vigencia, planta y si el mall ya tiene supermercado.
+- Ampliación del Centro Comercial Villa Zaita (Transístmica): la promotora es Inmobiliaria Zaita, S.A., tel. 310-0555, según el estudio ambiental sin fecha, probablemente documentoesia 66662. Preguntar si tiene o tendrá locales de 220–400 m². Puede ser la misma «Plaza Zaita» anotada arriba.
+- «Plaza Zaita» en Las Cumbres: hay un estudio ambiental de una modificación, promovida por Inversiones Milla 8.5, S.A. (documentoesia 56607). El tel. 391-2838 puede ser de la promotora o de la consultora.
+- El local de 170 m² «frente al Metro» (Encuentra24 33141590, D) es casi seguro la mitad del A de 340 m² (33141622): tiene la misma tarifa de US$1.50/m². En esa llamada, preguntar si siguen libres los dos.
+- El aviso Encuentra24 31874395 (San Miguelito, vía principal) es probablemente una publicación anterior del A 32116919 (Paraíso, esquinero, 300 m²): basta una llamada.
+- Plaza Conquistador: Servmor Realty la ubica sobre la Av. Domingo Díaz (Juan Díaz). Ahí vende un local de 1,038 m².
+- No se encontraron páginas oficiales de administración de Plaza La Villa, Plaza Milla 8, Plaza Premier, Golf Park Plaza ni Los Andes Mall.
