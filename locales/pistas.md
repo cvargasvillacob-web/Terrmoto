@@ -162,3 +162,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - El aviso Encuentra24 31874395 (San Miguelito, vía principal) es probablemente una publicación anterior del A 32116919 (Paraíso, esquinero, 300 m²): basta una llamada.
 - Plaza Conquistador: Servmor Realty la ubica sobre la Av. Domingo Díaz (Juan Díaz). Ahí vende un local de 1,038 m².
 - No se encontraron páginas oficiales de administración de Plaza La Villa, Plaza Milla 8, Plaza Premier, Golf Park Plaza ni Los Andes Mall.
+
+## Oeste (corrida del 29 nov, ángulo administradoras de plazas)
+
+- «Se alquila local para mini market» en Nuevo Arraiján, US$4,000 al mes (icasas Arraiján; en Mitula aparece con fecha del 27 feb 2026). Puede ser el mismo local que el A de Rent-A-House PA 24-6302 (306 m², US$4,000, equipado como supermercado). Una sola llamada a Rent-A-House lo aclara.
+- Plaza Forum, a la entrada del Residencial Brisas de Arraiján, frente a la Interamericana: podría ser la plaza del antiguo Justo & Bueno «Brisas de Arraiján». Hay un local de 85 m² (Encuentra24 33288921). Verla en el recorrido.
+- Plaza Vista Alegre, «a pasos de la estación del Metro»: tiene 6 locales libres de 60 a 115 m² (Encuentra24 32826015 a 32826022). Si tres son contiguos sumarían unos 311 m². Pedir el plano a la administración.
+- El A de 340 m² sobre la Panamericana (listado de Encuentra24 de Arraiján) aparece ahora en Vista Alegre, con mantenimiento de US$1.50/m² + ITBMS además de los US$6,800.
+- Century Administradora vuelve a aparecer como la que publica el aviso de Plaza La Onda y El Fuerte (Encuentra24 32758390). La base lo tiene atribuido a Galceb Group; confirmar quién lo publica. No salió su teléfono.
+- Ninguna plaza del Oeste tiene página propia con locales disponibles. Plaza Mitsue (La Chorrera) alquila sin corredor, pero solo locales de 34 y 38 m² en planta alta.
