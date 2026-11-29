@@ -145,3 +145,10 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Centro Comercial Vacamonte: sigue sin confirmarse que se construyó ni quién usa el local de minisúper de 376 m². El estudio de 2019 (documentoesia 5920) lo promueve una persona natural, no una sociedad. Hay otro estudio de una «Plaza Vacamonte» de Plaza Comercial Vacamonte, S.A. (documentoesia 20678, 89247 u 86915); no se sabe si es el mismo proyecto. Lo siguiente es ir a verlo en el recorrido.
 - El Trapichito (corregimiento Herrera, La Chorrera): entraron cuatro anuncios. Son dos locales de 320 y 400 m² en Plaza Trapichito (Inmopanama), la plaza de 10 locales de Rent-A-House (PA 24-5587 a 24-5590) y Bienes Online LOA69199, «ideal para supermercado». Puede que sean la misma plaza: confirmarlo en una sola llamada. Pesa en contra el futuro Súper Carnes de la calle El Trapichito (estudio ambiental ya anotado): averiguar si abrió.
 - Avenida Libertador (La Chorrera): ahí están Plaza La Onda, El Fuerte, el aviso de Anuncio Gangas «350 con depósito» y el posible antiguo Justo & Bueno «El Libertador» (Waze, no confirmado). Conviene recorrer el corredor.
+
+## Este (corrida del 28 nov, ángulo «para supermercado»)
+
+- Revisar antes de llamar el A de Juan Díaz (Mitula, 250 m² «en PH» a US$1,200-1,250). Hoy el buscador describe el aviso Encuentra24 33149873 (250 m², US$1,400) como «un local en primer alto de galera». Si son el mismo, está en planta alta y no sirve.
+- CAT Realty, 304 m², US$5,550, 6 estacionamientos: Mitula lo pone en «Sector 4, Tocumen», pero la ficha de CAT Realty en Compreoalquile lo ubica en Obarrio. No se cargó para no meter un A fuera de zona; una llamada a CAT Realty lo aclara.
+- Plaza Canaima (Felipillo): hay un local de 140 m² en planta baja en alquiler (Inmopanama P22469) y uno de esquina de 280 m² en venta. En una sola llamada, preguntar si hay locales contiguos o si alquilarían el de 280 m².
+- Ningún anuncio del Este dice «para supermercado» ni «cuarto frío». Lo único con cuarto frío son galeras de más de 4,700 m² en Juan Díaz.
