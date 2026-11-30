@@ -171,3 +171,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - El A de 340 m² sobre la Panamericana (listado de Encuentra24 de Arraiján) aparece ahora en Vista Alegre, con mantenimiento de US$1.50/m² + ITBMS además de los US$6,800.
 - Century Administradora vuelve a aparecer como la que publica el aviso de Plaza La Onda y El Fuerte (Encuentra24 32758390). La base lo tiene atribuido a Galceb Group; confirmar quién lo publica. No salió su teléfono.
 - Ninguna plaza del Oeste tiene página propia con locales disponibles. Plaza Mitsue (La Chorrera) alquila sin corredor, pero solo locales de 34 y 38 m² en planta alta.
+
+## Este (corrida del 29 nov, ángulo administradoras de plazas)
+
+- Plaza Costa Sur (Juan Díaz): entró un A, 355 m² a US$2,485 (Encuentra24 32591520). El área y el precio salen del resumen del buscador; falta confirmar la planta y la unidad. Pesa mucho en contra que **la tienda principal del centro es Supermercados Rey y El Machetazo está al lado**: competencia directa. Una sola llamada cubre todos los avisos de Costa Sur. Puntos de esa llamada:
+  - hay un aviso de 778 m² que une dos locales contiguos de 454 y 324 m²; preguntar si el de 324 m² se alquila solo (a ~US$2,600 serían ~US$8/m²);
+  - corredores con avisos ahí: Grupo Gestión Inmobiliario (ficha 1463186) y Colan Highland (ficha 9774471).
+- Plaza Villalobos (Pedregal): el estudio ambiental de 2023 «Locales Comerciales Plaza Villalobos» trae el correo del promotor. No se identificó el PDF; revisar en documentoesia los 69507, 6243, 19500, 71008 y 53113. Serviría para hablar directo con el dueño de los locales de 242–251 m² en planta baja.
+- Terranova Plaza (Pedregal): además del local de 157 m² en planta baja a US$2,355, hay uno de 174 m² a US$2,088, quizá en planta alta. Si son contiguos sumarían ~331 m².
+- No se encontró ninguna administradora de plaza del Este con página propia ni contacto público; todo son corredores. Ojo: «Plaza Canaima» de Felipillo no es PH Plaza Canaima de Obarrio.
