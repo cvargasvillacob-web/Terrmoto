@@ -188,3 +188,15 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Villa Lucre Mall, local #10 de 342 m²: hay un aviso de 342 m² en «piso medio» a US$4,989 en obra gris (listado de Mitula). Si es el mismo #10, no está en planta baja. En la llamada, preguntar el nivel, si tiene acceso desde la calle y el precio real (¿US$4,989 o US$12/m²?).
 - Para las corridas de lunes y jueves, buscar con la frase literal «antiguo Justo y Bueno». Hay dueños que la usan, por ahora fuera de zona: Clayton, San Francisco (500 m², US$7,500) y Vía España.
 - Los Justo & Bueno del Norte ya anotados (Plaza Villa Zaita, City Plaza G-17, Mis Provincias/Milla 8, Brisas Mall) no tienen novedades.
+
+## Oeste (corrida del 30 nov, ángulo Justo & Bueno)
+
+- **Local equipado para supermercado en Juan D. Arosemena (Arraiján).** Entró como A: 310 m² a US$3,100 (~US$10/m²), con Grupo Gestión Inmobiliario. Trae carritos, neveras y congeladores, aire, depósito y 15 estacionamientos (listado de Mitula, Nuevo Arraiján).
+  - Probablemente es el mismo local que tres avisos que ya teníamos: el A de Rent-A-House PA 24-6302 (306 m² a US$4,000), el B de iCasas «Juan Demóstenes… detrás de Terpel» y el B «Local para mini market». Haz una sola llamada, empezando por Grupo Gestión Inmobiliario.
+  - Si es el mismo, la diferencia de precio (US$3,100 contra US$4,000) sirve para negociar.
+  - Ojo: en el mismo listado hay un aviso de ~3,000 m² «cerca de Terpel y el Super 99». Medir la distancia al Super 99 antes de avanzar.
+- Infoguía tiene una ficha «Justo y Bueno en Arraiján» (urb=214) que no estaba anotada. Revisar la dirección a mano.
+- Savitat (autoestrada Arraiján–La Chorrera): venta o alquiler de locales de 31 a 465 m², con un precio de US$4,500 sin unidad asignada. Falta todo.
+- Plaza Paseo Arraiján, Local 9: serían solo ~152 m² cerrados más 29.40 m² de terraza (Just Realty).
+- Westland Mall (Vista Alegre): un local de 232 m² en planta baja a US$3,950. No se cargó porque está dentro de un mall grande.
+- La frase «antiguo Justo y Bueno» no dio anuncios en el Oeste.

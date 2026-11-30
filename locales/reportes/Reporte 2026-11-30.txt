@@ -1,10 +1,10 @@
 *Locales para supermercado de 250 m²*
 Reporte del 30 nov 2026
 
-En seguimiento: 170 anuncios (25 A · 125 B · 20 C)
-Nuevos en las últimas 24 horas: 13
+En seguimiento: 173 anuncios (26 A · 127 B · 20 C)
+Nuevos en las últimas 24 horas: 15
 
-*Prioridad A: llamar primero (25)*
+*Prioridad A: llamar primero (26)*
 1. Pacora — Locales en Centro Comercial Pacora (ID 13263) - US$4,503 USD
    300.24 m² · US$4,503/mes · US$15/m²
    https://dpanamarealestate.com/local-alquiler-pacora/8256765
@@ -29,59 +29,62 @@ Nuevos en las últimas 24 horas: 13
 8. La Chorrera — Se Renta Local Comercial en La Chorrera - Ave. Mariano Rivera
    350 m² · US$3,000/mes · US$8.6/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-planta-baja-st-chorrera
-9. Arraiján — RAH - Comercial en Alquiler, Arraijan, Panama, RAH: PA 24-6302, 4000…
+9. Juan D. Arosemena — GRAN OPORTUNIDAD, ALQUILO HERMOSO LOCAL EN ARRAIJAN JUAN DEMOTENES 31…
+   310 m² · US$3,100/mes · US$10/m² · NUEVO
+   https://casas.mitula.com.pa/alquiler-locales-comerciales-nuevo-arraijan
+10. Arraiján — RAH - Comercial en Alquiler, Arraijan, Panama, RAH: PA 24-6302, 4000…
    306 m² · US$4,000/mes · US$13.1/m²
    https://rentahouse.com.pa/comercial_en_alquiler_en_panama-oeste_en_arraijan_rah-24-6302.html
-10. 24 de Diciembre — Alquiler Local 241 m² en La 24 Diciembre Tocumen Kaf
+11. 24 de Diciembre — Alquiler Local 241 m² en La 24 Diciembre Tocumen Kaf
    240 m² · US$5,000/mes · US$20.8/m²
    https://www.compreoalquile.com/locales-comerciales-en-tocumen.html
-11. La Chorrera — ALQUILER LOCAL CHORRERA
+12. La Chorrera — ALQUILER LOCAL CHORRERA
    375 m² · US$2,500/mes · US$6.7/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/alquiler-local-chorrera/32275280
-12. La Chorrera — Local Comercial en Barrio Balboa, La Chorrera, 375 m² (título exacto…
+13. La Chorrera — Local Comercial en Barrio Balboa, La Chorrera, 375 m² (título exacto…
    375 m² · US$2,800/mes · US$7.5/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-st-chorrera
-13. Burunga — Local Comercial USD$ 2,200/mes Sector 9, Burunga 222 m² (título según…
+14. Burunga — Local Comercial USD$ 2,200/mes Sector 9, Burunga 222 m² (título según…
    222.49 m² · US$2,200/mes · US$9.9/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-burunga
-14. San Miguelito — Alquiler de local sobre vía principal de San Miguelito (esquinero), s…
+15. San Miguelito — Alquiler de local sobre vía principal de San Miguelito (esquinero), s…
    300 m² · US$1,200/mes · US$4/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/local-rental-over-via-main-san-miguelito/32116919
-15. San Miguelito — Alquiler de Local Comercial - Altos de Panama
+16. San Miguelito — Alquiler de Local Comercial - Altos de Panama
    296 m² · US$2,400/mes · US$8.1/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-andes
-16. San Miguelito — Local comercial de 300 m2 en planta baja, Plaza Brisas, Brisas del Go…
+17. San Miguelito — Local comercial de 300 m2 en planta baja, Plaza Brisas, Brisas del Go…
    300 m² · US$3,500/mes · US$11.7/m²
    https://www.compreoalquile.com/locales-comerciales-en-brisas-de-golf.html
-17. Juan Díaz — Alquilo local frente a la Estación del Metro 340 m2
+18. Juan Díaz — Alquilo local frente a la Estación del Metro 340 m2
    340 m² · US$4,760/mes · US$14/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/alquilo-local-frente-a-la-estacion-del-metro-340-m2/33141622
-18. Burunga — Local de 225 m2 en Burunga, Plaza 2.000 (titulo exacto no visible en…
+19. Burunga — Local de 225 m2 en Burunga, Plaza 2.000 (titulo exacto no visible en…
    225 m² · US$3,500/mes · US$15.6/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-nuevo-emperador
-19. La Chorrera — Local en planta baja de 250 m² en La Chorrera (título exacto no visib…
+20. La Chorrera — Local en planta baja de 250 m² en La Chorrera (título exacto no visib…
    250 m² · US$4,000/mes · US$16/m²
    https://www.bienesonline.com.pa/buscar-alquiler-local-la-chorrera.php
-20. Juan Díaz — Local de 250 m² en PH, Juan Díaz (título exacto no visible en el resu…
+21. Juan Díaz — Local de 250 m² en PH, Juan Díaz (título exacto no visible en el resu…
    250 m² · US$1,200/mes · US$4.8/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-juan-diaz-1200-dolares
-21. Juan Díaz — Locales Comerciales en Alquiler – Plaza Costa Sur
+22. Juan Díaz — Locales Comerciales en Alquiler – Plaza Costa Sur
    355 m² · US$2,485/mes · US$7/m² · NUEVO
    https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/locales-comerciales-en-alquiler-plaza-costa-sur/32591520
-22. San Miguelito — alquiler Local en Omar Torrijos, San Miguelito (8137040)
+23. San Miguelito — alquiler Local en Omar Torrijos, San Miguelito (8137040)
    260 m² · US$2,600/mes · US$10/m²
    https://www.icasas.com.pa/propiedad/5090-9571-19246fe-49e5ad2d80c5-7329
-23. San Miguelito — ¡LOCAL COMERCIAL EN ALQUILER EN SAN MIGUELITO – GRAN ESTACIÓN!
+24. San Miguelito — ¡LOCAL COMERCIAL EN ALQUILER EN SAN MIGUELITO – GRAN ESTACIÓN!
    352 m² · US$3,780/mes · US$10.7/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito/p_4
-24. San Miguelito — Local de 224 m² en Plaza Premier, Brisas del Golf (título exacto no v…
+25. San Miguelito — Local de 224 m² en Plaza Premier, Brisas del Golf (título exacto no v…
    224 m² · US$2,500/mes · US$11.2/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/local-rental-in-brisas-del-golf-plaza-premier-kc/32691244
-25. San Miguelito — Local Comercial sobre la vía España (icasas lo lista en Victoriano Lo…
+26. San Miguelito — Local Comercial sobre la vía España (icasas lo lista en Victoriano Lo…
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (12)*
+*Otros nuevos, con datos por confirmar (13)*
 • Ernesto Córdoba Campos — Amplio y versátil local comercial en Plaza Villa Zaita (Rent-A-House;…
    US$1,500/mes · NUEVO
    https://rentahouse.com.pa/comercial_en_alquiler_en_panama_en_villa-zaita.html
@@ -91,9 +94,12 @@ Nuevos en las últimas 24 horas: 13
 • Juan Díaz — LGU-Alquiler de local comercial (planta baja) en Costa Sur, Plaza Cos…
    200 m² · US$2,500/mes · US$12.5/m² · NUEVO
    https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/lgu-alquiler-de-local-comercial-planta-baja-en-costa-sur-plaza-costa-sur/32329182
-• Nuevo Arraiján — SE ALQUILA LOCAL PARA MINI MARKET (título según el resumen del buscad…
-   US$4,000/mes · NUEVO
-   https://www.icasas.com.pa/alquiler/locales/arraijan
+• Arraiján — Venta o alquiler de locales en Arraiján (título tomado del slug de la…
+   datos por confirmar · NUEVO
+   https://savitat.com/properties/venta-o-alquiler-de-locales-en-arraijan
+• Vista Alegre — Se Alquila Local de 125 mts2 en Planta Baja Arraijan (título según el…
+   US$2,700/mes · NUEVO
+   https://panama.slideprop.com/alquiler/local/panama-oeste/arraijan
 • Juan Díaz — SE ALQUILA AMPLIO LOCAL COMERCIAL COSTA SUR 454 M2 PLANTA BAJA
    454 m² · NUEVO
    https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/se-alquila-amplio-local-comercial-costa-sur-454-m2-planta-baja/32539846
@@ -103,9 +109,6 @@ Nuevos en las últimas 24 horas: 13
 • Juan Díaz — Commercial space for rent, Costa Sur Shopping Center (título tomado d…
    datos por confirmar · NUEVO
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/commercial-space-for-rent-costa-sur-shopping-center/32613080
-• Juan Díaz — Commercial space for rent, Costa Sur Shopping Center (título tomado d…
-   datos por confirmar · NUEVO
-   https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/commercial-space-for-rent-costa-sur-shopping-center/32692457
-…y 4 más en la lista completa.
+…y 5 más en la lista completa.
 
 _Datos tomados del buscador web: confirmar área, precio y vigencia al llamar._
