@@ -196,7 +196,7 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Si es el mismo, la diferencia de precio (US$3,100 contra US$4,000) sirve para negociar.
   - Ojo: en el mismo listado hay un aviso de ~3,000 m² «cerca de Terpel y el Super 99». Medir la distancia al Super 99 antes de avanzar.
 - Infoguía tiene una ficha «Justo y Bueno en Arraiján» (urb=214) que no estaba anotada. Revisar la dirección a mano.
-- Savitat (autoestrada Arraiján–La Chorrera): venta o alquiler de locales de 31 a 465 m², con un precio de US$4,500 sin unidad asignada. Falta todo.
+- Savitat (autopista Arraiján–La Chorrera): venta o alquiler de locales de 31 a 465 m², con un precio de US$4,500 sin unidad asignada. Falta todo.
 - Plaza Paseo Arraiján, Local 9: serían solo ~152 m² cerrados más 29.40 m² de terraza (Just Realty).
 - Westland Mall (Vista Alegre): un local de 232 m² en planta baja a US$3,950. No se cargó porque está dentro de un mall grande.
 - La frase «antiguo Justo y Bueno» no dio anuncios en el Oeste.
