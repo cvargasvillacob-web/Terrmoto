@@ -180,3 +180,11 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Plaza Villalobos (Pedregal): el estudio ambiental de 2023 «Locales Comerciales Plaza Villalobos» trae el correo del promotor. No se identificó el PDF; revisar en documentoesia los 69507, 6243, 19500, 71008 y 53113. Serviría para hablar directo con el dueño de los locales de 242–251 m² en planta baja.
 - Terranova Plaza (Pedregal): además del local de 157 m² en planta baja a US$2,355, hay uno de 174 m² a US$2,088, quizá en planta alta. Si son contiguos sumarían ~331 m².
 - No se encontró ninguna administradora de plaza del Este con página propia ni contacto público; todo son corredores. Ojo: «Plaza Canaima» de Felipillo no es PH Plaza Canaima de Obarrio.
+
+## Norte y San Miguelito (corrida del 30 nov, ángulo Justo & Bueno)
+
+- Antiguo Justo & Bueno en Los Andes, junto a la estación Pan de Azúcar: una tienda se ubica «a pocos metros de la estación Pan de Azúcar, diagonal a Coches, frente al Justo y Bueno» (autoaccesorioselchinito.com/contact-us-2). Ver en el lugar qué ocupa hoy ese local.
+- Plaza Villa Zaita (BRCOT, 23 locales): un resultado dice «en alquiler local comercial #17 y 18 en planta baja». Si son contiguos podrían acercarse al tamaño buscado. No salió la URL exacta. Rent-A-House también anuncia ahí un local de US$1,500 sin área.
+- Villa Lucre Mall, local #10 de 342 m²: hay un aviso de 342 m² en «piso medio» a US$4,989 en obra gris (listado de Mitula). Si es el mismo #10, no está en planta baja. En la llamada, preguntar el nivel, si tiene acceso desde la calle y el precio real (¿US$4,989 o US$12/m²?).
+- Para las corridas de lunes y jueves, buscar con la frase literal «antiguo Justo y Bueno». Hay dueños que la usan, por ahora fuera de zona: Clayton, San Francisco (500 m², US$7,500) y Vía España.
+- Los Justo & Bueno del Norte ya anotados (Plaza Villa Zaita, City Plaza G-17, Mis Provincias/Milla 8, Brisas Mall) no tienen novedades.
