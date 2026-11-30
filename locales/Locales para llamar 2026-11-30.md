@@ -1,6 +1,6 @@
 # Locales para llamar — 2026-11-30
 
-236 anuncios revisados: 25 de prioridad A, 125 de prioridad B, 20 de prioridad C y 66 descartados. Actualizado el 30 nov a las 05:02 (hora de Panamá).
+236 anuncios revisados: 25 de prioridad A, 125 de prioridad B, 20 de prioridad C y 66 descartados. Actualizado el 30 nov a las 06:36 (hora de Panamá).
 
 > Los datos salen de resultados del buscador web, no de la lectura del anuncio completo (los portales bloquean el acceso automatizado). Área, precio y vigencia deben confirmarse al abrir el anuncio y en la llamada.
 
@@ -1140,7 +1140,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** PISTA DÉBIL, zona oportunista: solo se conoce el título. Los Pueblos es un centro comercial grande: confirmar que el local esté en planta baja con frente al estacionamiento y no en un pasillo interior. La base ya tiene otros avisos de Los Pueblos (300 m² con 20 estacionamientos en Compreoalquile; 333 m² en venta o alquiler, Encuentra24 32576658; 600 m² en 2 plantas, Encuentra24 31987215): puede repetir alguno. El ID (31.80 millones) es más viejo que el de los recientes: verificar vigencia.
 
-### B116 · San Miguelito — SE ALQUILA LOCAL SOBRE VIA PRINCIPAL SAN MIGUELITO · NUEVO
+### B116 · San Miguelito — SE ALQUILA LOCAL SOBRE VIA PRINCIPAL SAN MIGUELITO
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** San Miguelito, sobre la vía principal (posiblemente Paraíso, sin confirmar)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1148,7 +1148,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** PROBABLE DUPLICADO del A Encuentra24 32116919 (Paraíso, esquinero, 300 m², US$1,200, publicado el 19/10/2026): llamar una sola vez. Los datos del resumen coinciden con ese aviso, pero no quedó claro que salgan de este enlace, así que área y precio quedan en blanco. El número más bajo (31.87 millones) sugiere que es una publicación anterior del mismo local y puede estar vencida. Abrir el anuncio para confirmar. Zona oportunista. Hallado el 29 nov (corrida Norte y San Miguelito del domingo).
 
-### B117 · San Miguelito — Local available in Brisas 507 - ground floor (Casa Solution) · NUEVO
+### B117 · San Miguelito — Local available in Brisas 507 - ground floor (Casa Solution)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Brisas 507 (probablemente Brisas del Golf, San Miguelito; no confirmado). La página dice que queda a pasos de la Línea 2 del Metro
 - **Contacto:** Casa Solution (corredor) — 720-1331 (línea general de la oficina; correo info@casasolution.com)
