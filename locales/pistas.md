@@ -218,3 +218,13 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Estudio ambiental 56607: puede describir una plaza de dos niveles sobre la Transístmica en Villa Zaita (Ernesto Córdoba), no en Las Cumbres como estaba anotado. Revisar el PDF a mano.
 - Villa Zaita: terreno de esquina de 992 m² en alquiler a US$5,000 al mes (Encuentra24 32799440). La zonificación permite plazas; solo serviría para construir a la medida.
 - Los Andes Mall: local de 380.56 m² en planta baja a US$8,800 (~US$23.1/m²). Queda como referencia de precio dentro de un mall.
+
+## Oeste (corrida del 1 dic, ángulo plazas nuevas)
+
+- **Corrección al 30 nov:** el aviso «Juan Demóstenes… detrás de Terpel» (iCasas) es un inmueble de ~3,000 m² a US$24,000/mes (C&M Bienes Raíces o GGI). Bajó a C. El A de 310 m² equipado para supermercado parece ser otro inmueble. Todavía puede coincidir con Rent-A-House PA 24-6302 y con el «mini market»: confirmarlo en la llamada a GGI.
+- Super 99 «Brisas de Arraiján» (tel. 838-0110): es competencia probable para los avisos de Juan D. Arosemena y Brisas de Arraiján. Puede ser el mismo que la prensa ubica en Brisas del Golf, Nuevo Emperador. Hay que medir la distancia al local de 310 m².
+- Uniplaza Vacamonte (edpanama.com/uniplaza-vacamonte): 55 locales modulares desde 60 m² que se pueden combinar; unos 5 módulos darían ~300 m². La página no tiene fecha. Preguntar a la promotora por la disponibilidad.
+- «Plaza LG», 315 m² (Mitula/iCasas): iCasas lo muestra a US$1,450 en Ciudad Vacamonte, sin confirmar que sea la misma ficha. Serían ~US$4.6/m², muy bajo: confirmar el precio y la ubicación.
+- Plaza Vista Alegre: hay un aviso general de la plaza (Encuentra24 33129598), «a 100 m de la estación del Metro», desde B/.1,680. Pedir el plano para unir locales.
+- OnDGo está en Quintas de Montelimar (La Chorrera) y Grupo Gestión Inmobiliario lleva sus locales. Solo salieron unidades en planta alta de 104 y 112 m².
+- Plaza Panamá Oeste, 376 m²: el resumen la ubica en la Av. de las Américas.
