@@ -208,3 +208,13 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Infoguía tiene una ficha del «Justo y Bueno Pedregal» (urb=156): sirve para confirmar la dirección del de Pedregal Mall antes del recorrido.
 - Plaza Las Mañanitas, 353 m² (Encuentra24 31151971): ya muestra precio, US$7,500 (~US$21.2/m²), así que bajó a C. Hay que confirmar si cubre las dos plantas.
 - La frase «antiguo Justo y Bueno» no dio anuncios en el Este. Ningún Justo & Bueno conocido del Este tiene novedades.
+
+## Norte y San Miguelito (corrida del 1 dic, ángulo plazas nuevas)
+
+- Brisas del Golf, cerca de la Vía Club de Golf: entró un A, local de 300 m² a US$2,000 negociables (~US$6.7/m²). Hoy lo ocupa un gimnasio; se ofrece junto con otro de ~100 m² a US$750. Enlace: búsqueda «brisas golf» de Encuentra24 (también sale en Casas24).
+  - Falta confirmar la planta, si el gimnasio desocupa y el contacto.
+  - Puede ser el mismo inmueble que el de Plaza Brisas a US$3,500 (IVERPA), el de C&M en Mitula y el de «Plaza Signature» en Bienesonline. Una sola llamada.
+- Central Plaza (Compreoalquile 50508069, 354 m² a US$3,500): probablemente está en la Transístmica, en Pueblo Nuevo, fuera de zona. El listado de Condado del Rey en Encuentra24 menciona un «Central Plaza» con locales de 350 y 450 m² en obra gris. Antes de llamar, confirmar si queda a distancia caminable de la estación Los Andes.
+- Estudio ambiental 56607: puede describir una plaza de dos niveles sobre la Transístmica en Villa Zaita (Ernesto Córdoba), no en Las Cumbres como estaba anotado. Revisar el PDF a mano.
+- Villa Zaita: terreno de esquina de 992 m² en alquiler a US$5,000 al mes (Encuentra24 32799440). La zonificación permite plazas; solo serviría para construir a la medida.
+- Los Andes Mall: local de 380.56 m² en planta baja a US$8,800 (~US$23.1/m²). Queda como referencia de precio dentro de un mall.
