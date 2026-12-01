@@ -1,6 +1,6 @@
 # Locales para llamar — 2026-11-30
 
-239 anuncios revisados: 26 de prioridad A, 127 de prioridad B, 20 de prioridad C y 66 descartados. Actualizado el 30 nov a las 14:03 (hora de Panamá).
+244 anuncios revisados: 26 de prioridad A, 129 de prioridad B, 23 de prioridad C y 66 descartados. Actualizado el 30 nov a las 21:03 (hora de Panamá).
 
 > Los datos salen de resultados del buscador web, no de la lectura del anuncio completo (los portales bloquean el acceso automatizado). Área, precio y vigencia deben confirmarse al abrir el anuncio y en la llamada.
 
@@ -30,7 +30,7 @@
 - **Contacto:** Geneva Realty & Services (David Dabah) — 66721611
 - **Anuncio:** <https://dpanamarealestate.com/local-alquiler-pacora/8256765>
 - **Confirmar en la llamada:** que sea planta baja a pie de calle
-- **Notas:** Anuncio individual en el sitio de un corredor (dpanamarealestate.com; el nombre del corredor no aparece literalmente en el resultado). El anuncio agrupa tres unidades, pero precisa que el Local 1 mide 300.24 m², y el precio del título cuadra con esa unidad (300.24 × $15 ≈ $4,503, cálculo propio): por eso se anotan área y precio. Área ideal y alquiler justo en el límite del ideal (US$15/m²); total bajo US$4,800. Las otras dos unidades (146.45 y 121.08 m²) suman ~267.5 m² (cálculo propio): preguntar si son contiguas, como alternativa. POR CONFIRMAR: planta; vigencia (el resultado no trae fecha de publicación; dice que la construcción es de 2010); mantenimiento (figura 'US$1', que parece un valor de relleno); estacionamiento y acceso de camión; qué inquilinos tiene el centro comercial y si ya hay un supermercado de cadena dentro o cerca. Verificar que sea una plaza abierta con frente a la vía y no una galera: en la corrida anterior Pacora solo dio galeras. El mismo aviso (Id 13263, 300 m², 'USD 1 Expensas') aparece en el listado de Compreoalquile: https://www.compreoalquile.com/propiedades-en-alquiler-en-pacora.html. Sin teléfono en el resultado. Corrida del 19 nov, 15:30: la ficha volvió a aparecer en el buscador (US$15.00 por m², metrajes desde unos 121 m²), sin datos nuevos. Corrida del 20 nov: reapareció en una búsqueda de Pacora (300 m², US$4,503, US$15.00 por m²), sin datos nuevos de ubicación, planta ni contacto. En la misma búsqueda Compreoalquile mostró en Pacora locales de 105 m² a US$1,500 y de 77.5 m² a US$770; no se sabe si son de este centro comercial. [20 nov, 05:00] Reapareció en una búsqueda de Pacora ('Área Construida: 300.24 m²', US$4,503, administración 'US$1'), sin datos nuevos de planta, estacionamiento ni contacto. [20 nov, 21:00] Reapareció en una búsqueda de Pacora centro/San Martín ('Vía Interamericana diagonal a la entrada de Pacora', US$15.00 por m²); el buscador agrega que hay otros locales de 146 m² y 121 m² y que el inmueble data de 2010. Sin datos nuevos de planta, estacionamiento ni contacto. [22 nov, 21:00] Reapareció en una búsqueda de la administración del Centro Comercial Pacora. El buscador da en esta ficha el celular 66721611 de un agente inmobiliario (se anota como teléfono; no es la administración de la plaza) y repite el año de construcción 2010. OJO: según el buscador, la misma página sitúa la unidad en Bella Vista y no en Pacora; confirmar la ubicación al llamar (puede ser la dirección del corredor). No apareció un contacto oficial de la administración del centro comercial. Un listado de Cari Casas que el buscador asocia al Centro Comercial Pacora (https://casas.caripanama.com/casas/locales-comerciales-estacionamientos-pacora) lo describe como una plaza grande de 91 locales con alquiler por m². [23 nov, corrida Este del lunes] Reapareció en una búsqueda de locales en Pacora (300.24 m² de área construida, US$4,503 al mes, US$15.00 por m²), sin datos nuevos de planta, estacionamiento ni contacto. [26 nov, contactos] correo: info@genevapanama.com; fuente del contacto: https://dpanamarealestate.com/main-contactenos.htm; US$15/m², cuota admin. US$1; construido en 2010. Confirmar que esté en Pacora (el buscador mencionó Bella Vista). [26 nov, 21:00, corrida Este del jueves] Reapareció en una búsqueda de locales de 200-300 m² en Pacora (Local de 300.24 m², ~US$4,503, otras unidades de 146 y 121 m²), sin datos nuevos de planta, estacionamiento ni contacto.
+- **Notas:** Anuncio individual en el sitio de un corredor (dpanamarealestate.com; el nombre del corredor no aparece literalmente en el resultado). El anuncio agrupa tres unidades, pero precisa que el Local 1 mide 300.24 m², y el precio del título cuadra con esa unidad (300.24 × $15 ≈ $4,503, cálculo propio): por eso se anotan área y precio. Área ideal y alquiler justo en el límite del ideal (US$15/m²); total bajo US$4,800. Las otras dos unidades (146.45 y 121.08 m²) suman ~267.5 m² (cálculo propio): preguntar si son contiguas, como alternativa. POR CONFIRMAR: planta; vigencia (el resultado no trae fecha de publicación; dice que la construcción es de 2010); mantenimiento (figura 'US$1', que parece un valor de relleno); estacionamiento y acceso de camión; qué inquilinos tiene el centro comercial y si ya hay un supermercado de cadena dentro o cerca. Verificar que sea una plaza abierta con frente a la vía y no una galera: en la corrida anterior Pacora solo dio galeras. El mismo aviso (Id 13263, 300 m², 'USD 1 Expensas') aparece en el listado de Compreoalquile: https://www.compreoalquile.com/propiedades-en-alquiler-en-pacora.html. Sin teléfono en el resultado. Corrida del 19 nov, 15:30: la ficha volvió a aparecer en el buscador (US$15.00 por m², metrajes desde unos 121 m²), sin datos nuevos. Corrida del 20 nov: reapareció en una búsqueda de Pacora (300 m², US$4,503, US$15.00 por m²), sin datos nuevos de ubicación, planta ni contacto. En la misma búsqueda Compreoalquile mostró en Pacora locales de 105 m² a US$1,500 y de 77.5 m² a US$770; no se sabe si son de este centro comercial. [20 nov, 05:00] Reapareció en una búsqueda de Pacora ('Área Construida: 300.24 m²', US$4,503, administración 'US$1'), sin datos nuevos de planta, estacionamiento ni contacto. [20 nov, 21:00] Reapareció en una búsqueda de Pacora centro/San Martín ('Vía Interamericana diagonal a la entrada de Pacora', US$15.00 por m²); el buscador agrega que hay otros locales de 146 m² y 121 m² y que el inmueble data de 2010. Sin datos nuevos de planta, estacionamiento ni contacto. [22 nov, 21:00] Reapareció en una búsqueda de la administración del Centro Comercial Pacora. El buscador da en esta ficha el celular 66721611 de un agente inmobiliario (se anota como teléfono; no es la administración de la plaza) y repite el año de construcción 2010. OJO: según el buscador, la misma página sitúa la unidad en Bella Vista y no en Pacora; confirmar la ubicación al llamar (puede ser la dirección del corredor). No apareció un contacto oficial de la administración del centro comercial. Un listado de Cari Casas que el buscador asocia al Centro Comercial Pacora (https://casas.caripanama.com/casas/locales-comerciales-estacionamientos-pacora) lo describe como una plaza grande de 91 locales con alquiler por m². [23 nov, corrida Este del lunes] Reapareció en una búsqueda de locales en Pacora (300.24 m² de área construida, US$4,503 al mes, US$15.00 por m²), sin datos nuevos de planta, estacionamiento ni contacto. [26 nov, contactos] correo: info@genevapanama.com; fuente del contacto: https://dpanamarealestate.com/main-contactenos.htm; US$15/m², cuota admin. US$1; construido en 2010. Confirmar que esté en Pacora (el buscador mencionó Bella Vista). [26 nov, 21:00, corrida Este del jueves] Reapareció en una búsqueda de locales de 200-300 m² en Pacora (Local de 300.24 m², ~US$4,503, otras unidades de 146 y 121 m²), sin datos nuevos de planta, estacionamiento ni contacto. [30 nov, 21:00, corrida Este del lunes] Reapareció en una búsqueda de Pacora: ~300 m², ~US$4,503, ~US$15/m², construido en 2010; el resultado sigue sin decir si es planta baja. Sin datos nuevos.
 
 ### A2 · Las Cumbres — Local en Plaza La Villa, Las Cumbres, 400 m2 sobre la calle principal
 - **Datos:** 400 m² · US$3,200/mes · US$8/m² · planta n/d · ola 1 · 8/9 puntos
@@ -45,7 +45,7 @@
 - **Ubicación:** Las Mañanitas, dentro del Parque Logístico San Carlos
 - **Contacto:** abrir el anuncio para ver el teléfono
 - **Anuncio:** <https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/commercial-local-rental-in-moranitas/32519383>
-- **Notas:** Anuncio individual. El área de 369 m² figura como "lote"; $4,989 ÷ $14 da ~356 m² (cálculo propio): confirmar área arrendable. Rango aceptable (algo sobre el ideal de 350 m²); renta apenas sobre el ideal de $4,800. OJO: está dentro de un parque logístico, no en plaza de barrio; verificar frente a la vía y flujo peatonal. También figuran 7 espacios y 7 baños. Posible duplicado con datos incoherentes: anuncio 32519254 (precio $5,000,000). Sin teléfono en el resultado. [20 nov, 21:00] Reapareció en una búsqueda de Mañanitas 2000/Santa Clara, sin datos nuevos. En la misma búsqueda volvió a salir el aviso gemelo 32519254 ('ALQUILER LOCALES COMERCIALES EN LAS MAÑANITAS'); el buscador menciona un local de 53 m² a '$5,000,000' (parece precio de venta) sin decir de qué URL sale. No se guarda aparte. [25 nov, corrida Este del miércoles] Reapareció en una búsqueda de Las Mañanitas; el buscador repite planta baja, 7 espacios, 40 parqueos y US$4,989, publicado en marzo de 2026, dentro del Parque Logístico San Carlos. Sin datos nuevos. [26 nov, contactos] fuente del contacto: https://ivasipanama.com/properties/parque-logistico-san-carlos/; Parque Logístico San Carlos, 40 estacionamientos; lo promociona IVASI. Ojo: es un parque logístico, confirmar que tenga frente comercial.
+- **Notas:** Anuncio individual. El área de 369 m² figura como "lote"; $4,989 ÷ $14 da ~356 m² (cálculo propio): confirmar área arrendable. Rango aceptable (algo sobre el ideal de 350 m²); renta apenas sobre el ideal de $4,800. OJO: está dentro de un parque logístico, no en plaza de barrio; verificar frente a la vía y flujo peatonal. También figuran 7 espacios y 7 baños. Posible duplicado con datos incoherentes: anuncio 32519254 (precio $5,000,000). Sin teléfono en el resultado. [20 nov, 21:00] Reapareció en una búsqueda de Mañanitas 2000/Santa Clara, sin datos nuevos. En la misma búsqueda volvió a salir el aviso gemelo 32519254 ('ALQUILER LOCALES COMERCIALES EN LAS MAÑANITAS'); el buscador menciona un local de 53 m² a '$5,000,000' (parece precio de venta) sin decir de qué URL sale. No se guarda aparte. [25 nov, corrida Este del miércoles] Reapareció en una búsqueda de Las Mañanitas; el buscador repite planta baja, 7 espacios, 40 parqueos y US$4,989, publicado en marzo de 2026, dentro del Parque Logístico San Carlos. Sin datos nuevos. [26 nov, contactos] fuente del contacto: https://ivasipanama.com/properties/parque-logistico-san-carlos/; Parque Logístico San Carlos, 40 estacionamientos; lo promociona IVASI. Ojo: es un parque logístico, confirmar que tenga frente comercial. [30 nov, 21:00, corrida Este del lunes] Reapareció en una búsqueda de Las Mañanitas: US$4,989, ref. 26-6516, 7 espacios, publicado 07/03/2026. Sin datos nuevos.
 
 ### A4 · Tocumen — Locales de 120 m² y 240 m² a $15/m² (Breslau Properties)
 - **Datos:** 240 m² · US$3,600/mes · US$15/m² · planta n/d · ola 1 · 8/9 puntos
@@ -106,7 +106,7 @@
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
 - **Listado donde aparece:** <https://www.compreoalquile.com/locales-comerciales-en-tocumen.html>
 - **Confirmar en la llamada:** que sea planta baja a pie de calle
-- **Notas:** Dato de página de listado/agregador (no se obtuvo URL del anuncio individual). El título dice 241 m² y la ficha 240 m². Aprox. $20.8/m² (cálculo propio): bajo el tope de $21 pero sobre el ideal; total con expensas ~$5,541. 29 estacionamientos. Indicio de anuncio viejo: una de las publicaciones figura con fecha 31 mar 2025. Repetido en icasas (https://www.icasas.com.pa/alquiler/locales/ciudad-panama/nuevo-belen) como "ALQUILER LOCAL 240M2 EN LA 24 DICIEMBRE TOCUMEN KAF" a 5,000 $. "Kaf" parece código del corredor; nombre y teléfono no aparecen. Planta no indicada. Corrida del 20 nov (búsqueda dirigida, modo extended): volvió a aparecer en el listado de icasas de Tocumen (https://www.icasas.com.pa/alquiler/locales/ciudad-panama/tocumen) a 5,000 $, clasificado en Nuevo Belén, y en Compreoalquile como 241 m² a USD 5,000 + USD 541 de expensas. NO apareció la dirección, la plaza, la planta, el anunciante ni el teléfono: sin dirección no se puede incluir en un recorrido. Según el buscador, un listado de Cari Casas (https://casas.caripanama.com/casas/alquiler-local-24-diciembre-panama) muestra el mismo anuncio con unos cinco años de antigüedad: otro indicio de aviso viejo; confirmar vigencia por teléfono antes de ir. El resumen del buscador dijo que los anuncios de la zona en Compreoalquile hablan de alto tráfico y cercanía a La Onda y El Fuerte, pero no lo atribuyó a este local. [26 nov, contactos] fuente del contacto: https://www.compreoalquile.com/locales-comerciales-en-tocumen.html; 240 m², US$5,000 + US$541.92 de expensas, 29 estacionamientos. «Kaf» aparece en otros dos locales de la 24 de Diciembre (mismo corredor o plaza). Sin nombre ni teléfono.
+- **Notas:** Dato de página de listado/agregador (no se obtuvo URL del anuncio individual). El título dice 241 m² y la ficha 240 m². Aprox. $20.8/m² (cálculo propio): bajo el tope de $21 pero sobre el ideal; total con expensas ~$5,541. 29 estacionamientos. Indicio de anuncio viejo: una de las publicaciones figura con fecha 31 mar 2025. Repetido en icasas (https://www.icasas.com.pa/alquiler/locales/ciudad-panama/nuevo-belen) como "ALQUILER LOCAL 240M2 EN LA 24 DICIEMBRE TOCUMEN KAF" a 5,000 $. "Kaf" parece código del corredor; nombre y teléfono no aparecen. Planta no indicada. Corrida del 20 nov (búsqueda dirigida, modo extended): volvió a aparecer en el listado de icasas de Tocumen (https://www.icasas.com.pa/alquiler/locales/ciudad-panama/tocumen) a 5,000 $, clasificado en Nuevo Belén, y en Compreoalquile como 241 m² a USD 5,000 + USD 541 de expensas. NO apareció la dirección, la plaza, la planta, el anunciante ni el teléfono: sin dirección no se puede incluir en un recorrido. Según el buscador, un listado de Cari Casas (https://casas.caripanama.com/casas/alquiler-local-24-diciembre-panama) muestra el mismo anuncio con unos cinco años de antigüedad: otro indicio de aviso viejo; confirmar vigencia por teléfono antes de ir. El resumen del buscador dijo que los anuncios de la zona en Compreoalquile hablan de alto tráfico y cercanía a La Onda y El Fuerte, pero no lo atribuyó a este local. [26 nov, contactos] fuente del contacto: https://www.compreoalquile.com/locales-comerciales-en-tocumen.html; 240 m², US$5,000 + US$541.92 de expensas, 29 estacionamientos. «Kaf» aparece en otros dos locales de la 24 de Diciembre (mismo corredor o plaza). Sin nombre ni teléfono. [30 nov, 21:00, corrida Este del lunes] Reapareció en la búsqueda «antiguo Justo y Bueno» de Tocumen (el resultado no lo relaciona con Justo & Bueno): 240 m², US$5,000, 29 estacionamientos. Sin datos nuevos.
 
 ### A12 · La Chorrera — ALQUILER LOCAL CHORRERA
 - **Datos:** 375 m² · US$2,500/mes · US$6.7/m² · planta n/d · ola 2 · 7/9 puntos
@@ -184,9 +184,9 @@
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
 - **Listado donde aparece:** <https://casas.mitula.com.pa/alquiler-locales-comerciales-juan-diaz-1200-dolares>
 - **Confirmar en la llamada:** que sea planta baja a pie de calle
-- **Notas:** DATO DÉBIL: VERIFICAR LA FICHA ANTES DE LLAMAR. Todo lo que se sabe es esa frase del buscador; el título, el edificio, la planta, el anunciante, el teléfono y la fecha no aparecen. PRECIO SOSPECHOSAMENTE BAJO: US$1,200 por 250 m² son ~US$4.8/m² (cálculo propio), muy por debajo del rango normal de US$8-15; puede ser un error del resultado, otra cifra del anuncio o un local con algún problema. DATO DE LISTADO: no se obtuvo la URL del anuncio individual; es la única página de Juan Díaz entre las fuentes de esa búsqueda, y hay que buscar ahí la ficha de 250 m². 'En PH' sugiere un local dentro de un edificio de propiedad horizontal: confirmar que sea planta baja con frente a la calle. El buscador lo mencionó en una búsqueda de Las Mañanitas y aclaró que no está confirmado que quede allí; se anota en Juan Díaz, como dice el listado. Zona oportunista. [21 nov, noche] Reapareció en dos búsquedas (una de locales 'ideal para supermercado' y otra de corredores en Juan Díaz). Esta vez el buscador dio 'USD$ 1,250/mes' para el local de 250 m² en Juan Díaz (antes US$1,200); se deja el precio guardado. POSIBLE MISMO LOCAL que el aviso de Encuentra24 33149873 agregado en esta corrida (250 m² 'en el primer nivel alto', con oficina, 2 baños y 2 estacionamientos, US$1,400): si es el mismo, está en planta alta y NO sirve. [26 nov, contactos] fuente del contacto: https://casas.mitula.com.pa/alquiler-locales-comerciales-juan-diaz-1200-dolares; En Mitula se llama «Alquiler local en Plaza Galápagos, frente a Villa Lucre»; confirmar ubicación real.
+- **Notas:** DATO DÉBIL: VERIFICAR LA FICHA ANTES DE LLAMAR. Todo lo que se sabe es esa frase del buscador; el título, el edificio, la planta, el anunciante, el teléfono y la fecha no aparecen. PRECIO SOSPECHOSAMENTE BAJO: US$1,200 por 250 m² son ~US$4.8/m² (cálculo propio), muy por debajo del rango normal de US$8-15; puede ser un error del resultado, otra cifra del anuncio o un local con algún problema. DATO DE LISTADO: no se obtuvo la URL del anuncio individual; es la única página de Juan Díaz entre las fuentes de esa búsqueda, y hay que buscar ahí la ficha de 250 m². 'En PH' sugiere un local dentro de un edificio de propiedad horizontal: confirmar que sea planta baja con frente a la calle. El buscador lo mencionó en una búsqueda de Las Mañanitas y aclaró que no está confirmado que quede allí; se anota en Juan Díaz, como dice el listado. Zona oportunista. [21 nov, noche] Reapareció en dos búsquedas (una de locales 'ideal para supermercado' y otra de corredores en Juan Díaz). Esta vez el buscador dio 'USD$ 1,250/mes' para el local de 250 m² en Juan Díaz (antes US$1,200); se deja el precio guardado. POSIBLE MISMO LOCAL que el aviso de Encuentra24 33149873 agregado en esta corrida (250 m² 'en el primer nivel alto', con oficina, 2 baños y 2 estacionamientos, US$1,400): si es el mismo, está en planta alta y NO sirve. [26 nov, contactos] fuente del contacto: https://casas.mitula.com.pa/alquiler-locales-comerciales-juan-diaz-1200-dolares; En Mitula se llama «Alquiler local en Plaza Galápagos, frente a Villa Lucre»; confirmar ubicación real. [30 nov, 21:00, corrida Este del lunes] Reapareció en una búsqueda de Juan Díaz y Pedregal (250 m², 2 baños, US$1,200); el resultado sigue sin confirmar la planta. Sin datos nuevos.
 
-### A22 · Juan Díaz — Locales Comerciales en Alquiler – Plaza Costa Sur · NUEVO
+### A22 · Juan Díaz — Locales Comerciales en Alquiler – Plaza Costa Sur
 - **Datos:** 355 m² · US$2,485/mes · US$7/m² · planta n/d · ola 3 · 6/9 puntos
 - **Ubicación:** Plaza Costa Sur, urbanización Costa Sur, Juan Díaz (según el resumen, Local 8A)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -260,7 +260,15 @@
 - **Confirmar en la llamada:** cuánto mide la planta baja sola
 - **Notas:** OJO: son 400 m² repartidos en DOS PLANTAS y el resultado no dice cuántos m² tiene la planta baja: confirmar. PRECIO EN CONFLICTO: esta búsqueda dio US$2,900 + US$150 de mantenimiento; otra búsqueda dio US$2,500 + US$150 para un local de 400 m² en dos plantas en Milla 8 'dentro de un centro comercial', que puede ser este mismo anuncio u otro. La asociación entre esta URL y los datos se dedujo de la etiqueta 'San Miguelito, Milla 8' del título: verificar al abrir. ~US$7.25/m² (cálculo propio). El portal lo ubica en San Miguelito; se agrupa en Alcalde Díaz por estar en Milla 8 (misma convención que Plaza Milla 8). Sin fecha ni contacto en el resultado. Posible mismo inmueble que el 'AMPLIO LOCAL EN ALQUILER' de Milla 8 (anuncio 32131275, B/.2,700, junto a Supermercado Rey) y que el de Plaza La Villa a US$3,200 (icasas): no confirmado; si es el mismo, hay un supermercado de cadena al lado. [28 nov, corrida Norte y San Miguelito del sábado] Reapareció en una búsqueda de locales de 250-350 m² en Milla 8: el resumen repite 400 m² en dos plantas en Plaza La Provincia a US$2,900 más US$150 de mantenimiento (agua y luz aparte) y menciona año de construcción 2024. Sigue sin saberse cuánto mide la planta baja.
 
-### B5 · Arraiján — 290 M2 CÉNTRICO LOCAL CERCA DE TRANSITO (iCasas: 'Local en Cocolí, Arraiján')
+### B5 · Las Mañanitas — Alquiler de 255 m² en Las Mañanitas, ref. RAH 21-10688 (título exacto no visible en el resultado) · NUEVO
+- **Datos:** 255 m² · US$1,982/mes · US$7.8/m² · planta n/d · ola 1 · 8/9 puntos
+- **Ubicación:** Las Mañanitas (sin calle ni plaza en el resultado)
+- **Contacto:** buscar la ficha en el listado para ver el teléfono
+- **Listado donde aparece:** <http://www.doomos.com.pa/kw/alquiler-negocios-nuevos-las-mananitas.html>
+- **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; que sea planta baja a pie de calle
+- **Notas:** Hallado en la corrida Este del lunes 30 nov. DATO DE LISTADO de un agregador (Doomos): buscar la ficha con la referencia RAH 21-10688. TIPO SIN CONFIRMAR: el resultado no dice si es local, bodega o galera; en Las Mañanitas abundan las bodegas de ~250 m² en parques logísticos (por ejemplo, Encuentra24 32777546, bodega de 252 m² en PH Airport Commercial), y el precio (~US$7.8/m², cálculo propio) es más de bodega que de local. PROBABLE ANUNCIO VIEJO: el «21-» de la referencia sugiere 2021 y una búsqueda de la referencia no devolvió ninguna ficha vigente. «RAH» podría ser Rent-A-House (no confirmado). Solo vale la llamada si es un local comercial a la calle; planta, fecha, anunciante y teléfono no aparecen.
+
+### B6 · Arraiján — 290 M2 CÉNTRICO LOCAL CERCA DE TRANSITO (iCasas: 'Local en Cocolí, Arraiján')
 - **Datos:** 290 m² · US$4,350/mes · US$15/m² · planta n/d · ola 2 · 8/9 puntos
 - **Ubicación:** Ubicación en conflicto: iCasas lo etiqueta 'Local en Cocolí, Arraiján'; según el buscador, Mitula lo lista en Nuevo Arraiján y lo describe 'dentro de Westland mall' (Vista Alegre). Dirección exacta no indicada.
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -268,7 +276,7 @@
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO: hay que ubicar la ficha en la página 2 de locales de Arraiján en iCasas; el mismo aviso aparece, según el buscador, en https://casas.mitula.com.pa/alquiler-locales-comerciales-nuevo-arraijan. OJO, POSIBLE LOCAL DENTRO DE UN MALL: Mitula dice que está 'dentro de Westland mall', y los locales dentro de malls grandes no sirven; por eso el tipo va como 'otro'. Confirmar si es un local interior del mall o si tiene frente a la calle, estacionamiento y acceso de camión. ÁREA EN CONFLICTO: 290 m² en el título contra '350 Mts2 de construcción' en Mitula; las dos cifras caen en el rango ideal. ~US$15/m² sobre 290 m² (cálculo propio), en el límite del ideal; el aviso dice que el precio es negociable según la actividad. La etiqueta 'Cocolí' de iCasas no es fiable: iCasas también pone 'Cocolí' al local de Burunga Plaza 2.000 que ya está en la base. 'Tránsito' parece referirse al flujo de gente del mall, no a la oficina de tránsito (lectura del texto, no confirmada). En la misma página hay otro local de Westland Mall de 200 m² a US$30/m² 'negociable' (sobre el tope; no se guarda aparte). Fecha, planta, anunciante y teléfono no aparecen.
 
-### B6 · Tocumen — Plaza Las Americas - Se Alquila Local Comercial
+### B7 · Tocumen — Plaza Las Americas - Se Alquila Local Comercial
 - **Datos:** 180 m² · US$1,500/mes · US$8.3/m² · planta varios niveles · ola 1 · 7/9 puntos
 - **Ubicación:** Plaza Las Américas, Tocumen (el resultado no da calle ni referencia)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -276,7 +284,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; cuánto mide la planta baja sola
 - **Notas:** Anuncio individual de Compreoalquile, pero la asociación entre esta URL y los datos se dedujo: el resumen del buscador no dijo de qué página salió el texto, y es la única ficha de Plaza Las Américas devuelta aparte de la de Capital Bienes Raíces, que pide US$1,800 por un local de 180 m² en la misma plaza y figura como ALQUILADO (https://capital-bienesraices.com/lote-comercial-alquiler-tocumen/593584); pueden ser el mismo local. NO SIRVE TAL CUAL: 180 m² en total y solo 100 m² en planta baja; preguntar solo si hay locales contiguos. ~US$8.3/m² (cálculo propio) más 7% (probablemente ITBMS). La plaza se ubica en Tocumen por el enlace de Capital Bienes Raíces ('alquiler-tocumen'); confirmar. Sin fecha ni contacto en el resultado.
 
-### B7 · Alcalde Díaz — Local de 500 m² en planta baja, Av. Ramón Arias (página de Locanto 'Oficinas y locales en alquiler Alcaldedíaz'; título exacto no visible)
+### B8 · Alcalde Díaz — Local de 500 m² en planta baja, Av. Ramón Arias (página de Locanto 'Oficinas y locales en alquiler Alcaldedíaz'; título exacto no visible)
 - **Datos:** 500 m² · US$5,000/mes · US$10/m² · planta baja · ola 1 · 7/9 puntos
 - **Ubicación:** Av. Ramón Arias según el resumen; la página de Locanto se titula 'Alcaldedíaz' pero su URL es de Las Cumbres. No se sabe en qué corregimiento queda: confirmar
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -284,7 +292,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área
 - **Notas:** FUERA DE RANGO (500 m², más que el máximo de 400 m²); precio ~US$10/m² y total dentro del máximo. Dato de una página de listado de Locanto (clasificados), sin fecha: puede ser un aviso viejo. La ubicación es dudosa: el buscador la asocia a Alcalde Díaz por el nombre de la página; confirmar la dirección exacta y si queda dentro de las zonas del proyecto. Preguntar si se puede dividir o si hay una parte de 220-400 m². Sin anunciante ni teléfono en el resultado. Hallado el 22 nov.
 
-### B8 · Alcalde Díaz — Alquiler local ubicado en Las Cumbres, Plaza Milla 8, 210 m2
+### B9 · Alcalde Díaz — Alquiler local ubicado en Las Cumbres, Plaza Milla 8, 210 m2
 - **Datos:** 210 m² · US$2,520/mes · US$12/m² · planta n/d · ola 1 · 7/9 puntos
 - **Ubicación:** Plaza Milla 8, Las Cumbres (Milla 8, Vía Transístmica)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -292,7 +300,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; que sea planta baja a pie de calle
 - **Notas:** Fuera de rango (210 m2, por debajo de 220). Dato de página de listado; fragmento truncado, sin fecha ni contacto. ~US$12/m2 (cálculo propio). El portal lo clasifica como Las Cumbres; se agrupa en Alcalde Díaz por estar en Milla 8. Otros locales de esta plaza vistos en la búsqueda combinan planta baja + mezzanine (130 m2 = 90 PB + 40 mezz; 180 m2 = 115.83 PB + 64.33 mezz), así que hay que confirmar cuántos de los 210 m2 son de planta baja. [28 nov, corrida Norte y San Miguelito del sábado] Reapareció en una búsqueda de icasas en Las Cumbres con los mismos datos (Plaza Milla 8, 210 m², US$2,520). icasas tiene además una página más amplia de Las Cumbres (https://www.icasas.com.pa/alquiler/locales/ciudad-panama/cumbres, 20 locales) donde solo se vieron locales chicos (75-100 m²).
 
-### B9 · Las Cumbres — Locales comerciales en alquiler en Plaza Princesa de Gales, Las Cumbres (unidad de 202 m2)
+### B10 · Las Cumbres — Locales comerciales en alquiler en Plaza Princesa de Gales, Las Cumbres (unidad de 202 m2)
 - **Datos:** 202 m² · US$2,626/mes · US$13/m² · planta n/d · ola 1 · 7/9 puntos
 - **Ubicación:** Plaza Princesa de Gales, Las Cumbres (Vía Transístmica)
 - **Contacto:** Van Hoorde Realty (teléfono en el anuncio)
@@ -300,7 +308,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; que sea planta baja a pie de calle
 - **Notas:** Fuera de rango (202 m2, por debajo de 220). El anuncio da precio por m2 (US$13/m2), no el total: equivaldría a ~US$2,626/mes (cálculo propio, no figura en el resultado). Anuncio de corredor con varias unidades; sin fecha visible, confirmar que la unidad de 202 m2 siga disponible y en qué planta está. Probablemente la misma plaza/unidad que el registro de icasas (211 m2). icasas anuncia en la misma plaza 211 m² a US$3,165 (~US$15/m²): https://www.icasas.com.pa/alquiler/locales/ciudad-panama/cumbres-cumbres
 
-### B10 · Arraiján — Local-bodega de 250 m² en Loma Bonita, Arraiján (título exacto no visible en el resultado)
+### B11 · Arraiján — Local-bodega de 250 m² en Loma Bonita, Arraiján (título exacto no visible en el resultado)
 - **Datos:** 250 m² · US$975/mes · US$3.9/m² · planta n/d · ola 2 · 7/9 puntos
 - **Ubicación:** Loma Bonita, Arraiján (corregimiento y calle no indicados)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -308,7 +316,7 @@
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; que sea planta baja a pie de calle
 - **Notas:** DATO DE PÁGINA DE BÚSQUEDA DE OLX: hay que ubicar la ficha. OJO CON EL TIPO: OLX lo etiqueta como 'Local-bodega'; si es una bodega o un depósito sin frente comercial, no sirve. Confirmar que los US$975 sean mensuales (unos US$3.9/m², cálculo propio, llamativamente bajo) y que sea planta baja a pie de calle. Loma Bonita no está entre los barrios prioritarios del grupo Oeste: confirmar en qué corregimiento queda. No aparecen fecha, anunciante ni teléfono.
 
-### B11 · La Chorrera — Taller mecánico de 250 m2 en el centro de La Chorrera (titulo exacto no visible en el resultado)
+### B12 · La Chorrera — Taller mecánico de 250 m2 en el centro de La Chorrera (titulo exacto no visible en el resultado)
 - **Datos:** 250 m² · US$1,800/mes · US$7.2/m² · planta n/d · ola 2 · 7/9 puntos
 - **Ubicación:** Centro de La Chorrera
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -316,7 +324,7 @@
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO, no de anuncio individual. Se anuncia como taller mecanico, no como local de venta: confirmar si es un local cerrado adaptable a comercio. Area en rango aceptable y ~US$7.2/m2. Podria ser el mismo inmueble que el 'Alquilo Local en La Chorrera Centro 250 m' de Compreoalquile (no confirmado). Sin fecha de publicacion.
 
-### B12 · La Chorrera — LOCAL COMERCIAL PARA TALLER DE MECÁNICO CHORRERA
+### B13 · La Chorrera — LOCAL COMERCIAL PARA TALLER DE MECÁNICO CHORRERA
 - **Datos:** 250 m² · US$2,000/mes · US$8/m² · planta n/d · ola 2 · 7/9 puntos
 - **Ubicación:** Guadalupe, centro de La Chorrera (según el buscador)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -324,21 +332,13 @@
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; que sea planta baja a pie de calle
 - **Notas:** Se anuncia para taller mecánico (con 'elevadores operativos', probablemente elevadores de autos, y una oficina): confirmar si es un local cerrado adaptable a supermercado. PRECIO EN CONFLICTO: US$2,000 como precio de alquiler y US$1,800 en el encabezado; se anota el mayor (~US$8/m², cálculo propio). El buscador no ligó expresamente estos datos al ID, pero es el único anuncio individual de taller en La Chorrera que devolvió: abrir para confirmar. PROBABLE DUPLICADO de la ficha de listado 'Taller mecánico de 250 m2 en el centro de La Chorrera' (US$1,800) ya en la base, y quizá del 'Alquilo Local en La Chorrera Centro 250 m' de Compreoalquile. El ID (33.29 millones) es de los más altos vistos: anuncio reciente (inferencia). [22 nov, corrida Oeste del domingo] Reapareció: 250 m² en el centro de La Chorrera a US$2,000/mes, con oficina; el anuncio lo orienta a taller mecánico.
 
-### B13 · Juan Díaz — Local con oficinas de 280 m² en Juan Díaz, US$3,300 (título exacto no visible en el resultado)
+### B14 · Juan Díaz — Local con oficinas de 280 m² en Juan Díaz, US$3,300 (título exacto no visible en el resultado)
 - **Datos:** 280 m² · US$3,300/mes · US$11.8/m² · planta n/d · ola 3 · 7/9 puntos
 - **Ubicación:** Juan Díaz (sector y calle no indicados en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
 - **Listado donde aparece:** <https://panama.mercad.net/alquiler/locales-comerciales/juan-diaz>
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; que sea planta baja a pie de calle
-- **Notas:** Zona oportunista. DATO DE LISTADO/AGREGADOR: buscar la ficha de 280 m² en el listado de Mercad de Juan Díaz. Área ideal y ~US$11.8/m² (cálculo propio), dentro del ideal. TIPO POR CONFIRMAR: el resultado lo llama 'local con oficinas', con divisiones y 5 baños, lo que sugiere un espacio de oficinas; por eso el tipo va como 'otro'. Confirmar que sea planta baja a pie de calle con frente visible y que se puedan quitar las divisiones. Juan Díaz es amplio (incluye Costa del Este, Los Pueblos y Llano Bonito): preguntar la ubicación exacta. Posible mismo inmueble: icasas muestra EN VENTA un local de 280 m² con divisiones en Juan Díaz a US$345,000 (https://www.icasas.com.pa/venta/locales/ciudad-panama/juan-diaz/p_2); no está confirmado que sea el mismo. Sin fecha, anunciante ni teléfono en el resultado. Hallado el 26 nov, corrida Este del jueves.
-
-### B14 · Las Mañanitas — MAÑANITAS / PLAZA LAS MAÑANITAS / 353 M2 / VIA PRINCIPAL / VACIO
-- **Datos:** 353 m² · alquiler n/d · US$/m² n/d · planta varios niveles · ola 1 · 6/9 puntos
-- **Ubicación:** Plaza Las Mañanitas, sobre vía principal
-- **Contacto:** abrir el anuncio para ver el teléfono
-- **Anuncio:** <https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/mananitas-plaza-las-mananitas-353-m2-via-principal-vacio/31151971>
-- **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; cuánto mide la planta baja sola
-- **Notas:** Anuncio individual. Precio no aparece en el resultado. Son dos niveles: la planta baja sola (187 m²) queda fuera de rango para sala de ventas; preguntar si la planta alta sirve de depósito. Sin fecha en el resultado: verificar vigencia. En la misma plaza se anuncia un local de 137 m² a $1,200 (referencia de precio, ~$8.8/m², cálculo propio). Sin teléfono en el resultado. [20 nov, 05:00] Reapareció en dos búsquedas. Dato nuevo: 'Actualizado el: 23/05/2026', casi seis meses atrás, así que hay que verificar la vigencia. Otro aviso, de julio de 2026 y sin URL identificada, ofrece EN VENTA la plaza completa ('Se VENDE PLAZA COMERCIAL Las Mañanitas, a estrenar'): si cambia de dueño, confirmar quién firma el contrato. El precio sigue sin aparecer. [20 nov, 21:00] Reapareció en una búsqueda de Mañanitas 2000/Santa Clara; el buscador repite 187.30 m² en planta baja y 166.10 m² en planta alta, sin precio. Sin datos nuevos. [22 nov, 21:00] Reapareció en una búsqueda de locales de 250 m² en Las Mañanitas; el buscador repite 187.30 m² en planta baja y 166.10 m² arriba, sin precio, y lo describe como de construcción nueva sobre la vía principal. Sin datos nuevos de precio ni contacto. [23 nov, corrida Este del lunes] Reapareció en una búsqueda de Las Mañanitas: '353.40 M2' en dos plantas, sin alquiler en el resultado; sin datos nuevos de precio ni contacto. [24 nov, corrida Este del martes] Reapareció en dos búsquedas (Las Mañanitas y plazas nuevas de Pacora y Las Mañanitas); el buscador repite 353 m² repartidos en planta baja y planta alta, local a estrenar con seguridad 24 horas, sin precio. Sin datos nuevos de alquiler, promotora ni contacto. [25 nov, corrida Este del miércoles] Reapareció en una búsqueda de Las Mañanitas; el buscador repite 187.30 m² en planta baja y 166.10 m² en planta alta, con seguridad 24 horas, sin alquiler. Sin datos nuevos. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de administradoras de plazas; sin datos nuevos.
+- **Notas:** Zona oportunista. DATO DE LISTADO/AGREGADOR: buscar la ficha de 280 m² en el listado de Mercad de Juan Díaz. Área ideal y ~US$11.8/m² (cálculo propio), dentro del ideal. TIPO POR CONFIRMAR: el resultado lo llama 'local con oficinas', con divisiones y 5 baños, lo que sugiere un espacio de oficinas; por eso el tipo va como 'otro'. Confirmar que sea planta baja a pie de calle con frente visible y que se puedan quitar las divisiones. Juan Díaz es amplio (incluye Costa del Este, Los Pueblos y Llano Bonito): preguntar la ubicación exacta. Posible mismo inmueble: icasas muestra EN VENTA un local de 280 m² con divisiones en Juan Díaz a US$345,000 (https://www.icasas.com.pa/venta/locales/ciudad-panama/juan-diaz/p_2); no está confirmado que sea el mismo. Sin fecha, anunciante ni teléfono en el resultado. Hallado el 26 nov, corrida Este del jueves. [30 nov, 21:00, corrida Este del lunes] Reapareció con su título: «Se Alquila Local con Oficinas 280 Mts Juan Diaz $3.300.00», 5 baños, listo para ocupar con divisiones. Según Mercad, el precio medio en Juan Díaz es de US$17/m² (240 avisos con precio y superficie). Sin datos nuevos de planta, ubicación ni contacto.
 
 ### B15 · Las Cumbres — Local comercial de 260 m² en Ciudad del Lago, Las Cumbres (título exacto no visible en el resultado)
 - **Datos:** 260 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 6/9 puntos
@@ -354,7 +354,7 @@
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
 - **Listado donde aparece:** <https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/prov-panama-ciudad-de-panama-24-de-diciembre.2>
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
-- **Notas:** ÁREA EN CONFLICTO: el texto dice 273 m² de construcción (dos locales unidos) y la ficha del mismo anuncio dice 130.87 m²; confirmar cuál es el área arrendable y si los 273 m² están en un solo nivel. DATO DE LISTADO: no se obtuvo la URL del anuncio individual; la URL es la página 2 del listado de 24 de Diciembre de Encuentra24 (la paginación cambia: si no está ahí, buscar 'La Doña' en https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial?q=keyword.dona). PRECIO EN CONFLICTO, sin dato en Encuentra24: el 19 nov el buscador atribuyó a Mlsacobir US$3,275 (~US$12/m², aviso de ~1,212 días) y el 20 nov atribuyó al mismo listado de Mlsacobir (https://www.mlsacobir.com/locales-comerciales-en-panama/) '273 m², USD 6,850' en la calle C. Cabuya (~US$25/m², cálculo propio, sobre el tope). No se anota precio hasta confirmarlo. Los locales de planta baja en La Doña que salieron el 20 nov rondan US$26/m² (200 m² a US$5,200 y 100 m² a US$2,600, Arturo Jordan Commercial Real Estate), así que es probable que este también supere el tope. La ficha de Newmark del mismo centro (https://centroamerica.nmrk.lat/propiedades/local-en-centro-comercial-la-dona/) resultó ser un local de doble altura de 1,315.83 m² en venta o alquiler: no es este local. El anuncio lo presenta como apto para tiendas especializadas, servicios profesionales o consultorios: confirmar que sea planta baja con frente al estacionamiento. Es un centro comercial: verificar si califica como plaza de barrio y qué supermercado de cadena hay dentro o al lado. Según Wikipedia, la estación 24 de Diciembre (Línea 2) da acceso al Centro Comercial La Doña. Sin anunciante, teléfono ni fecha en el resultado.
+- **Notas:** ÁREA EN CONFLICTO: el texto dice 273 m² de construcción (dos locales unidos) y la ficha del mismo anuncio dice 130.87 m²; confirmar cuál es el área arrendable y si los 273 m² están en un solo nivel. DATO DE LISTADO: no se obtuvo la URL del anuncio individual; la URL es la página 2 del listado de 24 de Diciembre de Encuentra24 (la paginación cambia: si no está ahí, buscar 'La Doña' en https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial?q=keyword.dona). PRECIO EN CONFLICTO, sin dato en Encuentra24: el 19 nov el buscador atribuyó a Mlsacobir US$3,275 (~US$12/m², aviso de ~1,212 días) y el 20 nov atribuyó al mismo listado de Mlsacobir (https://www.mlsacobir.com/locales-comerciales-en-panama/) '273 m², USD 6,850' en la calle C. Cabuya (~US$25/m², cálculo propio, sobre el tope). No se anota precio hasta confirmarlo. Los locales de planta baja en La Doña que salieron el 20 nov rondan US$26/m² (200 m² a US$5,200 y 100 m² a US$2,600, Arturo Jordan Commercial Real Estate), así que es probable que este también supere el tope. La ficha de Newmark del mismo centro (https://centroamerica.nmrk.lat/propiedades/local-en-centro-comercial-la-dona/) resultó ser un local de doble altura de 1,315.83 m² en venta o alquiler: no es este local. El anuncio lo presenta como apto para tiendas especializadas, servicios profesionales o consultorios: confirmar que sea planta baja con frente al estacionamiento. Es un centro comercial: verificar si califica como plaza de barrio y qué supermercado de cadena hay dentro o al lado. Según Wikipedia, la estación 24 de Diciembre (Línea 2) da acceso al Centro Comercial La Doña. Sin anunciante, teléfono ni fecha en el resultado. [30 nov, 21:00, corrida Este del lunes] Reapareció en una búsqueda dirigida. El buscador vuelve a dar US$6,850 para el local de 273 m² (2 locales unidos), esta vez atribuido a Encuentra24 y no a Mlsacobir, pero advierte que en la misma página el encabezado dice «Tumba Muerto / Plaza Siglo 2 / 44m2 / 1 Baños», que no encaja. No salió la URL del anuncio individual: las páginas devueltas fueron listados generales de Encuentra24 (por ejemplo https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial?q=keyword.dona). El precio sigue sin anotarse por el conflicto; US$6,850 serían ~US$25/m² (cálculo propio), sobre el tope.
 
 ### B17 · Ernesto Córdoba Campos — VILLA ZAITA / CASA COMERCIAL / 2 NIVELES / 830M / 20 PARKING
 - **Datos:** 400 m² · alquiler n/d · US$/m² n/d · planta varios niveles · ola 1 · 6/9 puntos
@@ -364,7 +364,15 @@
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; alquiler mensual, mantenimiento e ITBMS; cuánto mide la planta baja sola
 - **Notas:** NO ES UN LOCAL DE PLAZA: es una casa comercial de dos niveles (publicada en la sección de casas de Encuentra24), con área de oficina y depósitos. Los 400 m² son de construcción en DOS NIVELES sobre 830 m² de terreno: si cada nivel tiene ~200 m², no alcanza para 250 m² de sala en planta baja; confirmar cuánto mide la planta baja y si se puede adecuar como local de venta. A favor: queda a 50 m de la estación de Metro Villa Zaita (según el anuncio) y tiene 20 estacionamientos. PRECIO: este anuncio no lo muestra en el resultado; el mismo inmueble aparece a US$3,200/mes en otro anuncio de Encuentra24 (https://www.encuentra24.com/panama-en/real-estate-for-rent-houses/shopping-house-in-villa-zanita-main-street-near-the-metro-aa/33049750, registro aparte) y a US$3,500/mes en Mitula, Inmopanama y el sitio de Galceb Group, que el buscador da como la inmobiliaria anunciante en esos portales (uno fechado el 30 de julio de 2026). Probable mismo inmueble en los dos anuncios: llamar una sola vez y comparar precios. Los anuncios traen datos de plantilla incoherentes (2 o 6 recámaras). Sin anunciante, teléfono ni fecha ligados a este anuncio en el resultado. [21 nov] Volvió a aparecer: el resumen repite que queda a 50 m de la estación de Metro Villa Zaita, 830 m² y 20 estacionamientos, con acceso por dos calles, y lo presenta como apto para empresas, academias, talleres, depósitos u oficinas. Sigue sin precio en el resultado. [22 nov] Volvió a aparecer en dos búsquedas, sin datos nuevos (casa comercial de 2 niveles a 50 m de la estación; sin precio ni contacto). [27 nov, corrida Norte y San Miguelito del viernes] Reapareció en dos búsquedas (plazas de Villa Zaita y locales en Las Cumbres y Villa Zaita), sin datos nuevos: 830 m² de terreno, 400 m² construidos en 2 niveles, a 50 m de la estación, 20 estacionamientos; sigue sin precio en el resultado. [29 nov, corrida Norte y San Miguelito del domingo] Reapareció solo como enlace en una búsqueda de la administración de Villa Zaita Mall; sin datos nuevos.
 
-### B18 · Cerro Silvestre — Local Comercial Alquiler, Plaza Paseo Arraiján Local 9, Cerro Silvestre, Panamá
+### B18 · Tocumen — Local Comercial de 254 m² en Sector 3, Tocumen (título exacto no visible en el resultado) · NUEVO
+- **Datos:** 254 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 6/9 puntos
+- **Ubicación:** «Sector 3, Tocumen»; el resumen lo relaciona con el Centro Comercial La Doña (24 de Diciembre)
+- **Contacto:** buscar la ficha en el listado para ver el teléfono
+- **Listado donde aparece:** <https://casas.mitula.com.pa/alquiler-locales-comerciales-tocumen>
+- **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
+- **Notas:** Hallado en la corrida Este del lunes 30 nov. DATO DE LISTADO: buscar la ficha de 254 m² en la página de Mitula de locales en alquiler en Tocumen. PRECIO EN CONFLICTO: un resumen dio US$4,960 al mes (serían ~US$19.5/m², cálculo propio, dentro del tope) y la búsqueda dirigida no lo confirmó, así que va en blanco. Según el resumen, el promotor ofrece en ese centro unidades de 100 a 1,000 m² en obra gris y unidades terminadas de 122 y 244 m²: podría ser otra unidad del mismo centro o una ficha vieja. Ojo: «Sector 4, Tocumen» de Mitula ya resultó ser Obarrio en otro aviso (CAT Realty, pistas.md); confirmar la ubicación real. Posible relación con el A de Breslau Properties (120 y 240 m² a US$15/m², listado de Mitula de 24 de Diciembre). Planta, anunciante, fecha y teléfono no aparecen.
+
+### B19 · Cerro Silvestre — Local Comercial Alquiler, Plaza Paseo Arraiján Local 9, Cerro Silvestre, Panamá
 - **Datos:** 181 m² · US$1,814/mes · US$10/m² · planta n/d · ola 2 · 6/9 puntos
 - **Ubicación:** Plaza Paseo Arraiján, Local 9, Cerro Silvestre
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -372,7 +380,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; que sea planta baja a pie de calle
 - **Notas:** FUERA DE RANGO (181 m2, por debajo de 220). ~US$10/m2. Anuncio individual en el sitio justrealty.com.pa (nombre del corredor no aparece en el resultado). Segun Proyecta, Paseo Arraijan esta en 'Esquina Via Panamericana, Cerro Silvestre' y es un proyecto 'Comercial / Industrial' de 19,200 m2 rentables: confirmar que sea local de plaza y no bodega, y preguntar por locales contiguos para ampliar. Cerro Silvestre tendra estacion de la Linea 3; la distancia no aparece. Sin fecha de publicacion. [22 nov, corrida Oeste del domingo] Reapareció con los mismos datos (181 m² de construcción a US$1,814). [26 nov, corrida Oeste del jueves] Reapareció en la búsqueda de Cerro Silvestre (modo extended): 181 m² de construcción a US$1,814, figura como disponible, construido en 2011, sobre la Carretera Interamericana, con terraza adicional, baño y estacionamientos para visitantes. Sigue fuera de rango por tamaño. [28 nov, corrida Oeste del sábado] Reapareció en la búsqueda de Cerro Silvestre, Burunga y Juan D. Arosemena: 181 m² de construcción a US$1,814. Sin datos nuevos. [30 nov, corrida Oeste del lunes] Reapareció en la búsqueda de Cerro Silvestre y Vacamonte: 181 m² de construcción a US$1,814, con terraza. DATO NUEVO del resumen: otro local de Cerro Silvestre con «151.90 metros cuadrados cerrados, complementados con una terraza de 29.40 metros cuadrados» a US$1,722; la suma da ~181 m², así que probablemente es este mismo Local 9 (inferencia) y el área cerrada sería solo ~152 m². Sigue fuera de rango.
 
-### B19 · La Chorrera — Local de 210 m² en Costa Verde (título exacto no visible en el resultado)
+### B20 · La Chorrera — Local de 210 m² en Costa Verde (título exacto no visible en el resultado)
 - **Datos:** 210 m² · US$3,045/mes · US$14.5/m² · planta n/d · ola 2 · 6/9 puntos
 - **Ubicación:** Costa Verde, La Chorrera
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -380,7 +388,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO/AGREGADOR (Mitula): buscar la ficha de 210 m² en Costa Verde en esta página. FUERA DE RANGO por poco (210 m², bajo 220); ~US$14.5/m² (cálculo propio). Costa Verde no es uno de los barrios interiores priorizados y tiene plazas grandes (PriceSmart, según otros resultados de esta corrida): confirmar distancia al supermercado de cadena más cercano. Planta, fecha, anunciante y teléfono no aparecen. [22 nov, corrida Oeste del domingo] Reapareció: 210 m² a US$3,045/mes con 1 baño, 'Uni Plaza Calle principal, fácil acceso, locales amplios, planta baja o en mezzanine'. El buscador dice que Mitula lo archiva bajo Amador aunque lo rotula La Chorrera. Confirmar si la unidad es de planta baja o de mezzanine.
 
-### B20 · La Chorrera — Local comercial de 320 m² con 3 baños en Plaza Trapichito (título exacto no visible en el resultado)
+### B21 · La Chorrera — Local comercial de 320 m² con 3 baños en Plaza Trapichito (título exacto no visible en el resultado)
 - **Datos:** 320 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 6/9 puntos
 - **Ubicación:** Plaza Trapichito, El Trapichito, La Chorrera (icasas ubica Trapichito en el corregimiento de Herrera); dirección exacta no indicada
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -388,7 +396,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO: buscar la ficha de 320 m² en la página de Inmopanama de Plaza Trapichito (más de 5 propiedades, contacto por WhatsApp según el resultado). Área en el rango ideal; el alquiler no aparece. POSIBLE ANUNCIO VIEJO: publicado hace más de 60 días según el resultado, y el título lo rotula como alquiler de apartamento (error de rótulo, según el resumen). Confirmar que sea alquiler y no venta, la planta y el frente a calle. En la misma plaza hay una ficha de 400 m² (cargada aparte). En El Trapichito también salieron una plaza de 10 locales de Rent-A-House y un local «ideal para supermercado» de Bienes Online (LOA69199), cargados aparte; puede ser la misma plaza (no confirmado). COMPETENCIA: pistas.md registra un estudio ambiental para un futuro Súper Carnes en la calle El Trapichito; preguntar si ya abrió y a qué distancia queda. Hallado el 28 nov, corrida Oeste del sábado.
 
-### B21 · San Miguelito — Local de 380 m² en La Castellana (título exacto no visible en el resultado)
+### B22 · San Miguelito — Local de 380 m² en La Castellana (título exacto no visible en el resultado)
 - **Datos:** 380 m² · US$2,500/mes · US$6.6/m² · planta varios niveles · ola 3 · 6/9 puntos
 - **Ubicación:** Ave. Domingo Díaz, La Castellana, San Miguelito; el anuncio dice 'a pasos de la estación del metro' (no dice cuál)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -396,7 +404,7 @@
 - **Confirmar en la llamada:** cuánto mide la planta baja sola
 - **Notas:** DATO DE LISTADO/AGREGADOR: no hay URL del anuncio individual; hay que ubicar la ficha en el listado de Mercad de San Miguelito o en Mitula. Corrida del 20 nov (búsqueda dirigida, modo extended): el buscador mostró el texto del aviso en Mitula: 'local de 380mts en 2 plantas en Ave. Domingo Díaz', 2 baños, 'excelente ubicación a pasos de la estación del metro', US$2,500 + ITBMS + US$225 de mantenimiento. LOS 380 m² SUMAN DOS PLANTAS: no se sabe cuánto mide la planta baja, por eso deja de ser A. El aviso de Mitula tiene fecha 16 sept 2025 (más de un año): confirmar vigencia. El aviso no dice cuál estación de Metro queda cerca. Mercad registra el mismo aviso a US$7/m² (su promedio en San Miguelito es US$10/m²); ~US$6.6/m² sin mantenimiento (cálculo propio). Páginas de Mitula devueltas en la búsqueda: https://casas.mitula.com.pa/alquiler-locales-comerciales-st-san-miguelito y https://casas.mitula.com.pa/alquiler-locales-comerciales-mall-st-san-miguelito (esta última es de locales 'en mall'); el buscador no precisó en cuál está la ficha. POR CONFIRMAR: área de la planta baja, frente a la Domingo Díaz, estacionamientos, acceso de camión, anunciante y teléfono (no aparecen). Zona oportunista.
 
-### B22 · San Miguelito — Local comercial Cerro Viento, 360 m, división dos niveles, esquina (título tomado del slug de la URL)
+### B23 · San Miguelito — Local comercial Cerro Viento, 360 m, división dos niveles, esquina (título tomado del slug de la URL)
 - **Datos:** 360 m² · US$3,800/mes · US$10.6/m² · planta varios niveles · ola 3 · 6/9 puntos
 - **Ubicación:** Cerro Viento, San Miguelito; el portal lo etiqueta como Vía Tocumen
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -404,31 +412,31 @@
 - **Confirmar en la llamada:** cuánto mide la planta baja sola
 - **Notas:** ANUNCIO VIEJO (febrero de 2025, unos 21 meses): verificar que siga disponible antes de contar con él. OJO: el slug dice 'división dos nivel', así que los 360 m² estarían repartidos en dos niveles y el resultado no dice cuánto mide la planta baja: confirmar. Esquinero según el slug. Área en rango aceptable y ~US$10.6/m² (el resultado da $10.55/m²), dentro del ideal. Cerro Viento queda fuera de los alrededores de las estaciones San Miguelito y Los Andes (va hacia la Vía Tocumen); el resultado no menciona cercanía a ninguna estación de Metro, estacionamientos ni acceso de camión. La asociación entre esta URL y los datos se dedujo del slug (Cerro Viento, 360 m) y de la etiqueta 'Vía Tocumen' del resultado. Sin anunciante ni teléfono. Zona oportunista. [24 nov, corrida Este del martes] Reapareció en búsquedas de Nuevo Tocumen y de la Vía Tocumen; el buscador repite 360 m² a US$3,800 sobre avenida principal y agrega varios estacionamientos, videovigilancia 24 horas y alto tránsito de personas y vehículos. Vuelve a decir que el anuncio es de 2025: verificar vigencia.
 
-### B23 · 24 de Diciembre — Rental Local Ferra Felipillo - Via Panamericana SP
+### B24 · 24 de Diciembre — Rental Local Ferra Felipillo - Via Panamericana SP
 - **Datos:** área n/d · US$1,900/mes · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Felipillo, sobre vía Panamericana
 - **Contacto:** abrir el anuncio para ver el teléfono
 - **Anuncio:** <https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/rental-local-ferra-felipillo-via-panamericana-sp/32525610>
 - **Confirmar en la llamada:** área arrendable; que sea planta baja a pie de calle
-- **Notas:** Anuncio individual. Área NO aparece en el resultado: preguntar metraje, planta y estacionamiento. Zonificación C2 (comercio). Sin teléfono ni fecha en el resultado. [20 nov, 05:00] Reapareció. Dato nuevo del resultado: es un inmueble de dos plantas con 699 m² de área construida, con tres locales en planta baja y dos apartamentos arriba; se alquila en US$1,900 y se vende en US$330,000. No queda claro si los US$1,900 son por un local o por todo el inmueble, y el área de cada local de planta baja no aparece: preguntar si se pueden alquilar los tres locales juntos y cuánto miden. [28 nov, corrida Este del sábado] Reapareció en una búsqueda de Felipillo. El resultado repite US$1,900, 'Lot Size: 699' y la zonificación C2, sin el área del local.
+- **Notas:** Anuncio individual. Área NO aparece en el resultado: preguntar metraje, planta y estacionamiento. Zonificación C2 (comercio). Sin teléfono ni fecha en el resultado. [20 nov, 05:00] Reapareció. Dato nuevo del resultado: es un inmueble de dos plantas con 699 m² de área construida, con tres locales en planta baja y dos apartamentos arriba; se alquila en US$1,900 y se vende en US$330,000. No queda claro si los US$1,900 son por un local o por todo el inmueble, y el área de cada local de planta baja no aparece: preguntar si se pueden alquilar los tres locales juntos y cuánto miden. [28 nov, corrida Este del sábado] Reapareció en una búsqueda de Felipillo. El resultado repite US$1,900, 'Lot Size: 699' y la zonificación C2, sin el área del local. [30 nov, 21:00, corrida Este del lunes] Reapareció en una búsqueda de Felipillo y La Doña; el resumen repite 699 m² en dos plantas, tres locales en planta baja, dos apartamentos arriba, zonificación C2 y US$1,900. Sin datos nuevos.
 
-### B24 · Tocumen — Locales comerciales en Plaza Nuevo Tocumen
+### B25 · Tocumen — Locales comerciales en Plaza Nuevo Tocumen
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Plaza Nuevo Tocumen, Nuevo Tocumen
 - **Contacto:** IVASI (teléfono en el anuncio)
 - **Anuncio:** <https://inmuebles.wasi.co/local-arrendar-ciudad-de-panama-nuevo-tocumen/5686849>
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
-- **Notas:** Anuncio individual, pero sin área, precio ni teléfono en el resultado: solo sirve como pista para llamar. Misma ficha en https://ivasipanama.com/properties/locales-comerciales-en-plaza-nuevo-tocumen/ (de ahí el nombre IVASI). Vigencia no verificable. Corrida del 19 nov, 15:30: la ficha volvió a aparecer en dos búsquedas. El buscador asocia a Plaza Nuevo Tocumen un local de 140 m² a US$3,150 mensuales (~US$22.5/m², cálculo propio: sobre el tope de US$21 y por debajo de 180 m²) y dice que el complejo tiene 44 locales comerciales a partir de 31.3 m²; no quedó claro si ese dato es de esta ficha o de otro portal. No precisa si hay unidades de 220-400 m² ni si se pueden unir locales contiguos: preguntar. Área y precio siguen en blanco porque el anuncio agrupa varias unidades. [22 nov, 21:00] Reapareció en una búsqueda de locales de 280-320 m² en la 24 de Diciembre. En la misma búsqueda el buscador mencionó, sin decir de qué URL sale, una plaza frente a la estación del Metro con locales desde 29 m² hasta 1,712 m² y alquileres desde US$650 al mes; podría ser esta plaza (inferencia, no confirmada). Preguntar qué unidades intermedias hay libres. [24 nov, corrida Este del martes] Reapareció en una búsqueda de plazas nuevas en Tocumen y 24 de Diciembre; el buscador repite el local de 140 m² a US$3,150 en una plaza de 44 locales desde 31.3 m² y aclara que la ficha es de un inmueble usado, no de obra nueva. Sigue sin saberse si hay unidades de 220-400 m². [27 nov, 21:00, corrida Este del viernes] Reapareció en una búsqueda de locales en Nuevo Tocumen. En la misma búsqueda salieron dos anuncios individuales de Plaza Nuevo Tocumen en Encuentra24: 141 m² en planta baja a US$2,850 (30587757) y 190 m² a US$4,650 (30158837), ambos con IDs viejos. Preguntar si son contiguos o si hay unidades de 220-400 m².
+- **Notas:** Anuncio individual, pero sin área, precio ni teléfono en el resultado: solo sirve como pista para llamar. Misma ficha en https://ivasipanama.com/properties/locales-comerciales-en-plaza-nuevo-tocumen/ (de ahí el nombre IVASI). Vigencia no verificable. Corrida del 19 nov, 15:30: la ficha volvió a aparecer en dos búsquedas. El buscador asocia a Plaza Nuevo Tocumen un local de 140 m² a US$3,150 mensuales (~US$22.5/m², cálculo propio: sobre el tope de US$21 y por debajo de 180 m²) y dice que el complejo tiene 44 locales comerciales a partir de 31.3 m²; no quedó claro si ese dato es de esta ficha o de otro portal. No precisa si hay unidades de 220-400 m² ni si se pueden unir locales contiguos: preguntar. Área y precio siguen en blanco porque el anuncio agrupa varias unidades. [22 nov, 21:00] Reapareció en una búsqueda de locales de 280-320 m² en la 24 de Diciembre. En la misma búsqueda el buscador mencionó, sin decir de qué URL sale, una plaza frente a la estación del Metro con locales desde 29 m² hasta 1,712 m² y alquileres desde US$650 al mes; podría ser esta plaza (inferencia, no confirmada). Preguntar qué unidades intermedias hay libres. [24 nov, corrida Este del martes] Reapareció en una búsqueda de plazas nuevas en Tocumen y 24 de Diciembre; el buscador repite el local de 140 m² a US$3,150 en una plaza de 44 locales desde 31.3 m² y aclara que la ficha es de un inmueble usado, no de obra nueva. Sigue sin saberse si hay unidades de 220-400 m². [27 nov, 21:00, corrida Este del viernes] Reapareció en una búsqueda de locales en Nuevo Tocumen. En la misma búsqueda salieron dos anuncios individuales de Plaza Nuevo Tocumen en Encuentra24: 141 m² en planta baja a US$2,850 (30587757) y 190 m² a US$4,650 (30158837), ambos con IDs viejos. Preguntar si son contiguos o si hay unidades de 220-400 m². [30 nov, 21:00, corrida Este del lunes] Reapareció en la búsqueda «antiguo Justo y Bueno» de Tocumen (el resultado no lo relaciona con Justo & Bueno): local de 140 m² en una plaza de 44 locales con seguridad 24 horas sobre la Panamericana. Dato nuevo: el anuncio cita entre los comercios de la plaza a El Machetazo, Cochez, Pollo Tropical, Banco General y Little Caesars. Si El Machetazo está dentro de Plaza Nuevo Tocumen, es competencia directa para cualquier local de esa plaza (incluidos Encuentra24 30587757 y 30158837): confirmarlo antes de llamar.
 
-### B25 · Las Mañanitas — Silver Plaza (ficha RE/MAX titulada "$ 2,150.00")
+### B26 · Las Mañanitas — Silver Plaza (ficha RE/MAX titulada "$ 2,150.00")
 - **Datos:** área n/d · US$2,150/mes · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Silver Plaza, zona de Las Mañanitas, cerca de la estación de Metro y de las salidas de los corredores Norte y Sur
 - **Contacto:** RE/MAX (teléfono en el anuncio)
 - **Anuncio:** <https://remax-centralamerica.com/003033097063>
 - **Confirmar en la llamada:** área arrendable; que sea planta baja a pie de calle
-- **Notas:** Prioridad baja. Área NO aparece en el resultado y la ficha tiene formato residencial (1 habitación, 1 baño), por lo que el dato no es fiable para un local; por el precio probablemente sea un local pequeño. Incluido solo por la cercanía a la estación de Metro. Sin teléfono ni fecha en el resultado. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de Galerías Panamericana y Plaza Las Mañanitas; el resumen dice que Silver Plaza queda cerca de la estación del Metro de Las Mañanitas, con acceso desde la Panamericana y los corredores. Sin teléfono.
+- **Notas:** Prioridad baja. Área NO aparece en el resultado y la ficha tiene formato residencial (1 habitación, 1 baño), por lo que el dato no es fiable para un local; por el precio probablemente sea un local pequeño. Incluido solo por la cercanía a la estación de Metro. Sin teléfono ni fecha en el resultado. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de Galerías Panamericana y Plaza Las Mañanitas; el resumen dice que Silver Plaza queda cerca de la estación del Metro de Las Mañanitas, con acceso desde la Panamericana y los corredores. Sin teléfono. [30 nov, 21:00, corrida Este del lunes] Reapareció solo como enlace en una búsqueda de Las Mañanitas; sin datos nuevos. En otra búsqueda el buscador ubicó en Silver Plaza un local de 100 m² en planta baja a US$1,500 negociable (parece el aviso Encuentra24 33143111, ya descartado por área).
 
-### B26 · Las Cumbres — Locales disponibles en Alquiler - Las Cumbres - Plaza del Lago - Ciudad del Lago
+### B27 · Las Cumbres — Locales disponibles en Alquiler - Las Cumbres - Plaza del Lago - Ciudad del Lago
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Plaza del Lago, Ciudad del Lago, Las Cumbres
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -436,7 +444,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual con varias unidades: 12 locales 'desde 81.4 m²', sin precisar tamaños mayores ni precios, por eso área y precio quedan en blanco. ANUNCIO VIEJO (agosto de 2024): verificar vigencia. Sirve sobre todo como vía de contacto para preguntar por el local de 260 m² con bahía de carga de Ciudad del Lago (registro aparte), que puede ser de esta misma plaza; llamar una sola vez por los dos. Los avisos de Plaza del Lago aparecen firmados por Proyectos Inmobiliarios Corona, pero el resultado no lo liga expresamente a este anuncio. En la misma plaza hubo un local de 3,058 m² a US$32,000/mes (anuncio 31152710, fuera de rango; un resultado dice que ya no está disponible).
 
-### B27 · Ernesto Córdoba Campos — Se Alquilan Locales en Villa Zaita Mall - US$2,700 USD
+### B28 · Ernesto Córdoba Campos — Se Alquilan Locales en Villa Zaita Mall - US$2,700 USD
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta baja · ola 1 · 5/9 puntos
 - **Ubicación:** Villa Zaita Mall, Villa Zaita
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -444,7 +452,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS
 - **Notas:** Anuncio con varias unidades: locales 'desde 101 m²' en planta baja y un precio de US$2,700 en el título, sin saber a qué unidad corresponde; por eso área y precio quedan en blanco. Si los US$2,700 fueran de la unidad de 101 m², serían ~US$26.7/m² (cálculo propio), sobre el tope de US$21/m². Preguntar si hay una unidad de 220-400 m² en planta baja y a qué precio. Es un centro comercial ('mall'): verificar si es plaza abierta de barrio o mall cerrado, y si ya tiene supermercado ancla. Anuncio en el sitio dk-realty.com (el nombre del corredor no aparece literalmente en el resultado). Colliers tiene otra ficha del mismo centro: https://www.colliers.com/es-pa/propiedades/villa-zaita-mall/pan-villa-zaita/pan7000219 (sin área ni precio en el resultado). Sin fecha ni teléfono. La cercanía a la estación de Metro Villa Zaita no aparece en el resultado.
 
-### B28 · Pacora — Local commercial rental (Pacora; título de la versión en inglés del anuncio)
+### B29 · Pacora — Local commercial rental (Pacora; título de la versión en inglés del anuncio)
 - **Datos:** área n/d · US$650/mes · US$/m² n/d · planta baja · ola 1 · 5/9 puntos
 - **Ubicación:** Pacora (ubicación exacta no ligada a esta URL en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -452,7 +460,7 @@
 - **Confirmar en la llamada:** área arrendable
 - **Notas:** Solo sirve como pista: anuncio individual sin área, precio, planta ni teléfono en el resultado. PROBABLEMENTE CHICO: en la misma búsqueda el buscador describe 'en el centro de Pacora un inmueble de 176 m² con un local de 650 dólares', en zona de alto flujo vehicular y peatonal; no quedó ligado a esta URL, pero si es este anuncio queda por debajo de 180 m². Abrir el anuncio antes de llamar. El ID es alto (33.07 millones), como el de los anuncios recientes. [20 nov, 05:00] Reapareció en una búsqueda de Pacora, sin área ni precio ligados a la URL. [22 nov, 21:00] Reapareció en una búsqueda del Centro Comercial Pacora; el buscador repite 'en el centro de Pacora', zona de alto flujo vehicular y peatonal, sin teléfono, área ni precio ligados a la URL. [24 nov, corrida Este del martes] Reapareció en una búsqueda de plazas nuevas; esta vez el buscador liga a este anuncio de Pacora 'un local comercial en planta baja a US$650 al mes', sin área. Coincide con el 'local de 650 dólares' en un inmueble de 176 m² del centro de Pacora anotado antes: lo más probable es que quede por debajo de 180 m² y no sirva para la tienda completa. [28 nov, corrida Este del sábado] Reapareció en una búsqueda de Pacora. El buscador lo resume como 'Centro de Pacora, 176 m² y 42 m²' a US$650. No queda claro qué unidad se alquila a ese precio; las dos quedan por debajo de 180 m².
 
-### B29 · Ernesto Córdoba Campos — Shopping house in Villa Zaita main street near the metro (AA) (título de la versión en inglés del anuncio)
+### B30 · Ernesto Córdoba Campos — Shopping house in Villa Zaita main street near the metro (AA) (título de la versión en inglés del anuncio)
 - **Datos:** área n/d · US$3,200/mes · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Villa Zaita, sobre la calle principal y cerca del Metro, según el título
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -460,7 +468,7 @@
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; área arrendable; que sea planta baja a pie de calle
 - **Notas:** ÁREA EN BLANCO: el resultado solo da el terreno (830 m²) para este anuncio, no el área construida. Por terreno, estacionamientos y ubicación es probablemente la misma casa comercial de dos niveles y ~400 m² de construcción del anuncio 31792894 (registro aparte): llamar una sola vez por los dos. NO ES UN LOCAL DE PLAZA: casa comercial (sección de casas de Encuentra24); confirmar área de planta baja y si sirve como local de venta. Si los US$3,200 corresponden a 400 m², serían ~US$8/m² (cálculo propio). El mismo inmueble sale a US$3,500/mes en Mitula, Inmopanama y el sitio de Galceb Group (uno fechado el 30 de julio de 2026): preguntar cuál precio rige y si incluye mantenimiento e ITBMS. Otro anuncio dice que queda a 50 m de la estación de Metro Villa Zaita. Las siglas '(AA)' del título sugieren un corredor distinto al del otro anuncio; no se ve su nombre. Sin teléfono ni fecha en el resultado.
 
-### B30 · 24 de Diciembre — Local de 204 m² en La Doña (título exacto no visible en el resultado)
+### B31 · 24 de Diciembre — Local de 204 m² en La Doña (título exacto no visible en el resultado)
 - **Datos:** 204 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** La Doña, 24 de Diciembre (sin dirección en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -468,7 +476,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO: buscar la ficha de 204 m² en la página. FUERA DE RANGO (204 m², bajo el mínimo de 220). Solo se conocen las expensas (USD 459/mes), no el alquiler. Puede ser el mismo local de 200 m² en planta baja de Arturo Jordan en Plaza La Doña (Encuentra24 31966156, US$5,200 + mantenimiento): si es así, el alquiler supera el tope. Los locales de planta baja en La Doña que salieron en esta corrida rondan US$26/m². Planta, fecha y contacto no aparecen.
 
-### B31 · 24 de Diciembre — Se alquilan locales comerciales en la 24 de Diciembre - US$1,600 USD
+### B32 · 24 de Diciembre — Se alquilan locales comerciales en la 24 de Diciembre - US$1,600 USD
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Plaza en la 24 de Diciembre (el resultado no da el nombre)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -476,7 +484,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual en el sitio de un corredor (dominio kwobarrio.inmo.co; el nombre del corredor no aparece en el resultado). Agrupa 37 locales sin precisar tamaños, por eso área y precio van en blanco; los US$1,600 del título no dicen a qué unidad corresponden. PROBABLEMENTE CHICOS: con 37 locales libres y ese precio, lo más probable es que midan menos de 180 m² (inferencia): preguntar si hay unidades de 220-400 m², o contiguas que se puedan unir, y por la planta, el estacionamiento y el acceso para camión. Podría ser Plaza Nuevo Tocumen (44 locales desde 31.3 m², ya en la base) u otra plaza: confirmar el nombre. Anunciante, teléfono y fecha no aparecen.
 
-### B32 · Ernesto Córdoba Campos — Alquiler de local en PLAZA VILLA ZAITA
+### B33 · Ernesto Córdoba Campos — Alquiler de local en PLAZA VILLA ZAITA
 - **Datos:** área n/d · US$1,400/mes · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Plaza Villa Zaita, Ernesto Córdoba Campos
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -484,7 +492,7 @@
 - **Confirmar en la llamada:** área arrendable; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual. Área, planta, fecha y contacto no aparecen. Con US$1,400/mes probablemente es un local pequeño: preguntar el área y si hay locales contiguos para unir. No confirmado si 'Plaza Villa Zaita' es el mismo complejo que Villa Zaita Mall (aviso de dk-realty en la base); si es un mall, revisar si cumple el criterio de tipo.
 
-### B33 · Las Cumbres — LOCALES EN LAS CUMBRES/LA CABIMA VIA TRANSISTMICA - US$1,000 USD
+### B34 · Las Cumbres — LOCALES EN LAS CUMBRES/LA CABIMA VIA TRANSISTMICA - US$1,000 USD
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** La Cabima, sobre la Vía Transístmica, frente al McDonald's y la estación de servicio Delta
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -492,7 +500,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** El anuncio agrupa DOS locales (unos 200 m² de área abierta y 175 m² techados) y no dice a cuál corresponde el precio de US$1,000 que muestra el título, así que área y precio quedan en blanco. Ojo: el de 200 m² es 'área abierta' (puede no ser techada) y el techado tiene 175 m², por debajo del rango; solo serviría si se pueden unir. El portal lo clasifica en Las Cumbres; La Cabima puede pertenecer al corregimiento de Alcalde Díaz (no confirmado; ambas zonas son ola 1). Sin fecha ni contacto en el resultado. [24 nov, corrida Norte y San Miguelito del martes] Reapareció en una búsqueda de Las Cumbres sobre la Vía Transístmica con otra descripción: 'área abierta hacia el frente de 200 mts2 que se puede techar' y un área cerrada de 45 m², a 'US$1,000 Mensual'. No coincide con la descripción anterior (175 m² techados): preguntar cuánto está techado de verdad. Si lo techado son 45 m², no sirve sin construir. Área y precio siguen en blanco por la contradicción.
 
-### B34 · Tocumen — LOCAL COMERCIAL - LA SIESTA TOCUMEN - US$2,440 USD
+### B35 · Tocumen — LOCAL COMERCIAL - LA SIESTA TOCUMEN - US$2,440 USD
 - **Datos:** área n/d · US$2,440/mes · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** La Siesta, Tocumen (según el título; dirección no indicada)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -500,15 +508,15 @@
 - **Confirmar en la llamada:** área arrendable; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual en el sitio de un corredor (dominio capital-bienesraices.com; el resumen no nombra al anunciante). Solo se conocen el título, el precio y el enlace: abrir la ficha antes de llamar. ÁREA DESCONOCIDA: a US$2,440 entraría en el rango de alquiler si mide entre unos 160 y 300 m² (cálculo propio). La URL dice 'lote-comercial', pero el título dice 'LOCAL COMERCIAL' y el mismo sitio usa 'lote-comercial' en la URL de un local de Plaza Las Américas, así que parece una etiqueta genérica: confirmar que sea local construido en planta baja. La Siesta queda junto al aeropuerto de Tocumen. En la misma búsqueda el buscador mencionó en La Siesta locales de 105 a 155 m² a US$840-1,240 en Plaza Santa Fe (Inmopanamá) y uno de unos 900 m² sobre la vía principal a US$3,200 (BienesOnLine), sin ligarlos a esta ficha. Sin fecha ni teléfono en el resultado.
 
-### B35 · Las Mañanitas — ALQUILER LOCALES COMERCIALES EN LAS MAÑANITAS
+### B36 · Las Mañanitas — ALQUILER LOCALES COMERCIALES EN LAS MAÑANITAS
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Las Mañanitas, Tocumen (dirección no indicada en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
 - **Anuncio:** <https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/alquiler-locales-comerciales-en-las-mananitas/32519254>
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
-- **Notas:** Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. El título en plural sugiere varias unidades. POSIBLE MISMO ANUNCIANTE que 'ALQUILER LOCAL COMERCIAL EN MAÑANITAS (ref. 26-6516)' (Encuentra24 32519383), que ya está en la base: los ID son casi consecutivos y ese aviso está dentro de un parque logístico (inferencia, no confirmada); si es el mismo complejo, verificar frente a la vía y acceso de público. En las búsquedas de Las Mañanitas de esta corrida casi todo lo demás fueron galeras o locales de 54-137 m². Sin anunciante, teléfono ni fecha en el resultado. [23 nov, corrida Este del lunes] Reapareció solo como enlace en una búsqueda de Las Mañanitas, sin datos nuevos. [24 nov, corrida Este del martes] Reapareció solo como enlace en una búsqueda de Las Mañanitas, sin datos nuevos. [25 nov, corrida Este del miércoles] Reapareció en una búsqueda de Las Mañanitas. Esta vez el buscador liga a esta URL 'locales comerciales en planta baja de 53 m²' a '$5,000,000' para venta o alquiler, con US$45 de mantenimiento mensual (el precio parece de venta o un error). Como el título habla de varios locales, área y precio siguen en blanco; si todas las unidades son de unos 53 m², no sirve para la tienda salvo que se unan varias contiguas. [27 nov, corrida Norte y San Miguelito del viernes] Reapareció solo como enlace en una búsqueda de Milla 8, sin datos nuevos. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de administradoras de plazas; sin datos nuevos.
+- **Notas:** Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. El título en plural sugiere varias unidades. POSIBLE MISMO ANUNCIANTE que 'ALQUILER LOCAL COMERCIAL EN MAÑANITAS (ref. 26-6516)' (Encuentra24 32519383), que ya está en la base: los ID son casi consecutivos y ese aviso está dentro de un parque logístico (inferencia, no confirmada); si es el mismo complejo, verificar frente a la vía y acceso de público. En las búsquedas de Las Mañanitas de esta corrida casi todo lo demás fueron galeras o locales de 54-137 m². Sin anunciante, teléfono ni fecha en el resultado. [23 nov, corrida Este del lunes] Reapareció solo como enlace en una búsqueda de Las Mañanitas, sin datos nuevos. [24 nov, corrida Este del martes] Reapareció solo como enlace en una búsqueda de Las Mañanitas, sin datos nuevos. [25 nov, corrida Este del miércoles] Reapareció en una búsqueda de Las Mañanitas. Esta vez el buscador liga a esta URL 'locales comerciales en planta baja de 53 m²' a '$5,000,000' para venta o alquiler, con US$45 de mantenimiento mensual (el precio parece de venta o un error). Como el título habla de varios locales, área y precio siguen en blanco; si todas las unidades son de unos 53 m², no sirve para la tienda salvo que se unan varias contiguas. [27 nov, corrida Norte y San Miguelito del viernes] Reapareció solo como enlace en una búsqueda de Milla 8, sin datos nuevos. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de administradoras de plazas; sin datos nuevos. [30 nov, 21:00, corrida Este del lunes] Reapareció solo como enlace en una búsqueda de Las Mañanitas; sin datos nuevos.
 
-### B36 · Pacora — LOCALES COMERCIALES SANTA ELENA DESDE 57MTS - US$1,195 USD
+### B37 · Pacora — LOCALES COMERCIALES SANTA ELENA DESDE 57MTS - US$1,195 USD
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Santa Elena; el sitio lo clasifica en Pacora (URL 'local-alquiler-pacora'). Dirección exacta no indicada
 - **Contacto:** 6760-8195
@@ -516,7 +524,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Agrupa varios locales 'desde 57 m²' sin precisar tamaños: por eso área y precio van en blanco; los US$1,195 del título corresponderían a la unidad más chica (inferencia). PROBABLEMENTE CHICOS: preguntar si hay una unidad de 220-400 m² o locales contiguos que se puedan unir, en qué plaza y planta están, y si Santa Elena queda de verdad en Pacora. Anuncio individual en el sitio de un corredor (grupogestioninmobiliario.com; el nombre del corredor no aparece en el resultado). El teléfono es el de la agencia según el resumen del buscador. Sin fecha en el resultado: verificar vigencia.
 
-### B37 · Alcalde Díaz — Se Alquila local comercial en Plaza Milla 8
+### B38 · Alcalde Díaz — Se Alquila local comercial en Plaza Milla 8
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Plaza Milla 8 (Encuentra24 lo clasifica en Milla 8)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -524,7 +532,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual distinto del 32394504 (130 m² a US$1,250) y de los 32713168 y 32621303 de la misma plaza. Solo se conoce el título: abrir la ficha antes de llamar. Los demás locales de Plaza Milla 8 en la base miden de 130 a 210 m², varios con mezzanine, así que probablemente este también quede por debajo de 220 m²: preguntar el área, si es planta baja y si hay locales contiguos para unir. El número de anuncio es anterior al de las otras fichas de la plaza: puede ser un aviso más viejo. Se agrupa en Alcalde Díaz, como las demás fichas de Milla 8. Sin fecha ni contacto en el resultado. Hallado el 23 nov. [28 nov, corrida Norte y San Miguelito del sábado] Reapareció en una búsqueda de locales en Milla 8. Un resumen menciona 'un local de Plaza Milla 8 a US$1,275 con mezzanine', sin área y sin atribuirlo con certeza a esta URL: podría ser este aviso. No se cargó el precio por esa duda. Sigue sin área.
 
-### B38 · Ernesto Córdoba Campos — Se alquila local comercial en Villa Zaita
+### B39 · Ernesto Córdoba Campos — Se alquila local comercial en Villa Zaita
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Villa Zaita
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -532,7 +540,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Solo se conocen el título y el enlace: abrir la ficha antes de llamar. Es el sitio compreoalquilepanama.com, distinto del portal Compreoalquile (compreoalquile.com). Una búsqueda por el título exacto no devolvió más datos. No se sabe si es uno de los locales de Villa Zaita que ya están en la base (Plaza Villa Zaita a US$1,400, Villa Zaita Mall a US$2,700, Coworkers Realty): comparar al abrirla. Sin fecha ni contacto. Hallado el 23 nov. [24 nov, corrida Norte y San Miguelito del martes] Reapareció solo como enlace en una búsqueda de plazas nuevas en Villa Zaita, sin datos nuevos.
 
-### B39 · Ernesto Córdoba Campos — Plaza Villa Zaita: locales desde 79 m² en alquiler o venta (BRCOT)
+### B40 · Ernesto Córdoba Campos — Plaza Villa Zaita: locales desde 79 m² en alquiler o venta (BRCOT)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Plaza Villa Zaita, Villa Zaita (dirección exacta no indicada en el resultado)
 - **Contacto:** BRCOT (teléfono en el anuncio)
@@ -540,7 +548,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Página del proyecto (no de un local en particular) que ofrece varias unidades 'desde 79 m²' en alquiler o venta; por eso área y precio van en blanco. Referencias del mismo resumen, de otros portales: un local de 79 m² en Plaza Villa Zaita a USD 1,400 con 20 estacionamientos (Compreoalquile) y alquileres de $1,000 para locales de 79 y 86 m² (portal no indicado). En venta, Acobir muestra 86 m² desde US$177,120 (https://www.acobir.com/en/projects/list/plaza-villa-zaita/). Las unidades son chicas: solo serviría si se pueden unir 3 o 4 locales contiguos en planta baja (unos 240-340 m²). Preguntar cuántas quedan libres y si son contiguas. Puede ser la misma plaza del aviso de Encuentra24 'Alquiler de local en PLAZA VILLA ZAITA' (US$1,400), que ya está en la base, y quizá la 'Plaza Zaita' de Proyecta sobre la Av. Boyd Roosevelt (no confirmado). Sin teléfono en el resultado. Hallado el 24 nov (ángulo del martes: plazas nuevas).
 
-### B40 · Tocumen — ALQUILER LOCALES PARA ESTRENAR NUEVO TOCUMEN 35-89.M2 VV - US$1,300 USD
+### B41 · Tocumen — ALQUILER LOCALES PARA ESTRENAR NUEVO TOCUMEN 35-89.M2 VV - US$1,300 USD
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Nuevo Tocumen, plaza nueva cerca de la estación Nuevo Tocumen de la Línea 2 del Metro (según el resumen del buscador)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -548,7 +556,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual en el sitio de un corredor (myminmobiliariamonteria.com, el mismo dominio del aviso de 1,000 m² en la 24 de Diciembre que ya está en la base). Agrupa varias unidades de 35 a 89 m² (el resumen dice 38 a 89) y no queda claro a qué unidad corresponden los US$1,300: por eso área y precio van en blanco. MUY CHICO POR UNIDAD: solo serviría uniendo 3 o 4 locales contiguos en planta baja hasta unos 250-300 m². A favor: plaza para estrenar, cerca de una estación del Metro, y el propio aviso sugiere minisúper. Preguntar cuántas unidades quedan libres, si son contiguas y en planta baja, el alquiler por m², el estacionamiento y el acceso para camión. Sin fecha ni teléfono en el resultado. Hallado el 26 nov, corrida Este del jueves. [27 nov, 21:00, corrida Este del viernes] Reapareció en una búsqueda de Nuevo Tocumen. El buscador dice que una oferta de locales nuevos va 'desde 38 m² hasta 89 m²' con 'precio desde $8.00 por metro cuadrado' (parece el mínimo de la plaza, no el de cada unidad); no dice de qué URL sale, pero coincide con este aviso. Confirmar el alquiler por m² de las unidades libres y si hay 3 o 4 contiguas.
 
-### B41 · Pacora — Local rentals in Plaza More Santa Fe - Santa Isabel (Pacora)
+### B42 · Pacora — Local rentals in Plaza More Santa Fe - Santa Isabel (Pacora)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Plaza More, Santa Fe / Santa Isabel, Pacora (según el título; dirección no indicada)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -556,7 +564,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual (la URL que devolvió el buscador termina en '?page=2'; se deja tal cual). PROBABLEMENTE VIEJO: el ID (19.2 millones) es muy bajo frente a los avisos recientes (~33.2 millones) y puede estar vencido. Sin área, alquiler, planta, anunciante ni teléfono. Ola 1 (Pacora): abrir el anuncio para ver si sigue vigente y si hay una unidad de 220-400 m² en planta baja; preguntar qué supermercado queda cerca. Hallado el 27 nov, corrida Este del viernes, en una búsqueda de plazas en construcción en Pacora.
 
-### B42 · Las Mañanitas — Alquiler de local comercial en Las Mañanitas
+### B43 · Las Mañanitas — Alquiler de local comercial en Las Mañanitas
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Las Mañanitas (el resultado no da calle ni plaza)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -564,7 +572,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** PISTA DÉBIL: solo se conoce el título. Abrir la ficha antes de llamar. POSIBLEMENTE VIEJO: el número de ficha (51977) es más bajo que el de fichas del mismo portal que ya figuran como no disponibles (63345, Terranova). Sin anunciante, teléfono ni fecha en el resultado.
 
-### B43 · Las Mañanitas — Local esquinero en planta baja con 10 estacionamientos, Las Mañanitas (título exacto no visible en el resultado)
+### B44 · Las Mañanitas — Local esquinero en planta baja con 10 estacionamientos, Las Mañanitas (título exacto no visible en el resultado)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta baja · ola 1 · 5/9 puntos
 - **Ubicación:** Las Mañanitas (calle y plaza no visibles en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -572,7 +580,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS
 - **Notas:** Dato de página de listado (no salió la URL del anuncio individual): buscar la ficha en el listado. Área y alquiler sin confirmar: los ~450 m² del resumen pueden venir de otra ficha; si son correctos, el local queda fuera del rango aceptable (400-500 m²). Podría ser uno de los locales de Las Mañanitas que ya están en la base (353 m² en Plaza Las Mañanitas, Encuentra24 31151971, o 369 m², ref. 26-6516, Encuentra24 32519383): confirmarlo para no llamar dos veces. Según las pistas hay un supermercado Xtra cerca de Plaza Las Mañanitas.
 
-### B44 · Ernesto Córdoba Campos — Amplio y versátil local comercial en Plaza Villa Zaita (Rent-A-House; título exacto no visible en el resultado) · NUEVO
+### B45 · Ernesto Córdoba Campos — Amplio y versátil local comercial en Plaza Villa Zaita (Rent-A-House; título exacto no visible en el resultado) · NUEVO
 - **Datos:** área n/d · US$1,500/mes · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Plaza Villa Zaita, Villa Zaita (dirección exacta no indicada)
 - **Contacto:** RAH (Rent-A-House); el nombre del agente no aparece (teléfono en el anuncio)
@@ -580,7 +588,15 @@
 - **Confirmar en la llamada:** área arrendable; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO: buscar la ficha en la página de Rent-A-House de locales comerciales en Villa Zaita. Sin área: con US$1,500 al mes probablemente es chico (Plaza Villa Zaita de BRCOT tiene 23 locales desde 79 m², según pistas.md). En la misma búsqueda salió, sin enlace identificado, 'EN ALQUILER LOCAL COMERCIAL # 17 y 18 EN PLANTA BAJA EN PLAZA VILLA ZAITA' (plaza de 23 locales): preguntar si este aviso es el de los locales 17 y 18, cuánto suman juntos y si hay más contiguos libres. Puede ser la misma unidad que Encuentra24 32962042 (US$1,400, misma plaza) a otro precio. pistas.md ubica un antiguo Justo & Bueno en C.C. Plaza Villa Zaita, frente a la panadería La Baguette: preguntar si es esa plaza. Sin fecha ni teléfono. Ola 1. Hallado el 30 nov, corrida Norte y San Miguelito del lunes.
 
-### B45 · La Chorrera — Alquilo Local en La Chorrera Centro 250 m
+### B46 · Las Mañanitas — Local Comercial en Alquiler en Las Mañanitas 27jack202 · NUEVO
+- **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
+- **Ubicación:** Las Mañanitas (sin calle ni plaza en el resultado)
+- **Contacto:** abrir el anuncio para ver el teléfono
+- **Anuncio:** <https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/local-comercial-en-alquiler-en-las-mananitas-27jack202/32967871>
+- **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
+- **Notas:** Hallado en la corrida Este del lunes 30 nov. Anuncio individual, pero sin ningún dato: área, precio, planta, fecha y teléfono no aparecen. El código «27jack» es del mismo anunciante que el aviso de Juan Díaz «27jack3023» (Encuentra24 33149873), que resultó estar en un primer alto de galera y se descartó: confirmar que este sea un local en planta baja y no una bodega. Abrir el anuncio antes de llamar.
+
+### B47 · La Chorrera — Alquilo Local en La Chorrera Centro 250 m
 - **Datos:** 250 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 5/9 puntos
 - **Ubicación:** La Chorrera Centro
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -588,7 +604,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO, no de anuncio individual; hay que ubicar la ficha en la pagina. Area en rango aceptable (220-400). Precio y planta sin dato. En Encuentra24 aparece un 'taller mecanico de 250 m2 en el centro de La Chorrera a $1,800' (ver entrada aparte); no se pudo confirmar si es el mismo inmueble. 20 nov (corrida Oeste): volvió a aparecer en el buscador con la misma URL. El buscador agrega que tiene 7 estacionamientos y no precisa el corregimiento. [22 nov, corrida Oeste del domingo] Reapareció en el listado de Compreoalquile: 'Local comercial · 250m² · 7 Estacionamientos · Alquilo Local en La Chorrera Centro 250 m', con 1 baño; sigue sin precio en el resultado.
 
-### B46 · La Chorrera — Local comercial de 278 m2 en La Chorrera (titulo no visible en el resultado)
+### B48 · La Chorrera — Local comercial de 278 m2 en La Chorrera (titulo no visible en el resultado)
 - **Datos:** 278 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 5/9 puntos
 - **Ubicación:** Proyecto Plaza Panamá Oeste, La Chorrera (según el resultado); dirección no indicada
 - **Contacto:** Rent-A-House (teléfono en el anuncio)
@@ -596,7 +612,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO, no de anuncio individual; hay que ubicar la ficha en la pagina. Area practicamente en el rango ideal (280-350) y 12 estacionamientos, pero faltan precio, barrio y planta. [23 nov, corrida Oeste del lunes] Reapareció en dos búsquedas. Datos nuevos según el resumen del buscador: la ficha de Compreoalquile ('Local comercial · 278m² · 12 Estacionamientos') la publica Rent-A-House y la ubica dentro del proyecto Plaza Panamá Oeste, en La Chorrera; es la misma plaza del local de 376 m² que ya está en la base, del mismo listado. Un primer resumen asoció a esta unidad la planta baja y un alquiler de USD 4,200, pero una búsqueda dirigida no lo confirmó y señaló que el 'USD 1 Expensas' parece un error del portal: el precio sigue en blanco y la planta sin confirmar (si fueran USD 4,200, serían ~US$15.1/m², cálculo propio). Confirmar si Plaza Panamá Oeste es plaza abierta o mall y si queda sobre la Autopista.
 
-### B47 · La Chorrera — Local comercial de 376 m² en Plaza Panamá Oeste (título exacto no visible en el resultado)
+### B49 · La Chorrera — Local comercial de 376 m² en Plaza Panamá Oeste (título exacto no visible en el resultado)
 - **Datos:** 376 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 5/9 puntos
 - **Ubicación:** Plaza Panamá Oeste, La Chorrera (sin dirección en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -604,7 +620,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO: buscar la ficha de 376 m² en la página de Compreoalquile de La Chorrera. Área aceptable (376 m², sobre el ideal). Precio, planta, fecha y contacto no aparecen. Los 100 estacionamientos sugieren un centro comercial grande: confirmar si es plaza abierta o mall y si queda sobre la Autopista (cerca de El Machetazo, B-sí y Xtra) o en un barrio interior.
 
-### B48 · La Chorrera — Alquiler de Local en Chorrera, 379 m² (título según el resumen del buscador)
+### B50 · La Chorrera — Alquiler de Local en Chorrera, 379 m² (título según el resumen del buscador)
 - **Datos:** 379 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 5/9 puntos
 - **Ubicación:** La Chorrera (barrio y calle no indicados en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -612,7 +628,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO: buscar en esa página de Compreoalquile la ficha del local de 379 m². Solo se conoce el área (aceptable, sobre el ideal); alquiler, barrio, planta, fecha, anunciante y teléfono no aparecen. POSIBLE DUPLICADO: por el área se parece al de 376 m² de Plaza Panamá Oeste (otra página de Compreoalquile), al de 370 m² en planta alta de la misma plaza y a los de 375 m² ya en la base (Encuentra24 32275280 y Mitula/Veral): comprobar antes de llamar dos veces. Si queda en el centro o sobre la Autopista, verificar la distancia a El Machetazo, B-sí y Xtra. Hallado el 26 nov, corrida Oeste del jueves.
 
-### B49 · La Chorrera — Local comercial de 400 m² con 6 baños en Plaza Trapichito (título exacto no visible en el resultado)
+### B51 · La Chorrera — Local comercial de 400 m² con 6 baños en Plaza Trapichito (título exacto no visible en el resultado)
 - **Datos:** 400 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 5/9 puntos
 - **Ubicación:** Plaza Trapichito, El Trapichito, La Chorrera (icasas ubica Trapichito en el corregimiento de Herrera); dirección exacta no indicada
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -620,7 +636,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO: buscar la ficha de 400 m² en la página de Inmopanama de Plaza Trapichito. Área en el límite superior del rango aceptable; el alquiler no aparece. Confirmar que sea alquiler y no venta, la planta, el frente a calle y si los 400 m² incluyen otra planta (6 baños). Misma plaza que el de 320 m² (cargado aparte): hacer una sola llamada. COMPETENCIA: pistas.md registra un estudio ambiental para un futuro Súper Carnes en la calle El Trapichito; preguntar si ya abrió y a qué distancia queda. Hallado el 28 nov, corrida Oeste del sábado.
 
-### B50 · Juan Díaz — Copia de Alquiler o Venta Local Comercial en Costa Sur - US$862,000 USD · NUEVO
+### B52 · Juan Díaz — Copia de Alquiler o Venta Local Comercial en Costa Sur - US$862,000 USD
 - **Datos:** 454 m² · US$3,700/mes · US$8.1/m² · planta baja · ola 3 · 5/9 puntos
 - **Ubicación:** Costa Sur, Juan Díaz
 - **Contacto:** Colan Highland (teléfono en el anuncio)
@@ -628,7 +644,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área
 - **Notas:** FUERA DE RANGO por área (454 m²); ~US$8.1/m² (cálculo propio). El título dice «Copia de» y da el precio de venta (US$862,000): puede ser una ficha duplicada o vieja. Probablemente el mismo local que Encuentra24 32539846 y 32539851. OJO, COMPETENCIA: según los resúmenes del buscador sobre los avisos de Costa Sur, el centro tiene como anclas a Supermercados Rey, Panafoto, Arrocha y Planet Fitness, y otro aviso ubica el Centro Comercial Costa Sur cerca de El Machetazo, Raenco y Ashley. Zona Juan Díaz porque la urbanización Costa Sur queda en ese corregimiento (el resultado no lo dice). Hallado el 29 nov, corrida Este del domingo.
 
-### B51 · Juan Díaz — Commercial space for rent, Costa Sur Shopping Center (título tomado del slug de la URL)
+### B53 · Juan Díaz — Commercial space for rent, Costa Sur Shopping Center (título tomado del slug de la URL)
 - **Datos:** 450 m² · US$4,500/mes · US$10/m² · planta n/d · ola 3 · 5/9 puntos
 - **Ubicación:** Centro comercial Costa Sur (según la URL); el resultado no da la dirección ni el corregimiento
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -636,7 +652,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista; se asigna a Juan Díaz porque la urbanización Costa Sur queda en ese corregimiento (el resultado no lo dice). FUERA DE RANGO por área (450 m², sobre 400), pero ~US$10/m² (cálculo propio) y el total entra en presupuesto: preguntar si se puede dividir o alquilar unos 300 m². OJO: está dentro de un centro comercial con tiendas ancla; confirmar que no sea un mall grande, si alguna ancla es un supermercado de cadena (competencia directa) y si el local da a la calle o al estacionamiento. Área y precio salen del resumen del buscador, no del texto literal del anuncio: confirmar. Planta, anunciante, teléfono y fecha no aparecen. ID reciente (33.0 millones). Hallado el 27 nov, corrida Este del viernes. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de administradoras (Costa Sur). El resumen repite US$4,500 + 7% ITBMS, publicado en julio de 2026, y da como anclas del centro a Supermercados Rey, Panafoto, Arrocha y Planet Fitness, con 741 estacionamientos: hay un supermercado de cadena en el mismo centro. No apareció la administración del centro.
 
-### B52 · Juan Díaz — LGU-Alquiler de local comercial (planta baja) en Costa Sur, Plaza Costa Sur. · NUEVO
+### B54 · Juan Díaz — LGU-Alquiler de local comercial (planta baja) en Costa Sur, Plaza Costa Sur.
 - **Datos:** 200 m² · US$2,500/mes · US$12.5/m² · planta baja · ola 3 · 5/9 puntos
 - **Ubicación:** Plaza Costa Sur, urbanización Costa Sur, Juan Díaz
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -644,7 +660,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área
 - **Notas:** FUERA DE RANGO por área (200 m², bajo el mínimo de 220). ~US$12.5/m² (cálculo propio). Mantenimiento «US$1/mes» según la ficha (probablemente US$1/m²; confirmar). 10 estacionamientos. Otro resumen del buscador lo describe al lado de El Machetazo y con publicación del 23/04/2026. OJO, COMPETENCIA: según los resúmenes del buscador sobre los avisos de Costa Sur, el centro tiene como anclas a Supermercados Rey, Panafoto, Arrocha y Planet Fitness, y otro aviso ubica el Centro Comercial Costa Sur cerca de El Machetazo, Raenco y Ashley. Zona Juan Díaz porque la urbanización Costa Sur queda en ese corregimiento (el resultado no lo dice). Sin anunciante ni teléfono en el resultado. Hallado el 29 nov, corrida Este del domingo.
 
-### B53 · Juan Díaz — Se Vende o Alquila Local Comercial en CENTRO COMERCIAL LOS PUEBLOS
+### B55 · Juan Díaz — Se Vende o Alquila Local Comercial en CENTRO COMERCIAL LOS PUEBLOS
 - **Datos:** 333 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 5/9 puntos
 - **Ubicación:** Centro Comercial Los Pueblos, Juan Díaz
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -652,7 +668,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista, prioridad baja. Anuncio individual publicado en la sección de ventas (venta o alquiler). Alquiler NO aparece en el resultado. Área ideal, pero está dentro de un centro comercial grande, no en plaza de barrio: puede no cumplir el criterio de tipo. Sin teléfono en el resultado. Corrida del 19 nov, 15:30: volvió a aparecer en el buscador, sin datos nuevos. [20 nov, 05:00] Reapareció en tres búsquedas de Juan Díaz, sin datos nuevos. [20 nov, 21:00] Reapareció en búsquedas de Villa Catalina/Las Acacias y de San Pedro (Juan Díaz), sin datos nuevos. [21 nov, noche] Reapareció en una búsqueda de antiguos locales de Justo & Bueno y en otra de corredores en Juan Díaz, sin datos nuevos. [22 nov, 21:00] Reapareció en una búsqueda de locales de 300 m² en Juan Díaz y en otra de administradoras de plazas, sin datos nuevos. [24 nov, corrida Este del martes] Reapareció en búsquedas de Pedregal y de Juan Díaz; repite 333 m² y venta a US$535,000, sin alquiler. [25 nov, corrida Este del miércoles] Reapareció en búsquedas de Pedregal, de 'antiguo supermercado' en Juan Díaz y Pedregal, de locales de 280 m² en Juan Díaz y de Crystal Plaza, sin datos nuevos. [27 nov, corrida Norte y San Miguelito del viernes] Reapareció en búsquedas de Alcalde Díaz y Villa Lucre (fuera de su zona). Repite 333 m² en venta o alquiler, actualizado el 01/08/2026, sin alquiler. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de Los Pueblos; el resumen repite 333 m² dentro del centro comercial, con precio de venta de US$535,000 y actualización del 01/08/2026. Sigue sin precio de alquiler.
 
-### B54 · San Miguelito — Local de 341 m² en planta baja, Brisas Mall, Brisas del Golf (título exacto no visible en el resultado)
+### B56 · San Miguelito — Local de 341 m² en planta baja, Brisas Mall, Brisas del Golf (título exacto no visible en el resultado)
 - **Datos:** 341 m² · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 5/9 puntos
 - **Ubicación:** Brisas Mall, Brisas del Golf, San Miguelito
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -660,15 +676,15 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS
 - **Notas:** DATO DE LISTADO Y DÉBIL: no hay URL del anuncio individual ni título. La atribución a Compreoalquile es probable pero no está confirmada: la URL es la página de listado de Compreoalquile que salió en las dos búsquedas donde apareció el dato (en una salió además la general, https://www.compreoalquile.com/locales-comerciales-en-alquiler-en-san-miguelito.html); el buscador no precisa en cuál está la ficha. PRECIO EN CONFLICTO, por eso va en blanco: un resultado da US$1,900 para un local de 341 m² y otro dice que una página de icasas muestra US$7,500 para un local de 341 m²; ninguna cifra quedó ligada con certeza a este local. US$7,500 serían ~US$22/m² (cálculo propio), parecido al local de 73 m² del mismo centro (US$1,583, ~US$21.7/m²), y quedarían sobre el tope de US$21/m² y sobre el máximo mensual de ~US$6,500; US$1,900 serían ~US$5.6/m², demasiado bajo para ese centro. Área ideal (341 m²) y planta baja. Puede ser del mismo anunciante que el local de 253 m² de Brisas Mall que ya está en la base (mismo centro, también planta baja): preguntar por los dos en una sola llamada. Está dentro de un centro comercial (Brisas Mall): verificar si califica como plaza de barrio. Sin anunciante, teléfono ni fecha. Zona oportunista. PISTA APARTE SIN ENLACE: 'tres locales integrados en un solo espacio completamente abierto', con planta baja de 350 m² y mezanine de 288 m², a US$4,750 + ITBMS y US$744.25 de mantenimiento; el buscador lo mencionó junto a este local, pero no confirma que sea de Brisas Mall ni dio su URL. [23 nov] Reapareció en dos búsquedas (Los Andes y Brisas del Golf); el resumen repite 'local de 341m2 de area cerrada en planta baja' en Brisas Mall y dice que un directorio lo lista en alquiler. Sigue sin precio. Según Infoguía, Justo & Bueno tuvo una tienda en el edificio Brisas Mall (Rufina Alfaro): preguntar si este local o el de 253 m² es el que dejó la cadena. [25 nov, corrida Norte y San Miguelito del miércoles] Volvió a aparecer en una búsqueda de locales cerca de las estaciones de San Miguelito y Los Andes: el resumen dice que hay 'varios anuncios de locales en planta baja en Brisas Mall, con tamaños desde 116 m² hasta 341 m²'. Sigue sin precio.
 
-### B55 · Juan Díaz — Local comercial de 300 m² con 20 estacionamientos, Juan Díaz (título exacto no visible en el resultado)
+### B57 · Juan Díaz — Local comercial de 300 m² con 20 estacionamientos, Juan Díaz (título exacto no visible en el resultado)
 - **Datos:** 300 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 5/9 puntos
 - **Ubicación:** Juan Díaz; el buscador lo asocia con Los Pueblos (zona de la vía Domingo Díaz), sin confirmar
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
 - **Listado donde aparece:** <https://www.compreoalquile.com/locales-comerciales-en-alquiler-q-los-pueblos.html>
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
-- **Notas:** DATO DE LISTADO DÉBIL: el buscador no precisó en cuál de dos páginas de Compreoalquile sale la ficha; probar en esta (locales en Los Pueblos) y en https://www.compreoalquile.com/propiedades-en-alquiler-en-juan-diaz.html. Área ideal (300 m²) y 20 estacionamientos, pero no aparecen precio, planta, calle, fecha ni contacto. Posibles duplicados en la base: Crystal Plaza, frente a Los Pueblos (Encuentra24 31243554, sin área), y el local de 333 m² del Centro Comercial Los Pueblos (Encuentra24 32576658, venta o alquiler). Los Pueblos es un centro comercial grande (dato general): confirmar que el local no esté dentro del complejo y qué supermercado de cadena queda cerca. Zona oportunista. [26 nov, 21:00, corrida Este del jueves] Reapareció en una búsqueda de locales de 280-300 m² en Juan Díaz: 'Local comercial · 300m² · 20 Estacionamientos', con la dirección dada solo como un código genérico (BP02352); sigue sin precio, calle ni planta.
+- **Notas:** DATO DE LISTADO DÉBIL: el buscador no precisó en cuál de dos páginas de Compreoalquile sale la ficha; probar en esta (locales en Los Pueblos) y en https://www.compreoalquile.com/propiedades-en-alquiler-en-juan-diaz.html. Área ideal (300 m²) y 20 estacionamientos, pero no aparecen precio, planta, calle, fecha ni contacto. Posibles duplicados en la base: Crystal Plaza, frente a Los Pueblos (Encuentra24 31243554, sin área), y el local de 333 m² del Centro Comercial Los Pueblos (Encuentra24 32576658, venta o alquiler). Los Pueblos es un centro comercial grande (dato general): confirmar que el local no esté dentro del complejo y qué supermercado de cadena queda cerca. Zona oportunista. [26 nov, 21:00, corrida Este del jueves] Reapareció en una búsqueda de locales de 280-300 m² en Juan Díaz: 'Local comercial · 300m² · 20 Estacionamientos', con la dirección dada solo como un código genérico (BP02352); sigue sin precio, calle ni planta. [30 nov, 21:00, corrida Este del lunes] Reapareció en una búsqueda de Juan Díaz y Pedregal («Local comercial · 300m² · 20 Estacionamientos»), sin precio, calle ni planta. En el mismo resultado sale uno de 277 m² con 4 estacionamientos, probablemente el de Crystal Plaza que ya está anotado (en venta); no se guarda aparte.
 
-### B56 · Juan Díaz — Local de 300 m² en dos niveles, Costa del Este (título exacto no visible en el resultado)
+### B58 · Juan Díaz — Local de 300 m² en dos niveles, Costa del Este (título exacto no visible en el resultado)
 - **Datos:** 300 m² · alquiler n/d · US$/m² n/d · planta varios niveles · ola 3 · 5/9 puntos
 - **Ubicación:** Costa del Este, Juan Díaz (sin dirección en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -676,7 +692,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; cuánto mide la planta baja sola
 - **Notas:** DATO DE LISTADO: buscar la ficha en la página de Mitula de Costa del Este. Los 300 m² suman dos niveles: la planta baja mide 180 m², por debajo del rango aceptable para la sala. Precio, dirección, fecha y contacto no aparecen. Costa del Este es una zona de ingresos altos y oficinas, lejos del perfil de vivienda densa del proyecto (dato general): baja prioridad aunque pertenezca a Juan Díaz.
 
-### B57 · San Miguelito — Alquiler de Local Comercial de 290mts2 en Los Andes Mall
+### B59 · San Miguelito — Alquiler de Local Comercial de 290mts2 en Los Andes Mall
 - **Datos:** 290 m² · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 5/9 puntos
 - **Ubicación:** Los Andes Mall, San Miguelito; según el resumen, cerca de los elevadores y visible desde la entrada principal
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -684,7 +700,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS
 - **Notas:** DATO DE LISTADO: buscar la ficha de 290 m² en la página de BienesOnLine de locales en alquiler en San Miguelito. OJO CON EL TIPO: está DENTRO de Los Andes Mall (cerca de los elevadores, según el resumen) y el criterio excluye locales dentro de malls grandes; se guarda porque el área es ideal y el mall queda junto a la estación Los Andes del Metro (dato general, no del anuncio). Preguntar si tiene acceso desde la calle o el estacionamiento y por dónde entraría el camión de reparto. Sin precio, fecha, anunciante ni teléfono. Puede ser la misma unidad que el aviso de Capital Bienes Raíces en Los Andes Mall a US$2,500 (agregado aparte, sin área): no confirmado. Zona oportunista. Hallado el 23 nov. [24 nov, corrida Norte y San Miguelito del martes] Reapareció en una búsqueda por la estación Los Andes (un local de 290 m² en Los Andes Mall en BienesOnLine), sin precio ni otros datos nuevos. [30 nov, corrida Norte y San Miguelito del lunes] Reapareció en una búsqueda por la estación Los Andes: el resumen vuelve a citar 'a 290 m² space' en Los Andes Mall, sin precio. Sin datos nuevos.
 
-### B58 · La Chorrera — Commercial premises for rent from 168m2 on the highway La Chorrera (DR) (titulo tomado del slug de la URL)
+### B60 · La Chorrera — Commercial premises for rent from 168m2 on the highway La Chorrera (DR) (titulo tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Barrio Colón, La Chorrera; junto a la carretera/autopista Arraiján-La Chorrera
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -692,7 +708,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Se anuncian locales desde 168 m²; área y precio van en blanco porque el anuncio agrupa varias unidades. Según el buscador, los US$3,597.34 corresponden a la unidad de 168.10 m² (~US$21.39/m²); en el mismo desarrollo hay una de 181.50 m² a US$3,884.10 y una de 600 m² a US$12,840 (ver anuncio 33157966). Todas rondan US$21.40/m², apenas sobre el tope de US$21/m², y ninguna cae en 220-400 m²: preguntar si hay una unidad intermedia o si se pueden unir dos contiguas. En una corrida anterior apareció 'un local de 210 m2 en Barrio Colon a USD 3,045/mes' (~US$14.50/m2) sin URL individual; no volvió a aparecer y no se confirmó que sea de este proyecto. UBICACIÓN MENOS PREFERIDA: sobre la Autopista, donde están las tiendas grandes nuevas. El sufijo (DR) coincide con el de un anuncio de Veral Real Estate; posible mismo corredor, no confirmado. [20 nov, corrida Oeste de la tarde] Reapareció: el buscador repite la unidad de 168 m² sobre la autopista Arraiján-La Chorrera a US$3,597. [23 nov, corrida Oeste del lunes] Reapareció en la búsqueda de Barrio Colón: unidad de 168 m² sobre la carretera Arraiján-La Chorrera a US$3,597 (~US$21.40/m²), sin datos nuevos. [27 nov, corrida Oeste del viernes] Reapareció en la búsqueda de Barrio Colón: locales desde 168 m² sobre la carretera Arraiján-La Chorrera a US$3,597 al mes; el resumen agrega por primera vez «40 estacionamientos». Sin unidades de 220-400 m². [30 nov, corrida Oeste del lunes] Reapareció en la búsqueda de Barrio Colón: unidad de ~168 m² en planta baja a US$3,597 al mes; DATO NUEVO del resumen: mantenimiento de 336.2 (moneda y periodo no indicados, se supone US$ al mes: confirmar). Sigue sin unidades de 220-400 m².
 
-### B59 · La Chorrera — Locales en planta baja de 111 a 306 m², Plaza Los Guayacanes / Uni Plaza
+### B61 · La Chorrera — Locales en planta baja de 111 a 306 m², Plaza Los Guayacanes / Uni Plaza
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta baja · ola 2 · 4/9 puntos
 - **Ubicación:** Plaza Los Guayacanes / Uni Plaza, La Chorrera (dirección no indicada en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -700,7 +716,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS
 - **Notas:** Varias unidades de 111 a 306 m² sin precisar cuál está disponible ni su precio: por eso área y precio van en blanco. Preguntar por la unidad de 306 m² (o por unir locales contiguos) y su alquiler; el rango publicado de US$350-1,700 no dice a qué metraje corresponde. DATO DE LISTADO/AGREGADOR (Mitula); el buscador no precisó en cuál página de Mitula está la ficha (revisar también https://casas.mitula.com.pa/alquiler-locales-comerciales-st-chorrera). No quedó claro si 'Plaza Los Guayacanes' y 'Uni Plaza' son la misma plaza o dos anuncios distintos. Dirección, barrio, anunciante, teléfono y fecha no aparecen. 20 nov (corrida Oeste): volvió a aparecer en el buscador con la misma URL. Se repite el rango de 111 a 306 m² en planta baja y precios de US$350 a US$1,700 en otro anuncio. [26 nov, corrida Oeste del jueves] Reapareció en dos búsquedas de La Chorrera (modo extended): «Metrajes desde 111 m2 hasta 306 m2. Precios de alquiler desde $350 hasta $1700». Un resumen puso ese rango junto al local de 370 m² en planta alta de Plaza Panamá Oeste (Barrio Colón), así que el rango podría ser de esa plaza y no de Los Guayacanes / Uni Plaza: no confirmado. Preguntar por la unidad de 306 m² y en qué plaza está.
 
-### B60 · La Chorrera — Commercial space for rent in Barrio Colon, La Chorrera (RE) (título tomado del slug de la URL)
+### B62 · La Chorrera — Commercial space for rent in Barrio Colon, La Chorrera (RE) (título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Barrio Colón, La Chorrera; con conexión directa a la autopista Arraiján-La Chorrera
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -708,7 +724,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Área y precio en blanco porque el resultado agrupa varias unidades del mismo desarrollo y no quedó ligado cuál es la de esta URL: abrir el anuncio antes de llamar. Lo más probable es que sea la de 600 m² a US$12,840/mes (sala de exhibición, oficina con baño, oficina gerencial y dos áreas de caja; 'más de 90,000 vehículos por día'), que queda FUERA DE RANGO por tamaño y por total. La única unidad cercana al rango es la de 181.50 m² a US$3,884.10 (~US$21.40/m², apenas sobre el tope de US$21/m² y por debajo de 220 m²). Mismo desarrollo que el anuncio 32799024, ya en la base ('desde 168 m²'). UBICACIÓN MENOS PREFERIDA: sobre la Autopista, donde están las tiendas grandes. El ID es alto (33.1 millones), como el de los anuncios recientes. Anunciante y teléfono no aparecen. [20 nov, corrida Oeste de la tarde] Reapareció; el buscador volvió a mencionar 600 m² a US$21.40/m² de construcción cerca de la autopista y de la estación PUMA de Arboledas. [21 nov, corrida Oeste de la tarde] Reapareció; el buscador repite 'on a 600 lot' a US$12,840 y US$21.40/m² de construcción. Sin datos nuevos. [27 nov, corrida Oeste del viernes] Reapareció en la búsqueda de Barrio Colón: 600 m² a US$12,840 al mes con conexión directa a la autopista Arraiján-La Chorrera. Sin datos nuevos.
 
-### B61 · La Chorrera — Alquiler de locales comerciales desde 32 m², La Chorrera, Plaza La Onda y El Fuerte (título tomado del slug de la URL)
+### B63 · La Chorrera — Alquiler de locales comerciales desde 32 m², La Chorrera, Plaza La Onda y El Fuerte (título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Avenida Libertador, zona de Plaza La Onda y El Fuerte, La Chorrera (Barrio Colón según el resultado)
 - **Contacto:** Galceb Group (teléfono en el anuncio)
@@ -716,7 +732,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Se anuncian locales 'desde 32 m²' sin precisar los tamaños disponibles: por eso área y precio van en blanco. El precio de US$2,000 que muestra el resultado no cuadra con una unidad de 32 m² (serían ~US$62/m²): probablemente corresponde a otra unidad; confirmar. PISTA RELACIONADA: en una corrida anterior apareció un local de Galceb en planta baja de 180 m² en Ave. Libertador a US$1,500, sin URL; podría ser una unidad de este mismo anuncio (inferencia, no confirmado): preguntar por esa unidad y por otras de 220-350 m². El anunciante (Galceb Group) se tomó del resumen del buscador y la URL se asoció por el texto del slug ('from 32 mts2 ... Plaza La Onda and El Fuerte'); el resultado no mostraba el título. Confirmar planta, distancia a supermercados de cadena, estacionamiento y acceso de camión. Sin teléfono ni fecha en el resultado. Corrida del 19 nov, 14:30: la URL volvió a aparecer en el buscador, sin datos nuevos. Hay un anuncio gemelo en Burunga ('desde 36 m², Plaza La Onda and El Fuerte', 32758412). 20 nov (corrida Oeste): volvió a aparecer en el buscador con la misma URL. [20 nov, corrida Oeste de la tarde] Reapareció: 'Local Comercial-Desde 32 Mts2', US$2,000, actualizado el 27/07/2026 según el resultado. [21 nov, corrida Oeste de la tarde] Reapareció en varias búsquedas: 'Local Comercial-Desde 32 Mts2', US$2,000, actualizado el 27/07/2026; un resumen lo ubica sobre la Avenida Libertador. ANUNCIANTE EN CONFLICTO: un resumen del buscador lo atribuye a 'Century Administradora', mientras la base lo tenía como Galceb Group; confirmar quién lo publica y si administra la plaza. [23 nov, corrida Oeste del lunes] Reapareció en tres búsquedas: local de 32 m² a US$2,000 (US$63/m² de construcción según el anuncio), sin datos nuevos. [24 nov, corrida Oeste del martes] Reapareció en la búsqueda de Guadalupe: 'Alquiler | Local Comercial-Desde 32 Mts2 | La Chorrera-Plaza La Onda y El Fuerte', US$2,000 al mes. Sin datos nuevos. [25 nov, corrida Oeste del miércoles] Reapareció en dos búsquedas (local para supermercado en La Chorrera y Guadalupe): local de 32 m² en Barrio Colón a US$2,000, actualizado el 27/07/2026. Sin datos nuevos. [26 nov, corrida Oeste del jueves] Reapareció en la búsqueda de Plaza Victoria y Valle Dorado: locales desde 32 m² a US$2,000, 1 baño, acceso 24/7 y amplio estacionamiento sobre la Avenida Libertador; actualizado el 27/07/2026. Sin datos nuevos. [27 nov, corrida Oeste del viernes] Reapareció en la búsqueda de plazas nuevas en La Chorrera: local desde 32 m² a US$2,000 en Plaza La Onda y El Fuerte, con seguridad 24 horas y estacionamiento. Sin datos nuevos. [28 nov, corrida Oeste del sábado] Reapareció en la búsqueda de locales con cuarto frío en La Chorrera: local desde 32 m² a US$2,000. Sin datos nuevos. [29 nov, corrida Oeste del domingo] Reapareció en cuatro búsquedas (administración de Plaza La Onda, Century Administradora, Guadalupe y Plaza Mitsue): desde 32 m² a US$2,000, actualizado el 27/07/2026. Un resumen vuelve a nombrar a Century Administradora como quien publica el aviso y agrega que el aire acondicionado y la electricidad básica van incluidos y que el mantenimiento se cobra aparte. No apareció teléfono ni página propia de la administradora, ni unidades de 220-400 m². [30 nov, corrida Oeste del lunes] Reapareció en la búsqueda «antiguo Justo y Bueno» en La Chorrera: unidad de 32 m² a US$2,000, actualizado el 27/07/2026. Sin datos nuevos ni unidades de 220-400 m².
 
-### B62 · Arraiján — Local Comercial en Alquiler en Arraijan 27jack3107
+### B64 · Arraiján — Local Comercial en Alquiler en Arraijan 27jack3107
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Arraiján (el resultado no indica barrio ni dirección)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -724,7 +740,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** SOLO SE CONOCEN EL TÍTULO Y EL ENLACE: área, alquiler, barrio, planta, anunciante y teléfono no aparecen en el resultado; hay que abrir el anuncio antes de llamar. El ID es alto (33.16 millones), como el de los anuncios recientes. '27jack3107' parece la referencia interna del corredor; el mismo patrón aparece en una galera de Arraiján (ref. 26jack3921, anuncio 33217595), así que conviene confirmar que este sea un local de venta y no una galera. Una búsqueda dirigida con la referencia no devolvió más datos.
 
-### B63 · Burunga — Alquiler de local desde 36 m², Burunga, Arraiján, Plaza La Onda y El Fuerte (título de la versión en inglés del anuncio)
+### B65 · Burunga — Alquiler de local desde 36 m², Burunga, Arraiján, Plaza La Onda y El Fuerte (título de la versión en inglés del anuncio)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Burunga, Arraiján; plaza de La Onda y El Fuerte según el título (dirección no indicada)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -732,7 +748,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Se anuncian locales 'desde 36 m²' sin precisar los tamaños disponibles: por eso área y precio van en blanco. Preguntar si hay una unidad de 220-400 m² o locales contiguos que se puedan unir, y su alquiler. El título tiene el mismo formato y un ID casi consecutivo al del anuncio de Galceb Group en La Chorrera ('desde 32 m², Plaza La Onda y El Fuerte', 32758390, ya en la base): posible mismo anunciante, no confirmado. OJO: el título sugiere una plaza con La Onda y El Fuerte; si El Fuerte es el supermercado, habría competencia directa en la misma plaza: confirmar. Burunga tendrá estación de la Línea 3; la distancia no aparece. Sin anunciante, teléfono, planta ni fecha en el resultado. [22 nov, corrida Oeste del domingo] Reapareció en la búsqueda de administradoras de plazas de Arraiján. Resumen del buscador: el anuncio de La Onda y El Fuerte de Burunga menciona más de 500 estacionamientos, seguridad 24/7 y locales desde 36 m² por unos US$1,600, y aparece con el nombre Century Administradora, con oficina en Av. Balboa, Torre Bicsa, piso 37, Ciudad de Panamá. Sin teléfono en el resultado. Sigue sin saberse si hay una unidad de 220-400 m². [24 nov, corrida Oeste del martes] Reapareció en dos búsquedas de Burunga: locales desde 36 m² por US$1,600, más de 500 estacionamientos y seguridad 24/7. Sigue sin sector ni unidades de 220-400 m². [26 nov, corrida Oeste del jueves] Reapareció en la búsqueda de Burunga (modo extended): locales desde 36 m² a US$1,600, más de 500 estacionamientos y seguridad 24/7. Sin datos nuevos ni unidades de 220-400 m². [27 nov, corrida Oeste del viernes] Reapareció en la búsqueda de Burunga y Cerro Silvestre (modo extended): desde 36 m² a US$1,600. Sin datos nuevos ni unidades de 220-400 m².
 
-### B64 · Arraiján — Local Comercial en Venta o Alquiler
+### B66 · Arraiján — Local Comercial en Venta o Alquiler
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Arraiján según el texto de la URL (barrio no indicado en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -740,7 +756,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** SOLO SE CONOCEN EL TÍTULO Y EL ENLACE. OJO: la URL está clasificada como venta ('local-venta-arraijan') y el título dice 'Venta o Alquiler': confirmar que de verdad se alquile y a qué precio. Área, barrio, planta y teléfono no aparecen; abrir la ficha antes de llamar. Anuncio individual en el sitio del corredor lhrealtyteam.com (el nombre del corredor no aparece en el resultado). Sin fecha de publicación.
 
-### B65 · La Chorrera — Alquiler de locales comerciales en Market Plaza Costa Verde, Panamá Oeste (título tomado del slug de la URL)
+### B67 · La Chorrera — Alquiler de locales comerciales en Market Plaza Costa Verde, Panamá Oeste (título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Market Plaza, Costa Verde, La Chorrera
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -748,7 +764,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** PISTA DÉBIL. El anuncio ofrece varios locales; el único dato que mostró el buscador es una unidad de 100 m² a US$2,500/mes (~US$25/m², sobre el tope de US$21 y muy por debajo de 220 m²). Área y precio van en blanco porque no se sabe qué otros tamaños hay: preguntar si existe una unidad de 220-400 m² o si se pueden unir locales, y a qué precio. UBICACIÓN MENOS PREFERIDA: Costa Verde queda junto a la Autopista, donde están las tiendas grandes. La URL apareció en varias búsquedas de esta corrida. Planta, anunciante, teléfono y fecha no aparecen. 20 nov (corrida Oeste): volvió a aparecer en el buscador con la misma URL. El buscador lo describe como locales en Market Plaza, Costa Verde, orientados a franquicias, boutiques, clínicas y restaurantes. [20 nov, corrida Oeste de la tarde] Reapareció: el buscador muestra unidades de planta baja de unos 98-100 m², sin acabados, a US$23/m² + ITBM, y US$2,500 al mes; fecha de publicación 29/05/2026 (anuncio de casi seis meses: verificar vigencia). [21 nov, corrida Oeste de la tarde] Reapareció en varias búsquedas: unidades de ~98 y 100.40 m² en obra gris a US$23/m² + ITBM y una de 100 m² a US$2,500 (US$25/m²); sin datos nuevos ni contacto de la administración. [22 nov, corrida Oeste del domingo] Reapareció en dos búsquedas, sin datos nuevos del anuncio. El directorio InfoGuía da para Market Plaza (sede principal en Costa Verde) el teléfono 396-7030 (https://infoguia.com.pa/is.asp?ciud=60&clte=10009203&emp=market-plaza-la-chorrera); es un dato de directorio, no del anuncio: confirmar si es de la administración de la plaza. [23 nov, corrida Oeste del lunes] Reapareció en varias búsquedas: unidades de planta baja de ~98 y 100 m² a US$23/m² + ITBM, sin datos nuevos. [24 nov, corrida Oeste del martes] Reapareció en dos búsquedas (El Coco y Nuevo Arraiján): unidades de 98 y 100.40 m² a US$23/m² + ITBM; el resumen agrega que hay más locales en la planta de arriba. Sin unidades de 220-400 m² ni contacto de la administración. [25 nov, corrida Oeste del miércoles] Reapareció en cuatro búsquedas (El Coco, local para supermercado en La Chorrera, minisúper en Arraiján y Nuevo Arraiján): local de 98 m² en planta baja sin acabados a US$23/m² + ITBM y una unidad a US$2,500. Sin unidades de 220-400 m² ni contacto de la administración. [26 nov, corrida Oeste del jueves] Reapareció en seis búsquedas (Burunga, Cerro Silvestre, Vacamonte, Juan D. Arosemena, Plaza Victoria y Justo & Bueno en La Chorrera): local de ~98 m² en planta baja a US$2,500 (US$25/m²) y unidades de 98 y 100.40 m² a US$23/m² + ITBMS, sobre la carretera Arraiján-La Chorrera; publicado el 29/05/2026. Sin unidades de 220-400 m² ni contacto de la administración. [27 nov, corrida Oeste del viernes] Reapareció en cinco búsquedas (plazas nuevas en Arraiján y La Chorrera, Plaza Total, OnDgo y local para minisúper): unidades de planta baja en obra gris de 98 y 100.40 m² a US$23/m² + ITBMS y una a US$2,500; el resumen nombra como anclas a Riba Smith y Novey y más de 500 estacionamientos. Sin unidades de 220-400 m². [28 nov, corrida Oeste del sábado] Reapareció en cuatro búsquedas (minisúper en Arraiján, cuarto frío en La Chorrera, El Coco y Nuevo Arraiján): unidades de ~98-100 m² en planta baja a US$23/m² + ITBMS, en obra gris. Sin unidades de 220-400 m². [29 nov, corrida Oeste del domingo] Reapareció en siete búsquedas (Plaza La Onda, Plaza 2000, Plaza Total, Century Administradora, Barrio Balboa, Plaza Mitsue y El Coco): un resumen da US$2,500 y otro unidades de 98 y 100 m² a unos US$23/m² + ITBMS. Sin unidades de 220-400 m². [30 nov, corrida Oeste del lunes] Reapareció en tres búsquedas («antiguo Justo y Bueno» en La Chorrera y en Arraiján, y la de la ficha de Grupo Gestión Inmobiliario). Sin datos nuevos ni unidades de 220-400 m².
 
-### B66 · La Chorrera — Últimos dos locales listos para alquilar en Uniplaza Costa Verde (título tomado del slug de la URL)
+### B68 · La Chorrera — Últimos dos locales listos para alquilar en Uniplaza Costa Verde (título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Uniplaza, Costa Verde; que sea La Chorrera se deduce del nombre, el resultado no lo dice
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -756,7 +772,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** PISTA DÉBIL: solo se conocen el enlace y el título del slug. PROBABLEMENTE VIEJO: el ID 29173260 es muy inferior al de los anuncios recientes (32.8-33.3 millones); verificar vigencia antes de llamar. Podría ser el anuncio original de la ficha 'Plaza Los Guayacanes / Uni Plaza' (locales en planta baja de 111 a 306 m²) que ya está en la base por Mitula: inferencia por el nombre, no confirmado; si lo es, preguntar por la unidad de 306 m². UBICACIÓN MENOS PREFERIDA: Costa Verde queda junto a la Autopista. Área, precio, planta, anunciante y teléfono no aparecen. [20 nov, corrida Oeste de la tarde] Reapareció solo como enlace (con el título genérico 'Locales comerciales para alquilar en Panamá'), sin datos nuevos; sigue sin confirmarse que esté vigente. [24 nov, corrida Oeste del martes] Reapareció solo como enlace en una búsqueda de Arraiján, sin datos nuevos; sigue sin confirmarse que esté vigente. [24 nov, corrida Este del martes] Reapareció solo como enlace (título genérico) en una búsqueda de Altos de Tocumen, sin datos nuevos; sigue sin confirmarse que esté vigente. [26 nov, corrida Oeste del jueves] Reapareció solo como enlace, con el título genérico «Locales comerciales para alquilar en Panamá», en la búsqueda de Galerías de Arraiján y City Plaza. Sin datos nuevos; sigue sin confirmarse que esté vigente. [29 nov, corrida Oeste del domingo] Reapareció solo como enlace, con el título genérico «Locales comerciales para alquilar en Panamá», en las búsquedas de Plaza Total y de Nuevo Arraiján. Sin datos nuevos; sigue sin confirmarse que esté vigente.
 
-### B67 · Arraiján — Plaza comercial en Arraiján con locales de 125 a 251.24 m² desde US$1,800 (título exacto no visible en el resultado)
+### B69 · Arraiján — Plaza comercial en Arraiján con locales de 125 a 251.24 m² desde US$1,800 (título exacto no visible en el resultado)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Arraiján, sobre la Panamericana, cerca de la salida del Giro U (según el buscador)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -764,7 +780,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Era la pista pendiente de la plaza de Arraiján con locales de 125 a 251.24 m². Área y precio en blanco porque el anuncio agrupa varias unidades: preguntar por la de 251.24 m² (rango aceptable) y su alquiler; los US$1,800 son el precio de entrada, no el de esa unidad. DATO DE LISTADO: el buscador no identificó el portal principal; buscar la ficha en esta página de Slideprop. Queda sobre la Panamericana, no en un barrio interior. Disponibilidad, fecha, anunciante y teléfono no aparecen.
 
-### B68 · Nuevo Arraiján — Nuevo Araijan - Locales Comerciales
+### B70 · Nuevo Arraiján — Nuevo Araijan - Locales Comerciales
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Nuevo Arraiján, Arraiján
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -772,7 +788,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** SOLO SE CONOCEN EL TÍTULO Y EL ENLACE: área, alquiler, planta, fecha, anunciante y teléfono no aparecen, y la URL no dice si es alquiler o venta (apareció en una búsqueda de alquiler): confirmar. El título en plural sugiere varias unidades. Abrir la ficha a mano antes de llamar (Compreoalquile bloquea el acceso automatizado). [23 nov, corrida Oeste del lunes] Reapareció con datos. Según el resumen del buscador, son locales EN CONSTRUCCIÓN de 106 m² cada uno, con baño propio, a US$15.00/m² en planta baja y US$10.00/m² en planta alta; el precio por m² sugiere alquiler, sin confirmar. La atribución a esta ficha se deduce del título ('Nuevo Araijan'). Cada unidad queda por debajo de 180 m²: solo serviría uniendo unas tres contiguas en planta baja (~318 m², ~US$4,770 al mes a US$15/m²; cálculo propio). Preguntar fecha de entrega, si se pueden unir unidades y quién promueve la plaza. Sin dirección, anunciante ni teléfono. [24 nov, corrida Oeste del martes] Reapareció en la búsqueda de plazas nuevas de Arraiján con los mismos datos: locales aún en obra, ~106 m² cada uno con baño propio, 'PLANTA ALTA $10.00 X MT2 y PLANTA BAJA $15.00 X MT2'; el resumen lo describe como alquiler. Siguen sin aparecer el nombre del proyecto, el promotor y la fecha de entrega.
 
-### B69 · La Chorrera — NUEVA PLAZA EN COSTA VERDE ALQUILER LOCAL
+### B71 · La Chorrera — NUEVA PLAZA EN COSTA VERDE ALQUILER LOCAL
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Costa Verde, La Chorrera
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -780,7 +796,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** SOLO SE CONOCEN EL TÍTULO Y EL ENLACE. En la misma búsqueda el buscador describió un local de 126 m² en 'Las Terrazas de Costa Verde', plaza nueva frente a PriceSmart, sin ligarlo con certeza a este ID; si es ese, queda fuera de rango (bajo 180 m²): preguntar por unidades mayores o contiguas. PROBABLEMENTE VIEJO: el ID (31.06 millones) es muy inferior al de los anuncios recientes (32.8-33.3 millones); verificar vigencia. Costa Verde no es barrio interior. [20 nov, corrida Oeste de la tarde] Reapareció solo como enlace, sin datos nuevos. [23 nov, corrida Oeste del lunes] Reapareció solo como enlace, sin datos nuevos. [26 nov, corrida Oeste del jueves] Reapareció solo como enlace en la búsqueda de Plaza Victoria y Valle Dorado. Sin datos nuevos. [27 nov, corrida Oeste del viernes] Reapareció solo como enlace en la búsqueda de plazas nuevas en La Chorrera. Sin datos nuevos.
 
-### B70 · La Chorrera — Commercial spaces for lease, Costa Verde (título tomado del slug de la URL)
+### B72 · La Chorrera — Commercial spaces for lease, Costa Verde (título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Costa Verde, La Chorrera
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -788,7 +804,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** SOLO SE CONOCEN EL ENLACE Y LA ZONA; el slug indica varias unidades. En la misma búsqueda el buscador mencionó un anuncio en 'Plaza Central Costa Verde' con alquileres desde US$3,200/mes, sin ligarlo a este ID. Preguntar si hay una unidad de 220-400 m² en planta baja. Por la numeración del ID (32.75 millones) sería de mediados de 2026 (inferencia). Costa Verde no es barrio interior.
 
-### B71 · Juan D. Arosemena — GRAN OPORTUNIDAD, ALQUILO LOCAL EN ARRAIJAN JUAN DEMOTENES QUEDA DETRS TERPEL CERCA BRISAS DE ARRAIJAN (iCasas lo muestra como 'Casa en Nuevo Arraiján')
+### B73 · Juan D. Arosemena — GRAN OPORTUNIDAD, ALQUILO LOCAL EN ARRAIJAN JUAN DEMOTENES QUEDA DETRS TERPEL CERCA BRISAS DE ARRAIJAN (iCasas lo muestra como 'Casa en Nuevo Arraiján')
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Juan Demóstenes Arosemena, Arraiján; según el aviso queda detrás de una estación Terpel, cerca de Brisas de Arraiján (dirección exacta no indicada)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -796,7 +812,7 @@
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO, en la sección de CASAS en alquiler de iCasas: hay que ubicar la ficha en la página. PRECIO EN BLANCO A PROPÓSITO: el resultado muestra '24,000 $', cifra que no cuadra con el alquiler mensual de un local de barrio (podría ser un error del portal, un precio de venta u otra cosa): preguntar el alquiler real. Tipo 'otro' porque el portal lo clasifica como casa aunque el texto dice 'alquilo local'. Área, planta, fecha, anunciante y teléfono no aparecen. Está en un barrio de la Ola 2, pero no se pudo ligar con la pista pendiente del local 'para minisuper' en Juan D. Arosemena a US$4,000, que sigue sin URL. La estación Terpel queda a confirmar. [30 nov, corrida Oeste del lunes] Reapareció en la búsqueda del título exacto: sigue en la sección de casas de iCasas a «24,000 $». PROBABLE MISMO LOCAL que el aviso nuevo de Mitula «GRAN OPORTUNIDAD, ALQUILO HERMOSO LOCAL EN ARRAIJAN JUAN DEMOTENES 310MTS» (310 m², US$3,100, Grupo Gestión Inmobiliario, equipado para supermercado), que entró hoy a la base con la URL del listado de Mitula de Nuevo Arraiján. Es inferencia por el título, no confirmada. Si es el mismo, basta la llamada a Grupo Gestión Inmobiliario.
 
-### B72 · La Chorrera — Premises for rent in Chorrera (ABS) (título tomado del slug de la URL; el resultado solo mostraba 'La Chorrera')
+### B74 · La Chorrera — Premises for rent in Chorrera (ABS) (título tomado del slug de la URL; el resultado solo mostraba 'La Chorrera')
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** La Chorrera (barrio y calle no indicados en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -804,7 +820,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** SOLO SE CONOCE EL ENLACE: abrir el anuncio antes de llamar y confirmar tipo, área, alquiler, planta y barrio. El slug termina en 'abs', igual que los anuncios 32259193 (144 m², US$2,600), 32259267 (455 m², US$8,190), 32734972 (120 m²) y 32734986 (33 m²), ya en la base: probablemente el mismo corredor y quizá otra unidad del mismo inmueble (inferencia, no confirmado). ID de 32.95 millones, más reciente que los otros 'ABS'. Sin anunciante, teléfono ni fecha en el resultado.
 
-### B73 · La Chorrera — SE ALQUILA LOCALES 100MT2 CADA UNO CENTRO DE LA CHORRERA
+### B75 · La Chorrera — SE ALQUILA LOCALES 100MT2 CADA UNO CENTRO DE LA CHORRERA
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Centro de La Chorrera; Encuentra24 lo clasifica en Barrio Balboa
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -812,7 +828,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual de dos locales contiguos: área y precio en blanco porque el anuncio agrupa dos unidades y el área no cuadra (100 m² cada uno según el título, 120 m² según el texto). Juntos sumarían 200 o 240 m² (cálculo propio): 240 m² entraría en el rango aceptable, 200 m² quedaría fuera. La oferta por los dos es de US$1,500/mes el primer año (unos US$6-7.5/m², cálculo propio); preguntar el precio desde el segundo año, si se pueden unir en un solo salón y el área exacta. Solo 1 estacionamiento por local, según el resumen. El propietario no alquila para venta de bebidas alcohólicas: un minisúper que venda cerveza o licor no entraría; preguntarlo de entrada. POSIBLE MISMO ANUNCIANTE: en Barrio Balboa apareció también un local de esquina de 100 m² a US$2,000/mes, con 10 estacionamientos y 'en proceso de desocupación' (https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/se-alquila-local-de-esquina-centro-de-chorrera-full-comercial/32941231, no se guarda aparte por ser menor de 180 m²); los ID son cercanos, pero el buscador no dice si son contiguos al par de 120 m²: preguntar. Sin anunciante, teléfono, planta ni fecha en el resultado.
 
-### B74 · Cerro Silvestre — Local en planta baja en Cerro Silvestre, uso preferido panadería (título exacto no visible en el resultado)
+### B76 · Cerro Silvestre — Local en planta baja en Cerro Silvestre, uso preferido panadería (título exacto no visible en el resultado)
 - **Datos:** área n/d · US$1,850/mes · US$/m² n/d · planta baja · ola 2 · 4/9 puntos
 - **Ubicación:** Cerro Silvestre, Arraiján (sin calle ni plaza en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -820,7 +836,7 @@
 - **Confirmar en la llamada:** área arrendable
 - **Notas:** DATO DE LISTADO: buscar la ficha en la página de locales de Arraiján de icasas (50 anuncios). El área no aparece: preguntar si llega a 220-400 m²; por el uso sugerido podría ser chico. El resultado no dice si los US$1,850 son mensuales ni si incluyen mantenimiento. No se sabe si es el mismo Local 9 de Plaza Paseo Arraiján que ya está en la base (181 m² a US$1,814 en Just Realty): precio parecido pero no igual; confirmar. Cerro Silvestre tendrá estación de la Línea 3; la distancia no aparece. Sin fecha, anunciante ni teléfono. [26 nov, corrida Oeste del jueves] Reapareció en la búsqueda de Cerro Silvestre (modo extended). DATO NUEVO DEL RESUMEN: «unos 150 m²» en planta baja, preferiblemente para panadería, a US$1,850. Si se confirman los ~150 m², queda FUERA DE RANGO (bajo 180 m²); el área se deja en blanco porque el resumen la da aproximada. El resumen aclara que el dato no está verificado. [30 nov, corrida Oeste del lunes] Reapareció en la búsqueda de Cerro Silvestre y Vacamonte: 150 m² en planta baja, 1 baño y 4 estacionamientos, preferiblemente para panadería, US$1,850/mes. Mismos datos que el 26 nov: si se confirman los 150 m², queda fuera de rango.
 
-### B75 · La Chorrera — Local comercial esquinero en planta baja, en plaza del centro de La Chorrera (título exacto no visible en el resultado)
+### B77 · La Chorrera — Local comercial esquinero en planta baja, en plaza del centro de La Chorrera (título exacto no visible en el resultado)
 - **Datos:** área n/d · US$1,650/mes · US$/m² n/d · planta baja · ola 2 · 4/9 puntos
 - **Ubicación:** Centro de La Chorrera, en una plaza concurrida (según el resultado); dirección no indicada
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -828,7 +844,7 @@
 - **Confirmar en la llamada:** área arrendable
 - **Notas:** DATO DE LISTADO: buscar en la página de Bienes Online de locales en alquiler en La Chorrera la ficha del local esquinero en planta baja a USD 1,650. ÁREA DESCONOCIDA: es lo primero que hay que preguntar. El resultado no dice expresamente que los USD 1,650 sean mensuales (se asume por ser un listado de alquiler). En la misma página está el local de 250 m² a USD 4,000 que ya está en la base; el precio es distinto, así que parece otra unidad. Si queda en el centro, verificar la distancia a El Machetazo, B-sí y Xtra. Fecha, anunciante y teléfono no aparecen. Hallado el 23 nov, corrida Oeste del lunes.
 
-### B76 · Arraiján — Se Alquila Local en Plaza Galeria Arraijan
+### B78 · Arraiján — Se Alquila Local en Plaza Galeria Arraijan
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Plaza Galería, Arraiján Cabecera (según Waze); el anuncio dice que habrá una estación de la Línea 3 cerca
 - **Contacto:** IVASI Panamá (sitio del corredor) (teléfono en el anuncio)
@@ -836,7 +852,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** ANUNCIO VIEJO: la página marca unos 784 días (hacia octubre de 2024, cálculo propio); verificar que siga vigente. Área y precio van en blanco porque el anuncio describe una plaza con locales 'a partir de 125.62 m²'. El único precio visible (US$2,875 por unos 125 m²) da unos US$23/m², sobre el tope de US$21. Un local solo no alcanza: serviría uniendo dos contiguos en planta baja (unos 250 m²). Posibles relaciones, sin confirmar: (1) el antiguo Justo & Bueno 'PH Galería' de Arraiján que figura en pistas.md; (2) la plaza de Arraiján 'con locales de 125 a 251.24 m² desde US$1,800' sobre la Panamericana que ya está en la base (Slideprop). Si es la misma, preguntar por el de 251.24 m². No aparecen la planta del local, el anunciante directo ni el teléfono. El anuncio la sitúa cerca de una futura estación de la Línea 3.
 
-### B77 · La Chorrera — Local en Planta baja en la chorrera
+### B79 · La Chorrera — Local en Planta baja en la chorrera
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta baja · ola 2 · 4/9 puntos
 - **Ubicación:** La Chorrera, Panamá Oeste (barrio no indicado en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -844,7 +860,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS
 - **Notas:** Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. Apareció en la búsqueda de 'antiguo supermercado' en La Chorrera y Arraiján, pero el título no dice que haya sido supermercado. Una búsqueda dirigida por el título no lo volvió a mostrar. El ID es alto (33.28 millones), como el de los anuncios recientes (inferencia). Área, alquiler, barrio, anunciante y teléfono no aparecen. Hallado el 25 nov.
 
-### B78 · Vista Alegre — Local for rent Panama Oeste Vista Alegre (DR)
+### B80 · Vista Alegre — Local for rent Panama Oeste Vista Alegre (DR)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Vista Alegre, Arraiján (según el título; dirección no indicada)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -852,7 +868,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. El sufijo (DR) es el mismo del anuncio 32799024 de La Chorrera que está en la base; podría ser el mismo corredor (inferencia). ID relativamente reciente (33.07 millones). En Vista Alegre dominan los resultados de Westland Mall y Plaza Vista Alegre: confirmar que no sea un local dentro de un mall. Área, alquiler, planta, anunciante y teléfono no aparecen. Hallado el 25 nov.
 
-### B79 · La Chorrera — Locales Comerciales en Paseo Costa Verde
+### B81 · La Chorrera — Locales Comerciales en Paseo Costa Verde
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Paseo Costa Verde, Costa Verde, La Chorrera (Mitula lo incluye en su página de locales en planta baja de El Coco)
 - **Contacto:** IVASI Panamá (sitio del corredor) (teléfono en el anuncio)
@@ -860,7 +876,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Área y precio en blanco porque el anuncio agrupa varias unidades: en planta baja de unos 120 a 600 m², en planta alta de 90 a 120 m² y dos «free standing» de 260 y 350 m². Las dos free standing entrarían en el rango (la de 350 m² en el ideal) si siguen libres: preguntar por ellas, su planta, el alquiler y el estacionamiento. ANUNCIO PROBABLEMENTE VIEJO: unos 788 días de publicado (unos dos años); verificar vigencia. UBICACIÓN MENOS PREFERIDA: Costa Verde queda junto a la autopista Arraiján-La Chorrera, con plazas grandes y supermercados de cadena cerca (Market Plaza con Riba Smith, PriceSmart); no es barrio interior. En la misma búsqueda, sin enlace propio, el resumen citó un local de 160 m² en planta baja en Costa Verde, otro de 476 m², otro de 118 m² en Plaza Paseo Costa Verde y uno de 210 m² a US$3,045 en Paseo Costa Verde; este último coincide con el de 210 m² ya en la base (Mitula, alquiler-locales-comerciales-st-chorrera), que antes se describió en «Uni Plaza»: no se confirmó cuál es. Teléfono no aparece. Hallado el 27 nov (ángulo de plazas).
 
-### B80 · La Chorrera — Plaza de 10 locales para comercios de conveniencia en El Trapichito, La Chorrera (RAH PA 24-5587 a PA 24-5590; título exacto no visible en el resultado)
+### B82 · La Chorrera — Plaza de 10 locales para comercios de conveniencia en El Trapichito, La Chorrera (RAH PA 24-5587 a PA 24-5590; título exacto no visible en el resultado)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** El Trapichito, La Chorrera (dirección exacta no indicada)
 - **Contacto:** RAH (Rent-A-House); el nombre del agente no aparece (teléfono en el anuncio)
@@ -868,7 +884,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO que agrupa varias unidades: cada código figura a USD 800 y el área de cada local no aparece, así que área y alquiler quedan en blanco. Para llegar a 220-400 m² habría que unir varios locales contiguos: preguntar cuántos quedan libres, cuánto mide cada uno y si se pueden unir. POSIBLE ANUNCIO VIEJO: los códigos PA 24-... sugieren que se publicó en 2024 (inferencia), y la ficha está en la página 26 del listado. Lo de «ideal para supermercado» viene del resumen del buscador, no de la cita textual. Puede ser la misma Plaza Trapichito de Inmopanama (320 y 400 m², cargados aparte): una sola llamada podría cubrir ambas. COMPETENCIA: pistas.md registra un estudio ambiental para un futuro Súper Carnes en la calle El Trapichito; preguntar si ya abrió y a qué distancia queda. Hallado el 28 nov, corrida Oeste del sábado.
 
-### B81 · La Chorrera — Alquiler local negocio chorrera avenida libertador chorrera 350 con deposito
+### B83 · La Chorrera — Alquiler local negocio chorrera avenida libertador chorrera 350 con deposito
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Avenida Libertador, La Chorrera (según el título)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -876,7 +892,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Solo se conoce el título. El «350» puede ser el área (350 m², en el rango ideal) o el precio (US$350, que sería un local chico): confirmarlo al abrir el anuncio. Anuncio Gangas es un sitio de clasificados y el aviso PUEDE SER VIEJO: verificar fecha y vigencia antes de llamar. Plaza La Onda y El Fuerte (Encuentra24 32758390, ya en la base) también queda sobre la Avenida Libertador, y pistas.md anota un antiguo Justo & Bueno en «El Libertador» según Waze: preguntar si es el mismo sector. Hallado el 28 nov, corrida Oeste del sábado.
 
-### B82 · Nuevo Arraiján — SE ALQUILA LOCAL PARA MINI MARKET (título según el resumen del buscador; icasas lo lista como «Local en Nuevo Arraiján»)
+### B84 · Nuevo Arraiján — SE ALQUILA LOCAL PARA MINI MARKET (título según el resumen del buscador; icasas lo lista como «Local en Nuevo Arraiján»)
 - **Datos:** área n/d · US$4,000/mes · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Nuevo Arraiján, Arraiján; «rodeado de comercios y área residencial» (sin dirección exacta en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -884,7 +900,7 @@
 - **Confirmar en la llamada:** área arrendable; que sea planta baja a pie de calle
 - **Notas:** Hallado por el ángulo minisúper (búsqueda «SE ALQUILA LOCAL PARA MINI SUPER» Arraiján). DATO DE LISTADO: buscar la ficha en la página de icasas de locales en Arraiján; la relación entre la ficha de icasas y el aviso de Mitula la hace el resumen del buscador. PROBABLE DUPLICADO del A de Rent-A-House PA 24-6302 (306 m², US$4,000, equipado como supermercado, plaza junto a un Trivimar, posiblemente Nuevo Arraiján): mismo precio, mismo uso y misma zona, pero no está confirmado. Preguntar en la misma llamada a Rent-A-House y no llamar dos veces si es el mismo. Si es otro local, confirmar área, planta, dirección y vigencia (el aviso de Mitula es del 27 feb 2026). Sin anunciante ni teléfono en el resultado. [30 nov, corrida Oeste del lunes] Reapareció en el listado de iCasas de Arraiján: local para mini market a 4,000 $. Puede ser el mismo local que el aviso nuevo de Mitula de Juan D. Arosemena (310 m², US$3,100, Grupo Gestión Inmobiliario, equipado para supermercado) y que el A de Rent-A-House PA 24-6302: inferencia, no confirmada. Una sola llamada debería aclarar los tres.
 
-### B83 · Arraiján — Venta o alquiler de locales en Arraiján (título tomado del slug de la URL) · NUEVO
+### B85 · Arraiján — Venta o alquiler de locales en Arraiján (título tomado del slug de la URL) · NUEVO
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Sobre la autopista Arraiján-La Chorrera (según el resumen; sin dirección exacta)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -892,7 +908,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Hallado en la corrida Oeste del lunes 30 nov (búsqueda «Justo y Bueno» en Chorrera, Arraiján y Vacamonte; no tiene relación con Justo & Bueno). El anuncio agrupa unidades de 31 a 465 m² en venta o alquiler: área y precio van en blanco porque no se sabe a qué unidad corresponden los US$4,500. Preguntar si hay una unidad de 220-400 m² en planta baja, su alquiler y si se alquila o solo se vende. Queda sobre la Autopista y no en un barrio interior: confirmar qué supermercados de cadena hay cerca. Sin fecha, anunciante ni teléfono en el resultado.
 
-### B84 · Vista Alegre — Se Alquila Local de 125 mts2 en Planta Baja Arraijan (título según el resumen del buscador) · NUEVO
+### B86 · Vista Alegre — Se Alquila Local de 125 mts2 en Planta Baja Arraijan (título según el resumen del buscador) · NUEVO
 - **Datos:** área n/d · US$2,700/mes · US$/m² n/d · planta baja · ola 2 · 4/9 puntos
 - **Ubicación:** Vista Alegre, Arraiján (sin calle ni plaza en el resultado)
 - **Contacto:** Veral Real Estate (según el resumen del buscador) (teléfono en el anuncio)
@@ -900,7 +916,7 @@
 - **Confirmar en la llamada:** área arrendable
 - **Notas:** Hallado en la corrida Oeste del lunes 30 nov. ÁREA EN BLANCO A PROPÓSITO: el título dice 125 m² y los datos del portal 245 m²; no se sabe cuál es el área techada (los 245 m² podrían ser de terreno). Con 125 m² queda fuera de rango; con 245 m² serían ~US$11/m² (cálculo propio). Preguntar el área arrendable antes que nada. Una búsqueda dirigida (Veral, Vista Alegre, 245 m²) no lo encontró en otro portal. DATO DE LISTADO: buscar la ficha en la página de Slideprop de Arraiján, la misma URL del B «Plaza comercial en Arraiján con locales de 125 a 251.24 m²»; puede ser una unidad de esa plaza (no confirmado). Sin fecha ni teléfono.
 
-### B85 · San Miguelito — LOCAL COMERCIAL EN PLAZA FORTUNA - US$3,500 USD
+### B87 · San Miguelito — LOCAL COMERCIAL EN PLAZA FORTUNA - US$3,500 USD
 - **Datos:** 219 m² · US$3,500/mes · US$16/m² · planta varios niveles · ola 3 · 4/9 puntos
 - **Ubicación:** Plaza Fortuna, Villa Lucre, San Miguelito
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -908,7 +924,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; cuánto mide la planta baja sola
 - **Notas:** El área NO figura en el resultado de búsqueda: no se puede saber si entra en rango ni el precio por m2; verificar antes de llamar. Anuncio individual en el sitio grupogestioninmobiliario.com (nombre del anunciante no aparece literalmente en el resultado). Sin fecha visible. Villa Lucre es zona oportunista. [25 nov, corrida Norte y San Miguelito del miércoles] Reapareció en una búsqueda de locales en Villa Lucre y esta vez el resumen del buscador, atribuido a Grupo Gestión Inmobiliario, dio el área: local de 219 m² en dos plantas 'cerca de Plaza Fortuna', 'Precio de alquiler US$3,500 Mensual' más US$331.50 de mantenimiento, con 'un medio baño en planta baja'. Con esos datos serían ~US$16/m² (cálculo propio), dentro del tope, pero 219 m² queda apenas bajo el rango aceptable y suma dos plantas: la planta baja sola sería bastante menor. Preguntar cuánto mide la planta baja y si es el mismo local de Plaza Fortuna o uno cercano. [28 nov, corrida Norte y San Miguelito del sábado] Reapareció en una búsqueda de 'antiguo supermercado' en Villa Lucre; el resumen repite 219 m² a US$3,500 en Plaza Fortuna. Ningún texto dice que haya sido supermercado.
 
-### B86 · San Miguelito — Alquiler de Local Comercial en Los Andes Mall, 207m²
+### B88 · San Miguelito — Alquiler de Local Comercial en Los Andes Mall, 207m²
 - **Datos:** 207 m² · US$4,000/mes · US$19.3/m² · planta n/d · ola 3 · 4/9 puntos
 - **Ubicación:** Los Andes Mall, San Miguelito, frente a 'La Onda' según el resumen
 - **Contacto:** Imperial Property Management & Real Estate (teléfono en el anuncio)
@@ -916,7 +932,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; que sea planta baja a pie de calle
 - **Notas:** FUERA DE RANGO: 207 m² (por debajo de 220 m²). El total de US$4,000 sale del listado de espacios comerciales en alquiler de San Miguelito de Casas24, sitio hermano de Encuentra24 (https://www.casas24.com/panama-es/propiedades-comerciales-alquiler-espacios-comerciales/prov-panama-san-miguelito); se asocia a esta ficha porque coinciden el área y el centro comercial, y cuadra con los US$19/m² del resumen de Encuentra24 (US$4,000 / 207 m² = ~US$19.3/m², cálculo propio): verificar al abrirla. Bajo el tope de US$21/m² pero sobre el ideal de US$15. No se sabe si incluye mantenimiento. OJO CON EL TIPO: está dentro de Los Andes Mall y el criterio excluye locales dentro de malls grandes; se guarda por la cercanía a la estación Los Andes del Metro (dato general, no del anuncio). Sin planta, fecha ni contacto. Zona oportunista. Hallado el 23 nov. [29 nov, corrida Norte y San Miguelito del domingo] Reapareció en una búsqueda de la administración de Los Andes Mall. Dato nuevo: según el resumen, el aviso lo publica Imperial Property Management & Real Estate (sin teléfono en el resultado). El resumen repite 207 m², bodega, baño privado, sistema contra incendio, amplio estacionamiento para clientes y US$4,000, y advierte que el mismo aviso da otra dirección (Calle 64 Este, San Francisco): confirmar la ubicación. No salió la administración del mall.
 
-### B87 · San Miguelito — Alquiler Local en Brisas Mall Planta Baja - Brisas del Golf (20)
+### B89 · San Miguelito — Alquiler Local en Brisas Mall Planta Baja - Brisas del Golf (20)
 - **Datos:** 253 m² · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 4/9 puntos
 - **Ubicación:** Brisas Mall, Brisas del Golf
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -924,7 +940,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS
 - **Notas:** DATO DE LISTADO: no hay URL del anuncio individual; la búsqueda devolvió tres páginas de listado de Compreoalquile de San Miguelito y no precisa en cuál está la ficha (se anota la general). Área en rango aceptable (220-400) y planta baja, pero falta el precio. Referencia de precio en el mismo centro: otro resultado muestra un local de 115 m² en Brisas Mall a US$2,760/mes, ~US$24/m² (cálculo propio), sobre el tope de US$21/m²; si este local se cotiza igual, quedaría fuera de presupuesto. Está dentro de un centro comercial ('Brisas Mall'): verificar si califica como plaza de barrio y si ya tiene supermercado. Sin fecha ni contacto. Zona oportunista. Corrida del 19 nov ~13:30: volvió a aparecer en el listado de Compreoalquile de San Miguelito (253 m², 29 estacionamientos, planta baja); sigue sin precio en el resultado. [23 nov] Reapareció en una búsqueda por Los Andes, esta vez en el listado de Compreoalquile de locales con estacionamiento para visitas (https://www.compreoalquile.com/locales-comerciales-en-alquiler-en-san-miguelito-con-parqueadero-para-visitas.html): 'Local comercial · 253m² · 29 Estacionamientos · Alquiler Local en Brisas Mall Planta Baja - Brisas del Golf'. Dato nuevo: 29 estacionamientos. Sigue sin precio. Según Infoguía, Justo & Bueno tuvo una tienda en el edificio Brisas Mall: preguntar si este local es el que dejó la cadena. [24 nov, corrida Norte y San Miguelito del martes] Reapareció en una búsqueda por la estación Los Andes, otra vez desde el listado de Compreoalquile de locales con estacionamiento para visitas: 253 m² y 29 estacionamientos. Sigue sin precio.
 
-### B88 · San Miguelito — SE ALQUILA LOCAL ESQUINERO EN VILLA LUCRE MTRS 393 -I.G
+### B90 · San Miguelito — SE ALQUILA LOCAL ESQUINERO EN VILLA LUCRE MTRS 393 -I.G
 - **Datos:** 393 m² · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 4/9 puntos
 - **Ubicación:** Villa Lucre, San Miguelito
 - **Contacto:** Jaime Rodriguez (agente inmobiliario) (teléfono en el anuncio)
@@ -932,7 +948,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS
 - **Notas:** DATO DE LISTADO/AGREGADOR: no hay URL del anuncio individual. Los 393 m² son de planta baja (en el límite superior del rango aceptable) y además trae un mezanine de 300 m², ~693 m² en total (cálculo propio): preguntar si se alquila solo la planta baja. PRECIO SIN CONFIRMAR: en la misma página aparece una cifra de US$8,875/mes en una tarjeta contigua que el buscador no pudo atribuir a este local; si fuera suya, supera el máximo de ~US$6,500. Hoy está montado como restaurante (recepción, comedor, área de juegos, bar, cuatro baños y cocina grande): habría que adecuarlo. El nombre del agente (Jaime Rodriguez, para coordinar visitas) sale en la ficha con mezanine de https://casas.mitula.com.pa/alquiler-locales-comerciales-jose-domingo-espinar-villa-lucre, que por área y descripción es probablemente el mismo local. Fechas en conflicto entre agregadores: 16 sep 2025 y 16 sep 2026; verificar vigencia. Sin teléfono. Zona oportunista.
 
-### B89 · San Miguelito — Alquiler locales comerciales en P.H. Centro Comercial Villa Lucre Mall
+### B91 · San Miguelito — Alquiler locales comerciales en P.H. Centro Comercial Villa Lucre Mall
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** P.H. Centro Comercial Villa Lucre Mall, Villa Lucre, San Miguelito
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -940,7 +956,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual con varias unidades, sin área ni precio en el resultado: por eso quedan en blanco. Otra búsqueda mencionó 'una unidad de 342 m² en el mall de Villa Lucre a US$4,989' (~US$14.6/m², cálculo propio) sin URL propia: no está confirmado que sea de este anuncio; la cifra coincide con la de otro anuncio de la base (Las Mañanitas, US$4,989), así que puede ser una confusión del buscador. La ficha del proyecto (https://www.ventaviv.com/proyectos/villa-lucre-mall/) indica alquiler de US$13/m² en planta baja. Preguntar por una unidad de 220-400 m² en planta baja. Es un centro comercial: verificar si es plaza abierta de barrio o mall cerrado y si ya tiene supermercado. Sin fecha ni contacto. Zona oportunista. [29 nov, corrida Norte y San Miguelito del domingo] Reapareció en una búsqueda de locales de 250-300 m² en Villa Lucre. El resumen cita 'Local #10 - 342m2 Local #13 - 139m2', con tarifa de US$12/m², cuota de mantenimiento de US$1.75/m² y 447 estacionamientos, y agrega que 'otro portal' lo lista a US$13/m² en planta baja (coincide con la ficha de Ventaviv). El resumen no dice de qué página sale cada dato, así que área y precio siguen en blanco. Si el local #10 se alquila a US$12/m², serían unos US$4,104 al mes más ~US$599 de mantenimiento (cálculo propio), dentro del presupuesto; no cuadra con los US$4,989 anotados antes. El mismo resumen dice que varios avisos de la zona son de marzo de 2025: confirmar vigencia. En la llamada, preguntar por el local #10 (342 m²), su planta, su frente y si el mall ya tiene supermercado. Una búsqueda de Ventaviv no devolvió su contacto. [30 nov, corrida Norte y San Miguelito del lunes] Reapareció en tres búsquedas de Villa Lucre. Dos resúmenes atribuyen ahora a este aviso del P.H. 'locales en los niveles 1 y 2 a $12.00 por metro cuadrado', entre ellos el Local #10 de 342 m², con mantenimiento de US$1.75/m²; área y precio siguen en blanco porque el aviso agrupa varias unidades. DATO NUEVO QUE PESA EN CONTRA: otro aviso del mismo centro, titulado 'SE ALQUILA LOCAL 342 M2 EN EL CENTRO COMERCIAL VILLA LUCRE PISO MEDIO', ofrece 342 m² en 'Piso Medio', en obra gris, sin divisiones, con entrada de vidrio de piso a techo, 1 baño y depósito, sobre la vía principal, a US$4,989/mes (cargado aparte como listado de Mitula, marcado planta alta). Si ese es el Local #10, no sería planta baja: confirmar en la llamada en qué nivel está el #10 y si ese nivel tiene acceso directo desde la calle o el estacionamiento. Los US$4,989 ya no parecen una confusión con el aviso de Las Mañanitas: hoy salen con descripción propia en Mitula y Encuentra24, aunque la cifra coincide exactamente.
 
-### B90 · Juan Díaz — Locales Comerciales en Venta y Alquiler – Crystal Plaza, Juan Díaz (Frente a Los Pueblos)
+### B92 · Juan Díaz — Locales Comerciales en Venta y Alquiler – Crystal Plaza, Juan Díaz (Frente a Los Pueblos)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Crystal Plaza, Juan Díaz, frente a Los Pueblos
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -948,7 +964,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista, prioridad baja. Anuncio individual con varias unidades, en venta y alquiler, sin precisar tamaños ni alquiler: por eso área y precio van en blanco. Referencia en la misma plaza: un local de 200 m² en planta baja sobre vía principal se anuncia EN VENTA a US$459,999 (anuncio 31152381, sección de ventas); no se sabe si esa unidad también se alquila. Preguntar si hay una unidad de 220-400 m² en planta baja y su alquiler. Queda frente al centro comercial Los Pueblos: verificar qué supermercados de cadena hay ahí (no cumple la preferencia de 700-1,000 m si los hay). POSIBLE ANUNCIO VIEJO: el ID (31.2 millones) es más bajo que el de los anuncios recientes; verificar vigencia. Sin anunciante, teléfono ni fecha en el resultado. Corrida del 19 nov, 15:30: volvió a aparecer en dos búsquedas, sin datos nuevos. [20 nov, 05:00] Reapareció (versiones en español e inglés). El buscador resumió un local de Crystal Plaza de 200 m² a US$2,000 de alquiler (US$10/m² de construcción), con 40 estacionamientos, en un aviso con fecha 28/08/2025 (viejo), sin dejar claro de qué URL sale. Otra unidad aparece en la sección de VENTAS: 'LOCAL / JUAN DIAZ / CRYSTAL PLAZA / 277M / PLANTA BAJA / VIA PRINCIPAL' (https://www.encuentra24.com/panama-es/bienes-raices-venta-de-propiedades-comercios/local-juan-diaz-crystal-plaza-277m-planta-baja-via-principal/31152384). Con 277 m² en planta baja quedaría en el rango aceptable: preguntar si el dueño también la alquila y a cuánto. [20 nov, 21:00] Reapareció (español e inglés) en búsquedas de San Pedro y Llano Bonito. El buscador repite que son dos locales en planta baja dentro de Crystal Plaza, 'frente a la parada del Metrobus' (cerca de transporte), y un aviso de 200 m² a US$2,000 sin decir de qué URL sale; área y precio siguen en blanco. [21 nov, noche] Reapareció en una búsqueda de corredores en Juan Díaz; el buscador repite que es un local en Crystal Plaza, frente a Los Pueblos, con 200 m² de construcción. En otra búsqueda de la misma corrida dijo que Mitula muestra unidades de 200 m² en planta baja en Crystal Plaza a US$2,000, 'según la página de Capital Bienes Raíces', y devolvió el listado de locales en alquiler de ese corredor (https://capital-bienesraices.com/s/local/alquileres?id_property_type=3&business_type%5B0%5D=for_rent, 11 locales). Es probablemente el mismo aviso de 200 m² ya anotado (fecha 28/08/2025): no se guarda aparte. Si sigue vigente, se puede preguntar a Capital Bienes Raíces; 200 m² queda fuera de rango (180-220). [22 nov, 21:00] Reapareció en una búsqueda de locales de 300 m² en Juan Díaz y en otra de administradoras de plazas. El buscador describió, sin decir de cuál de los avisos de Crystal Plaza sale, dos locales en planta baja frente a Los Pueblos, justo frente a la parada del Metrobús, con alquiler de US$2,000 y precio de venta de unos US$461,215, sin precisar el área: preguntar si se refiere al de 277 m² en planta baja (31152384). No apareció un contacto de la administración de la plaza. [24 nov, corrida Este del martes] Reapareció en una búsqueda de locales de 280-320 m² en Juan Díaz, sin datos nuevos. En la misma búsqueda salió el aviso de 200 m² en planta baja de Crystal Plaza, pero en venta (US$459,999, Encuentra24 31152381). [25 nov, corrida Este del miércoles] Reapareció (español e inglés) en búsquedas de 'antiguo supermercado', de locales de 280 m² en Juan Díaz y de Crystal Plaza. Datos nuevos sobre la unidad de 277 m² (Encuentra24 31152384, sección de ventas): según el buscador está EN VENTA a US$638,999, actualizada el 02/08/2026, con un baño y 7 estacionamientos; la misma ficha da en otra parte 177 m² de planta baja en espacio abierto sin divisiones, así que el área no está clara. El buscador no encontró una versión en alquiler de esa unidad. Repitió el aviso de 200 m² en planta baja a US$2,000 (agosto de 2025, 40 estacionamientos, frente a la parada del Metrobús) y mencionó un local de 476 m² en planta baja de Crystal Plaza en venta a US$1,200,000 (2025), sin decir de qué URL sale. [27 nov, corrida Norte y San Miguelito del viernes] Reapareció en búsquedas de plazas nuevas y de Alcalde Díaz (fuera de su zona). El resumen repite dos locales en planta baja frente a Los Pueblos, junto a la parada del Metrobús, y un aviso de 2025 a US$2,000. Sin datos nuevos. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de Los Pueblos; el resumen repite dos locales en planta baja frente a Los Pueblos, junto a la parada del Metrobús, y US$2,000 por 200 m². Sin datos nuevos.
 
-### B91 · Juan Díaz — Local Comercial en Alquiler en Juan Diaz JG
+### B93 · Juan Díaz — Local Comercial en Alquiler en Juan Diaz JG
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 3/9 puntos
 - **Ubicación:** Av. José Agustín Arango, Juan Díaz; en un centro comercial que el resultado no nombra
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -956,7 +972,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS
 - **Notas:** Zona oportunista. EL ÁREA NO APARECE en el resultado y el alquiler solo sale por metro (US$20/m², bajo el tope de US$21 pero sobre el ideal de US$15): por eso área y precio van en blanco; abrir el anuncio antes de llamar. A US$20/m² solo entraría en el máximo de ~US$6,500 hasta unos 325 m² (cálculo propio). Planta baja según el resultado; 1 espacio, 1 baño y estacionamiento público. El resultado lo ubica en un centro comercial sobre la Av. José Agustín Arango sin decir cuál: confirmar que no sea un centro comercial grande y qué supermercado de cadena tiene cerca. Aviso gemelo del mismo sector y al mismo precio por metro: 'Solo Cliente Directo LFC' (32728117), que mide 128 m²; si esta unidad es igual, queda fuera de rango. 'JG' parece el código del corredor. Era una pista pendiente de corridas anteriores. Sin anunciante, teléfono ni fecha en el resultado. [20 nov, 05:00] Reapareció en cuatro búsquedas; el resultado repite planta baja sobre la Av. José Agustín Arango a US$20/m². El área sigue sin aparecer. [20 nov, 21:00] Reapareció en búsquedas de San Pedro y Llano Bonito; el buscador repite planta baja en centro comercial sobre la Av. José Agustín Arango a US$20/m², con un baño y estacionamiento público. El área sigue sin aparecer. [22 nov, 21:00] Reapareció en una búsqueda de locales de 300 m² en Juan Díaz; el buscador describe, sin ligarlo explícitamente a esta URL, un local en planta baja en centro comercial sobre la Av. José Agustín Arango con estacionamiento público, como lo ya anotado. El área sigue sin aparecer. [24 nov, corrida Este del martes] Reapareció solo como enlace en una búsqueda de Juan Díaz, sin datos nuevos. [25 nov, corrida Este del miércoles] Reapareció solo como enlace en búsquedas de 'antiguo supermercado' y de locales de 280 m² en Juan Díaz, sin datos nuevos. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de administradoras de plazas; sin datos nuevos.
 
-### B92 · Juan Díaz — LOCAL / JUAN DIAZ / LLANO BONITO / 478M / SIN DIVISIONES / OFICINA
+### B94 · Juan Díaz — LOCAL / JUAN DIAZ / LLANO BONITO / 478M / SIN DIVISIONES / OFICINA
 - **Datos:** 478 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Llano Bonito, Juan Díaz (dirección no indicada en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -964,7 +980,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** FUERA DE RANGO (478 m², en la banda de 400-500). Zona oportunista. Solo se conocen el título y el enlace: alquiler, planta, estacionamiento, anunciante y teléfono no aparecen; abrir el anuncio antes de llamar. ANUNCIO GEMELO con ID consecutivo, casi seguro el mismo inmueble: 'SE ALQUILA LOCAL COMERCIAL JUAN DIAZ 478M SIN DIVISIONES OFICINA' (https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/se-alquila-local-comercial-juan-diaz-478m-sin-divisiones-oficina/32778752); no se guarda aparte para no llamar dos veces. El título indica un espacio sin divisiones con oficina. OJO: los demás avisos de Llano Bonito que salieron en la búsqueda son galeras (una de 209 m² con mezzanine en un centro logístico; 'Plaza del Este Center / Llano Bonito / 550M / galera con local'): confirmar que sea un local con frente a la vía y acceso de público y no una galera, y preguntar si se alquila una parte de 220-400 m². Por la numeración sería de fines de julio o inicios de agosto de 2026 (inferencia). Sin fecha en el resultado. [20 nov, 21:00] Reapareció en una búsqueda de Llano Bonito. El buscador describió un local de 478 m² 'ideal para negocios comerciales, con acceso a vías principales y zonas residenciales' (baño, divisiones, salón de reuniones) y otro de 478 m² en planta baja a US$11/m² (unos US$5,258/mes, cálculo propio) con dos baños, sin decir de qué URL sale cada dato; por eso precio y planta siguen en blanco. También salió un aviso más viejo con la misma área: 'LOCAL / LLANO BONITO / 478M / ANDENES DE CARGA' (https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/local-llano-bonito-478m-andenes-de-carga/30778018), probablemente el mismo inmueble publicado antes; no se guarda aparte. Los andenes de carga sugieren uso de bodega: confirmar. [24 nov, corrida Este del martes] Reapareció el anuncio gemelo 32778752 ('SE ALQUILA LOCAL COMERCIAL JUAN DIAZ 478M SIN DIVISIONES OFICINA') en una búsqueda de Juan Díaz, sin datos nuevos. [25 nov, corrida Este del miércoles] Reapareció el anuncio gemelo 32778752 ('SE ALQUILA LOCAL COMERCIAL JUAN DIAZ 478M SIN DIVISIONES OFICINA') en búsquedas de 'antiguo supermercado' y de locales de 280 m² en Juan Díaz, sin datos nuevos.
 
-### B93 · San Miguelito — Commercial Spaces for Rent Available at La Gran Estación, San Miguelito
+### B95 · San Miguelito — Commercial Spaces for Rent Available at La Gran Estación, San Miguelito
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Centro comercial La Gran Estación, San Miguelito (el título del resultado dice 'Pueblo Nuevo')
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -972,7 +988,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual que agrupa varias unidades (de 97.61 a 419.04 m²) en distintos niveles: área y precio sin precisar. Puede incluir el local de 352 m² que está en prioridad A (listado de icasas de San Miguelito, US$3,780): sirve como enlace directo para preguntar por esa unidad y si está en planta baja. OJO CON EL TIPO: es un centro comercial, no una plaza de barrio. Queda junto a la estación San Miguelito del Metro (dato general, no del anuncio). Sin precio, fecha ni contacto en el resultado. Zona oportunista.
 
-### B94 · Juan Díaz — Alquiler locales en Plaza Conquistador, Avenida Domingo Diaz
+### B96 · Juan Díaz — Alquiler locales en Plaza Conquistador, Avenida Domingo Diaz
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Conquistador, Av. Domingo Díaz (corregimiento no indicado en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -980,7 +996,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Anuncio individual que ofrece varios locales: los 920 m² parecen el total ofrecido o el de la plaza, no una unidad, por eso área y precio van en blanco. Preguntar si hay una unidad de 220-400 m² en planta baja, el alquiler, el estacionamiento y el acceso para camión. La Av. Domingo Díaz es larga y cruza varios corregimientos: confirmar la ubicación exacta y qué supermercados de cadena hay cerca. Anunciante, teléfono y fecha no aparecen. [23 nov, corrida Este del lunes] Reapareció solo como enlace en una búsqueda de Plaza Belén / Tocumen, sin datos nuevos. [27 nov, corrida Norte y San Miguelito del viernes] Reapareció solo como enlace en una búsqueda de plazas nuevas; el resumen repite 920 m² en total, con seguridad las 24 horas, y lo ubica en Vía Tocumen. Hoy se agregó un local 124 de 'Plaza Conquistador, Fortuna, Villa Lucre' (Encuentra24 32578435, 172 m² a US$2,300). Si es la misma plaza, quedaría en Villa Lucre y no en Juan Díaz (no confirmado). Preguntar si el local 124 tiene un vecino libre para unir. [29 nov, corrida Norte y San Miguelito del domingo] Reapareció solo como enlace en dos búsquedas (Plaza Milla 8 y administración de Plaza Conquistador). No salió la administración de la plaza. Según el resumen, Servmor Realty vende un local de 1,038 m² en 'Plaza Conquistador', Avenida Domingo Díaz, y lo ubica en Juan Díaz (https://servmorrealty.com/property-pdf/view/17161); eso apunta a la Domingo Díaz y no a la Vía Tocumen (no confirmado). [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de administradoras de plazas; sin datos nuevos.
 
-### B95 · Vía Transístmica (sector por confirmar) — Oportunidad de Alquiler en Plaza Comercial en Transístmica
+### B97 · Vía Transístmica (sector por confirmar) — Oportunidad de Alquiler en Plaza Comercial en Transístmica
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza comercial sobre la Vía Transístmica (tramo y corregimiento no indicados en el resultado)
 - **Contacto:** Panamá Home Realty (teléfono en el anuncio)
@@ -988,7 +1004,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Plaza con varias unidades: 'desde ~56 m²' hasta más de 1,000 m², alquileres desde US$1,300 (otro resultado dice US$1,400) hasta más de US$24,000; por eso área y precio quedan en blanco. Locales en obra gris; el alquiler incluiría mantenimiento y agua. Preguntar si hay una unidad de 220-400 m² en planta baja y su precio. NO SE SABE EN QUÉ TRAMO de la Transístmica está (puede ser San Miguelito, Las Cumbres o el tramo de la ciudad): confirmar antes de llamar. Posiblemente la misma plaza que los avisos de Encuentra24 33286722 y 33286683 (no confirmado). Sin fecha. [21 nov] Volvió a aparecer en una búsqueda dirigida al promotor y al tramo: el buscador NO nombra al promotor ni el tramo de la Transístmica. Resumen nuevo: locales de ~56 a más de 1,000 m², de ~US$1,300 a más de US$24,000 al mes, entregados en obra gris; el alquiler incluye mantenimiento y agua; 'algunas unidades están en planta alta': preguntar específicamente por las de planta baja. [22 nov] Volvió a aparecer en tres búsquedas, sin promotor ni tramo. Un resumen lo titula 'Plaza en Transístmica (planta alta)' sin explicar por qué; otro repite un local de 56 m² a US$1,400. Ninguna fuente lo liga con Central Plaza ni con 'Plaza Panama'.
 
-### B96 · Vía Transístmica (sector por confirmar) — Locales Comerciales en Alquiler - Plaza Comercial Transísmica
+### B98 · Vía Transístmica (sector por confirmar) — Locales Comerciales en Alquiler - Plaza Comercial Transísmica
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza comercial en la Transístmica (Encuentra24 lo ubica en 'Panama City'; tramo no indicado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -996,7 +1012,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual, con varias unidades según el título. Área, precio, planta y contacto no aparecen; no se sabe en qué tramo de la Transístmica queda: confirmar. Ofrece 3 meses de gracia para planos y permisos (dato de un resumen que habla de 'dos listados de Encuentra24', sin decir cuáles). Número de aviso alto (reciente). Publicado junto con 33286683 ('Alquiler Local Comercial Transismica Plaza Panama'): probablemente el mismo anunciante y la misma plaza; llamar una vez. Puede ser la misma plaza del aviso de Panamá Home Realty (obra gris, desde ~56 m²). [21 nov] Volvió a aparecer. Resumen: locales en obra gris con acometidas de agua, electricidad y datos, instalaciones sanitarias, ventilación y sistema contra incendios; 3 meses de gracia para aprobación de planos y permisos 'bajo las condiciones de la administración'. El buscador advierte que los campos de precio, área y fecha del aviso parecen inconsistentes: verificarlos al abrirlo. En la misma búsqueda otro resumen menciona un local de 330 m² en obra gris en un edificio 'Panamá Plaza' sobre la Transístmica, con estacionamientos compartidos, sin decir de qué aviso viene (quizá 33286683 'Transismica Plaza Panama', que esta vez no apareció): preguntar. Tramo y promotor siguen sin confirmar. [22 nov] Volvió a aparecer. Resumen nuevo, que cita este aviso y el 33286683 juntos: plaza 'Plaza Panama' en la Av. Simón Bolívar (es la misma Transístmica), avisos fechados el 19-20/11/2026, locales en obra gris de 69.6 m² a US$28/m² y uno de 342.92 m² a US$23/m² (~US$7,887/mes, sobre el tope de US$21/m² y sobre el total máximo); 3 meses de gracia para planos y permisos. No se sabe a cuál de los dos avisos corresponde cada unidad ni si el de 342.92 m² es planta baja: área y precio quedan en blanco. Tramo de la Transístmica y promotor siguen sin identificar. Si se llama, preguntar si el precio por m² es negociable.
 
-### B97 · Vía Transístmica (sector por confirmar) — Alquiler Local Comercial Transismica Plaza Panama
+### B99 · Vía Transístmica (sector por confirmar) — Alquiler Local Comercial Transismica Plaza Panama
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Transístmica (Encuentra24 lo ubica en 'Panama City'; tramo no indicado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1004,7 +1020,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual sin datos en el resultado. Número de aviso casi consecutivo con 33286722 ('Plaza Comercial Transísmica'): probablemente el mismo anunciante; llamar una sola vez por ambos. No se sabe si 'Plaza Panama' es el nombre de la plaza ni en qué tramo de la Transístmica está. [22 nov] Volvió a aparecer. Un resumen lo cita junto con 33286722: 'Plaza Panama' en la Av. Simón Bolívar (Transístmica), avisos del 19-20/11/2026, locales en obra gris de 69.6 m² a US$28/m² y de 342.92 m² a US$23/m² (~US$7,887/mes, sobre el tope). No se sabe qué unidad corresponde a este aviso. Tramo y promotor sin identificar. Llamar una sola vez por los dos avisos.
 
-### B98 · Vía Transístmica (sector por confirmar) — Locales comerciales en venta o alquiler (Vía Transístmica)
+### B100 · Vía Transístmica (sector por confirmar) — Locales comerciales en venta o alquiler (Vía Transístmica)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Vía Transístmica (sector de Encuentra24 'Vía Transístmica'; tramo no indicado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1012,7 +1028,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual sin datos en el resultado; se ofrece en venta o alquiler (confirmar que alquilan). Tramo de la Transístmica desconocido: puede estar fuera de las zonas del proyecto. Varias unidades según el título. [21 nov] Volvió a aparecer, sin datos nuevos. [24 nov, corrida Norte y San Miguelito del martes] Reapareció solo como enlace en una búsqueda de locales en Las Cumbres sobre la Vía Transístmica (Encuentra24 lo titula 'Comercial in Vía Transístmica'), sin datos nuevos.
 
-### B99 · San Miguelito — Comercial Space in San Miguelito. For Lease
+### B101 · San Miguelito — Comercial Space in San Miguelito. For Lease
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** San Miguelito (sector no indicado en el resultado)
 - **Contacto:** RE/MAX (Centroamérica) (teléfono en el anuncio)
@@ -1020,7 +1036,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual sin datos en el resultado. Confirmar el sector: el proyecto solo busca en San Miguelito alrededor de las estaciones San Miguelito y Los Andes, Villa Lucre y Brisas del Golf. Sin fecha.
 
-### B100 · San Miguelito — Local Comercial en Alquiler en Brisas del Golf AFC 26-8842
+### B102 · San Miguelito — Local Comercial en Alquiler en Brisas del Golf AFC 26-8842
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Brisas del Golf, San Miguelito
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1028,7 +1044,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual sin datos en el resultado. En la misma búsqueda salieron locales de Brisas del Golf de 68 m² (US$1,549) y 120 m² en planta alta (Village Galery), pero no se pudo atribuir ninguno a este aviso. Puede ser pequeño: abrir el anuncio antes de llamar. [22 nov] Volvió a aparecer junto con un aviso gemelo del mismo agente (AFC 26-8841, https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/local-comercial-en-alquiler-en-brisas-del-golf-afc-26-8841/32588066); ninguno muestra área ni precio en el resultado. [26 nov, corrida Norte y San Miguelito del jueves] Reapareció en una búsqueda de locales cerca de la estación San Miguelito; el resultado sigue sin área ni precio atribuibles a este aviso. [27 nov, corrida Norte y San Miguelito del viernes] Reapareció solo como enlace, junto con el gemelo AFC 26-8841 (32588066), en una búsqueda de plazas de Brisas del Golf; sigue sin área ni precio. [28 nov, corrida Norte y San Miguelito del sábado] Reapareció junto con el gemelo AFC 26-8841 (32588066) en dos búsquedas (locales para supermercado en San Miguelito y locales en Brisas del Golf); ninguno muestra área ni precio. [29 nov, corrida Norte y San Miguelito del domingo] Reapareció solo como enlace, otra vez junto al gemelo AFC 26-8841 (32588066), en búsquedas de Golf Park Plaza y Plaza Premier; sigue sin área ni precio.
 
-### B101 · Juan Díaz — ALQUILER LOCAL / OFICINA COMERCIAL – LLANO BONITO, JUAN DÍAZ
+### B103 · Juan Díaz — ALQUILER LOCAL / OFICINA COMERCIAL – LLANO BONITO, JUAN DÍAZ
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Llano Bonito, Juan Díaz (dirección no indicada en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1036,7 +1052,7 @@
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. El título dice local/oficina: confirmar que sea local de venta en planta baja a pie de calle y no una oficina. En la misma búsqueda el buscador mencionó en Llano Bonito un local de 30 m² a US$13/m² y uno de 478 m² con baño, divisiones y salón de reuniones, sin decir de qué URL salen: si esta ficha es una de esas, queda fuera de rango o repite el aviso de 478 m² ya guardado (32778753). Llano Bonito tiene muchos centros logísticos y galeras. POSIBLE ANUNCIO VIEJO: el ID (32.24 millones) es más bajo que el de los avisos recientes (32.7-33.2 millones); verificar vigencia. Sin anunciante, teléfono ni fecha en el resultado. [21 nov, noche] Reapareció en una búsqueda de corredores en Juan Díaz, sin datos nuevos. [25 nov, corrida Este del miércoles] Reapareció solo como enlace en búsquedas de 'antiguo supermercado' y de locales de 280 m² en Juan Díaz, sin datos nuevos.
 
-### B102 · Juan Díaz — Commercial space for rent in Llano Bonito (título tomado del slug de la URL)
+### B104 · Juan Díaz — Commercial space for rent in Llano Bonito (título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Llano Bonito, Juan Díaz (según el texto de la URL; dirección no indicada)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1044,7 +1060,7 @@
 - **Confirmar en la llamada:** qué tipo de inmueble es y si sirve como local de venta; área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Solo se conoce el enlace: abrir el anuncio antes de llamar y confirmar tipo, área, alquiler y planta. En la misma búsqueda el buscador mencionó en Llano Bonito un local de 30 m² a US$13/m², sin decir de qué URL sale: si es esta ficha, queda fuera de rango. Llano Bonito tiene muchos centros logísticos y galeras: confirmar que sea local con frente a la vía y acceso de público. Sin anunciante, teléfono ni fecha en el resultado.
 
-### B103 · Vía Transístmica (sector por confirmar) — Central Plaza - Locales Comerciales (Frente a Cemento Argos Transístmica)
+### B105 · Vía Transístmica (sector por confirmar) — Central Plaza - Locales Comerciales (Frente a Cemento Argos Transístmica)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta varios niveles · ola 3 · 3/9 puntos
 - **Ubicación:** Central Plaza, Vía Transístmica, frente a la planta de Cemento Argos según el título (tramo y corregimiento no indicados en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1052,7 +1068,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; cuánto mide la planta baja sola
 - **Notas:** Anuncio individual (Compreoalquile bloquea el acceso automatizado: abrirlo a mano). Plaza con 8 locales en dos plantas y 3 estacionamientos por local; el resultado no da el área ni el precio de ningún local, ni dice cuáles están en planta baja. El resultado tampoco dice si es alquiler o venta (salió en una búsqueda de alquiler): confirmar. Preguntar si hay un local, o dos contiguos, de 220-400 m² en planta baja. NO SE SABE EN QUÉ TRAMO de la Transístmica queda la planta de Cemento Argos a la que se refiere el título: confirmar el sector antes de llamar (puede quedar fuera de las zonas del proyecto). No se sabe si es la misma plaza del aviso de Panamá Home Realty (obra gris, desde ~56 m²). Sin fecha, anunciante ni teléfono en el resultado. Hallado el 21 nov. [22 nov] Volvió a aparecer en dos búsquedas con más datos: 8 locales en alquiler, 4 en planta baja y 4 en planta alta, 3 estacionamientos por local, inmueble recién construido; el texto da US$1,400 por un local de 101 m² y US$3,500 por el de 354.40 m² (~US$9.9/m², en rango ideal), y la ficha muestra 354 m² cubiertos. El buscador advierte que la redacción está desordenada y no dice si el de 354 m² está en planta baja: área y precio quedan en blanco hasta confirmarlo. TRAMO: no se encontró dónde está la planta de Cemento Argos en la Transístmica. El buscador relacionó con Central Plaza un aviso de 150 m² a US$1,500 con 3 estacionamientos 'Vía Transismica', cerca de las estaciones 12 de Octubre y Pueblo Nuevo del Metro (https://myminmobiliariamonteria.com/local-alquiler-pueblo-nuevo/9911395), sin confirmar que sea la misma plaza; si lo es, Central Plaza queda en Pueblo Nuevo, fuera de las zonas del proyecto (a una estación de San Miguelito). Promotor no identificado.
 
-### B104 · San Miguelito — ALQUILO LOCAL BRISAS DEL GOLF PLANTA BAJA PLAZA COMERCIAL - US$1,000 USD
+### B106 · San Miguelito — ALQUILO LOCAL BRISAS DEL GOLF PLANTA BAJA PLAZA COMERCIAL - US$1,000 USD
 - **Datos:** área n/d · US$1,000/mes · US$/m² n/d · planta baja · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza comercial en Brisas del Golf, San Miguelito (la plaza no se nombra en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1060,7 +1076,7 @@
 - **Confirmar en la llamada:** área arrendable
 - **Notas:** Solo se conocen el título y el enlace; el resumen del buscador no dio más datos de este anuncio. Con US$1,000 al mes probablemente es un local chico (a US$8-15/m² serían unos 67-125 m², cálculo propio): preguntar primero el área y si hay locales contiguos para unir. Brisas del Golf es zona oportunista. Anuncio individual en grupogestioninmobiliario.com (el nombre del corredor no aparece literalmente en el resultado). Sin fecha ni teléfono. Hallado el 21 nov.
 
-### B105 · Pedregal — COMMERCIAL PREMISES FOR RENT - PEDREGAL
+### B107 · Pedregal — COMMERCIAL PREMISES FOR RENT - PEDREGAL
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Pedregal (dirección no indicada en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1068,7 +1084,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista; primer anuncio de Pedregal en la base. Solo se conocen el título y el enlace: abrir el anuncio antes de llamar y confirmar área, alquiler, planta y frente. En la misma búsqueda el buscador mencionó, sin decir de qué URL salen: 'Terranova Plaza Pedregal', 300 m² de espacio comercial en planta baja totalmente terminado, precio no claro (sería ideal por área: preguntar si es este aviso); un local de 201 m² a US$4,500 + US$152 de expensas con 3 estacionamientos en Parque Lefevre que 'figura como ubicado en Pedregal' (~US$22.4/m², cálculo propio, sobre el tope); y un local de 2 plantas en Pedregal de 91 m² a US$2,000 (fuera de rango). POSIBLE ANUNCIO VIEJO: el ID (32.45 millones) es más bajo que el de los avisos recientes; verificar vigencia. Sin anunciante, teléfono ni fecha en el resultado. [26 nov, 21:00, corrida Este del jueves] Reapareció en una búsqueda de locales en planta baja en Pedregal, sin datos nuevos. En la misma corrida salió un aviso de Compreoalquile de 320 m² en dos niveles en Terranova Plaza (guardado aparte): preguntar si es el mismo inmueble.
 
-### B106 · San Miguelito — SE ALQUILA LOCAL EN LOS ANDES MALL - US$2,500 USD
+### B108 · San Miguelito — SE ALQUILA LOCAL EN LOS ANDES MALL - US$2,500 USD
 - **Datos:** área n/d · US$2,500/mes · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Los Andes Mall, San Miguelito
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1076,7 +1092,7 @@
 - **Confirmar en la llamada:** área arrendable; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual en el sitio de un corredor (dominio capital-bienesraices.com; el resumen no nombra al anunciante). Solo se conocen el título y el precio: abrir la ficha antes de llamar. ÁREA DESCONOCIDA: con US$2,500 quedaría bajo el tope de US$21/m² si mide más de ~120 m², y en el ideal de US$15/m² si mide más de ~167 m² (cálculo propio). No se sabe si el precio es mensual ni si incluye mantenimiento. OJO CON EL TIPO: está dentro de Los Andes Mall y el criterio excluye locales dentro de malls grandes; preguntar si da a la calle. Puede ser la misma unidad de 290 m² de BienesOnLine: no confirmado. Sin fecha. Zona oportunista, junto a la estación Los Andes del Metro (dato general). Hallado el 23 nov.
 
-### B107 · Pedregal — Local Comercial Terranova Plaza Pedregal (título según el resumen del buscador; ficha individual no obtenida)
+### B109 · Pedregal — Local Comercial Terranova Plaza Pedregal (título según el resumen del buscador; ficha individual no obtenida)
 - **Datos:** área n/d · US$6,500/mes · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Terranova, Pedregal (dirección exacta no indicada en el resultado)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -1084,7 +1100,7 @@
 - **Confirmar en la llamada:** área arrendable; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. DATO DE LISTADO DÉBIL: la única URL de Compreoalquile que devolvió el buscador es el listado general de locales en alquiler de todo Panamá (1,835 avisos); buscar 'Terranova' o 'Pedregal' en la página o en el listado de Pedregal del portal. Que el aviso salga de esta página es una deducción. ÁREA DESCONOCIDA: el alquiler es US$6,500 + ITBMS + US$555 de mantenimiento, justo en el máximo total del proyecto. Si fuera el local de 383 m² de la misma plaza saldrían ~US$17/m² (cálculo propio), bajo el tope. Ese local de 383 m², en planta baja y en esquina, figura en panama-real-estate.com (ficha 63345, https://www.panama-real-estate.com/propiedad/pedregal-local-comercial-plaza-terranova-383-m-planta-baja-j-63345/) a US$5,745 + US$957 de mantenimiento, pero esa ficha dice que YA NO ESTÁ DISPONIBLE. Por eso se anota como pista y no como anuncio; también sigue en el listado de Mitula de Pedregal. La misma plaza tuvo un local de 937 m² en planta baja a US$7,496, también no disponible. Posible relación con el aviso de Encuentra24 32452212 ('COMMERCIAL PREMISES FOR RENT - PEDREGAL'), que ya está en la base y cuyas notas mencionan 300 m² en planta baja en Terranova Plaza. Preguntar qué unidad es, cuánto mide, en qué planta está y si la plaza tiene estacionamiento y acceso para camión. Sin anunciante, teléfono ni fecha en el resultado. Hallado el 23 nov, corrida Este del lunes.
 
-### B108 · Juan Díaz — SE ALQUILA LOCAL EN PLAZA COMERCIAL JUAN DIAZ
+### B110 · Juan Díaz — SE ALQUILA LOCAL EN PLAZA COMERCIAL JUAN DIAZ
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza comercial en Juan Díaz (el resultado no la nombra ni da la calle)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1092,7 +1108,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Anuncio individual, pero sin área, precio, planta ni contacto ligados a la URL: abrir el anuncio antes de llamar. En la misma búsqueda el buscador describió, sin decir de qué URL sale, 'una unidad de 2 niveles de 385 m² en una plaza de Juan Díaz' a USD 1,600.00; podría ser este anuncio (no confirmado). Si lo es, serían unos US$4.2/m² (cálculo propio), llamativamente bajo, y habría que saber cuánto mide la planta baja. Sin fecha en el resultado. [28 nov, corrida Este del sábado] Reapareció en una búsqueda de locales que fueron supermercado, sin datos nuevos ligados a la URL.
 
-### B109 · Juan Díaz — Local Comercial en Alquiler en Juan Diaz. 27-3607.
+### B111 · Juan Díaz — Local Comercial en Alquiler en Juan Diaz. 27-3607.
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Juan Díaz (el resultado no da calle, plaza ni edificio)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1100,7 +1116,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. El ID es alto (33.27 millones), como el de los anuncios recientes. Área, alquiler, planta, anunciante y teléfono no aparecen.
 
-### B110 · Juan Díaz — LOCALES EN ALQUILER (Los Pueblos, listo para operar; resto del título tomado del slug de la URL)
+### B112 · Juan Díaz — LOCALES EN ALQUILER (Los Pueblos, listo para operar; resto del título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Los Pueblos, Juan Díaz (según el texto de la URL)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1108,7 +1124,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. El título en plural sugiere varias unidades; preguntar si hay una de 220-400 m² en planta baja. Puede repetir alguno de los avisos de Los Pueblos que ya están en la base (600 m² en 2 plantas; 300 m² con 20 estacionamientos): comparar al abrirlo. Los Pueblos es un centro comercial grande: confirmar que no sea local dentro de mall. Sin fecha, anunciante ni teléfono.
 
-### B111 · San Miguelito — SE ALQUILA LOCAL COMERCIAL (San Miguelito)
+### B113 · San Miguelito — SE ALQUILA LOCAL COMERCIAL (San Miguelito)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** San Miguelito (Encuentra24 lo clasifica en San Miguelito; el resultado no da calle, plaza ni sector)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1116,7 +1132,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. El ID es alto (33.12 millones), como el de los anuncios recientes. Área, alquiler, planta, anunciante y teléfono no aparecen; no se sabe si queda cerca de la estación San Miguelito o Los Andes. Hallado el 25 nov. [29 nov, corrida Norte y San Miguelito del domingo] Reapareció solo como enlace en una búsqueda de locales de 280-320 m² en San Miguelito; sigue sin datos.
 
-### B112 · Juan Díaz — ALQUILER DE LOCAL EN JUAN DIAZ - LOCAL 5
+### B114 · Juan Díaz — ALQUILER DE LOCAL EN JUAN DIAZ - LOCAL 5
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Juan Díaz (dirección no indicada en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1124,7 +1140,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. 'Local 5' sugiere una unidad numerada dentro de una plaza, quizá chica (inferencia). ID de 32.79 millones, relativamente reciente. Sin anunciante, teléfono ni fecha en el resultado. Hallado el 25 nov. [27 nov, corrida Norte y San Miguelito del viernes] Reapareció solo como enlace en una búsqueda de Alcalde Díaz, sin datos nuevos. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de administradoras de plazas; sin datos nuevos.
 
-### B113 · Juan Díaz — Alquiler de local comercial en Juan Diaz AK
+### B115 · Juan Díaz — Alquiler de local comercial en Juan Diaz AK
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Juan Díaz (dirección no indicada en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1132,7 +1148,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Solo se conocen el título y el enlace: abrir el anuncio antes de llamar. El código 'AK' también aparece en 'Alquiler de galera en Juan Diaz AK' (Encuentra24 32293618), probablemente del mismo corredor: confirmar que sea un local con frente a la calle y no una galera. En la misma búsqueda el buscador describió, sin decir de qué URL sale, un local sobre el corredor de la Av. José Agustín Arango con alto tráfico, amplia visibilidad, muchos estacionamientos, acceso de carga, baño y buena altura, sin precio; podría ser este o el ya guardado 'Local Comercial en Alquiler en Juan Diaz JG' (32759768), que también está sobre esa avenida. ID de 32.53 millones. Sin anunciante, teléfono ni fecha en el resultado. Hallado el 25 nov.
 
-### B114 · Pedregal — Locales en planta baja de 242 a 251 m², Plaza Villalobos, Pedregal (título exacto no visible en el resultado)
+### B116 · Pedregal — Locales en planta baja de 242 a 251 m², Plaza Villalobos, Pedregal (título exacto no visible en el resultado)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Villalobos ("Plaza comercial Villalobos Pedregal"), Pedregal; dirección exacta no indicada
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -1140,7 +1156,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS
 - **Notas:** Zona oportunista. DATO DE LISTADO/AGREGADOR: no se obtuvo la URL del anuncio individual; buscar 'Villalobos' en el listado de Mitula de Pedregal. El aviso da rangos ('desde 242 hasta 251 m²', renta 'desde US$6,050') sin precisar la unidad: por eso área y precio van en blanco. Si la unidad de 242 m² costara US$6,050 serían ~US$25/m² (cálculo propio), sobre el tope de US$21 y en el límite de descarte, aunque el total queda bajo el máximo de US$6,500 sin mantenimiento ni ITBMS. La otra unidad (185-214 m², desde US$5,180) sale a ~US$24-28/m² (cálculo propio) y es chica. A favor: planta baja, mucho estacionamiento y zona de carga y descarga. Preguntar si el alquiler es negociable, el mantenimiento y qué supermercado de cadena queda cerca. En Encuentra24 hay un aviso viejo de la misma plaza (unos 814 días según el resultado): local terminado de 50 m² a B/.400 que menciona 200 estacionamientos (https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/alquiler-de-local-comercial-en-plaza-villalobos/28958857); sirve para ubicar al anunciante. Sin fecha, anunciante ni teléfono en el resultado. Hallado el 26 nov, corrida Este del jueves.
 
-### B115 · San Miguelito — ALQUILER DE LOCAL COMERCIAL EN VILLA LUCRE KS
+### B117 · San Miguelito — ALQUILER DE LOCAL COMERCIAL EN VILLA LUCRE KS
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Villa Lucre, San Miguelito
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1148,7 +1164,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Anuncio individual sin datos en el resultado: abrir la ficha antes de llamar, puede ser chico. Salió en una búsqueda de 'antiguo supermercado' en Villa Lucre, pero nada indica que haya sido supermercado. Por el número de anuncio probablemente se publicó entre octubre y noviembre de 2026 (inferencia: el 33141622 es del 17/10/2026). Zona oportunista. Sin anunciante ni teléfono. Hallado el 28 nov (corrida Norte y San Miguelito del sábado).
 
-### B116 · Juan Díaz — Local Comercial en Alquiler en Juan Diaz.
+### B118 · Juan Díaz — Local Comercial en Alquiler en Juan Diaz.
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Juan Díaz (sin calle ni plaza en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1156,7 +1172,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** PISTA DÉBIL, zona oportunista: solo se conoce el título. Es casi igual al del aviso 33268320 ('Local Comercial en Alquiler en Juan Diaz. 27-3607.'), que ya está en la base, y los IDs son cercanos: puede ser el mismo anunciante o el mismo local publicado dos veces. Abrir ambos antes de llamar. El ID es alto (33.27 millones), parece reciente.
 
-### B117 · Juan Díaz — NEGOCIABLE ! SE ALQUILA ESPECTACULAR LOCAL EN LOS PUEBLOS
+### B119 · Juan Díaz — NEGOCIABLE ! SE ALQUILA ESPECTACULAR LOCAL EN LOS PUEBLOS
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Los Pueblos, Juan Díaz
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1164,7 +1180,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** PISTA DÉBIL, zona oportunista: solo se conoce el título. Los Pueblos es un centro comercial grande: confirmar que el local esté en planta baja con frente al estacionamiento y no en un pasillo interior. La base ya tiene otros avisos de Los Pueblos (300 m² con 20 estacionamientos en Compreoalquile; 333 m² en venta o alquiler, Encuentra24 32576658; 600 m² en 2 plantas, Encuentra24 31987215): puede repetir alguno. El ID (31.80 millones) es más viejo que el de los recientes: verificar vigencia.
 
-### B118 · San Miguelito — SE ALQUILA LOCAL SOBRE VIA PRINCIPAL SAN MIGUELITO
+### B120 · San Miguelito — SE ALQUILA LOCAL SOBRE VIA PRINCIPAL SAN MIGUELITO
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** San Miguelito, sobre la vía principal (posiblemente Paraíso, sin confirmar)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1172,7 +1188,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** PROBABLE DUPLICADO del A Encuentra24 32116919 (Paraíso, esquinero, 300 m², US$1,200, publicado el 19/10/2026): llamar una sola vez. Los datos del resumen coinciden con ese aviso, pero no quedó claro que salgan de este enlace, así que área y precio quedan en blanco. El número más bajo (31.87 millones) sugiere que es una publicación anterior del mismo local y puede estar vencida. Abrir el anuncio para confirmar. Zona oportunista. Hallado el 29 nov (corrida Norte y San Miguelito del domingo).
 
-### B119 · San Miguelito — Local available in Brisas 507 - ground floor (Casa Solution)
+### B121 · San Miguelito — Local available in Brisas 507 - ground floor (Casa Solution)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Brisas 507 (probablemente Brisas del Golf, San Miguelito; no confirmado). La página dice que queda a pasos de la Línea 2 del Metro
 - **Contacto:** Casa Solution (corredor) — 720-1331 (línea general de la oficina; correo info@casasolution.com)
@@ -1180,7 +1196,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS
 - **Notas:** Ficha de corredor casi sin datos: confirmar área, precio y si es alquiler o venta. La ficha de planta alta del mismo edificio (https://www.casasolution.com/listings/local-available-in-brisas-507-upper-floor/) mide unos 129.63 m², y RE/MAX vende un local de 149.26 m² en el P.H. Las Brisas 507 (https://www.remax-centralamerica.com/002572963053): puede ser chico. Un resumen relaciona con 'Brisas 507' el local de 384 m² con drive-thru de la entrada de Brisas del Golf (Encuentra24 32580472, ya en la base), y en la base hay un 'Plaza Brisas' de 300 m² en planta baja a US$3,500 (Compreoalquile): preguntar si alguno es este. El teléfono y el correo son los generales de Casa Solution (atiende de lunes a sábado, 8:30 a 5:30), no del dueño. Sin fecha. Zona oportunista. Hallado el 29 nov (corrida Norte y San Miguelito del domingo).
 
-### B120 · Juan Díaz — SE ALQUILA AMPLIO LOCAL COMERCIAL COSTA SUR 454 M2 PLANTA BAJA · NUEVO
+### B122 · Juan Díaz — SE ALQUILA AMPLIO LOCAL COMERCIAL COSTA SUR 454 M2 PLANTA BAJA
 - **Datos:** 454 m² · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 3/9 puntos
 - **Ubicación:** Costa Sur, Juan Díaz
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1188,7 +1204,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; alquiler mensual, mantenimiento e ITBMS
 - **Notas:** FUERA DE RANGO por área (454 m²). Probablemente la misma unidad que Encuentra24 32539851 («454 M2 / PLANTA BAJA / SIN DIVISIONES») y que la ficha de Colan Highland 9774471 (454 m² a US$3,700). Un resumen menciona un aviso de 778 m² formado por dos locales contiguos de 454 y 324 m² a B/.6,000: preguntar si el de 324 m² se alquila solo. Precio no aparece en este resultado. OJO, COMPETENCIA: según los resúmenes del buscador sobre los avisos de Costa Sur, el centro tiene como anclas a Supermercados Rey, Panafoto, Arrocha y Planet Fitness, y otro aviso ubica el Centro Comercial Costa Sur cerca de El Machetazo, Raenco y Ashley. Zona Juan Díaz porque la urbanización Costa Sur queda en ese corregimiento (el resultado no lo dice). Hallado el 29 nov, corrida Este del domingo.
 
-### B121 · Juan Díaz — LOCAL COMERCIAL / COSTA SUR / 454 M2 / PLANTA BAJA / SIN DIVISIONES · NUEVO
+### B123 · Juan Díaz — LOCAL COMERCIAL / COSTA SUR / 454 M2 / PLANTA BAJA / SIN DIVISIONES
 - **Datos:** 454 m² · alquiler n/d · US$/m² n/d · planta baja · ola 3 · 3/9 puntos
 - **Ubicación:** Costa Sur, Juan Díaz
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1196,7 +1212,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; alquiler mensual, mantenimiento e ITBMS
 - **Notas:** FUERA DE RANGO por área. Probable duplicado de Encuentra24 32539846 (mismo local de 454 m²): una sola llamada. Precio no aparece. OJO, COMPETENCIA: según los resúmenes del buscador sobre los avisos de Costa Sur, el centro tiene como anclas a Supermercados Rey, Panafoto, Arrocha y Planet Fitness, y otro aviso ubica el Centro Comercial Costa Sur cerca de El Machetazo, Raenco y Ashley. Zona Juan Díaz porque la urbanización Costa Sur queda en ese corregimiento (el resultado no lo dice). Hallado el 29 nov, corrida Este del domingo.
 
-### B122 · Juan Díaz — Commercial space for rent, Costa Sur Shopping Center (título tomado del slug de la URL) · NUEVO
+### B124 · Juan Díaz — Commercial space for rent, Costa Sur Shopping Center (título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Costa Sur Shopping Center, Juan Díaz
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1204,7 +1220,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Sin datos. Puede ser otra publicación de una unidad ya conocida (33001920 de 450 m², 32539846 de 454 m²) o de Encuentra24 32692457, que tiene el mismo título. OJO, COMPETENCIA: según los resúmenes del buscador sobre los avisos de Costa Sur, el centro tiene como anclas a Supermercados Rey, Panafoto, Arrocha y Planet Fitness, y otro aviso ubica el Centro Comercial Costa Sur cerca de El Machetazo, Raenco y Ashley. Zona Juan Díaz porque la urbanización Costa Sur queda en ese corregimiento (el resultado no lo dice). Hallado el 29 nov, corrida Este del domingo.
 
-### B123 · Juan Díaz — Commercial space for rent, Costa Sur Shopping Center (título tomado del slug de la URL) · NUEVO
+### B125 · Juan Díaz — Commercial space for rent, Costa Sur Shopping Center (título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Costa Sur Shopping Center, Juan Díaz
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1212,7 +1228,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Sin datos. Mismo título que Encuentra24 32613080: probablemente la misma unidad o el mismo anunciante. Hallado el 29 nov, corrida Este del domingo.
 
-### B124 · Juan Díaz — Commercial space for rent in Costa Sur AK (título tomado del slug de la URL) · NUEVO
+### B126 · Juan Díaz — Commercial space for rent in Costa Sur AK (título tomado del slug de la URL)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Costa Sur, Juan Díaz
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1220,7 +1236,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Sin datos. La sigla AK coincide con el aviso ya conocido «Alquiler de local comercial en Juan Diaz AK» (32525697): puede ser el mismo anunciante. Hallado el 29 nov, corrida Este del domingo.
 
-### B125 · Juan Díaz — For Sale or Rental Local in Plaza Costa Sur (título tomado del resultado) · NUEVO
+### B127 · Juan Díaz — For Sale or Rental Local in Plaza Costa Sur (título tomado del resultado)
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Costa Sur, Juan Díaz
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1228,7 +1244,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** El resumen no dice de qué URL sale el dato de 324 m² en planta baja a US$2,600 (US$8/m², cálculo propio); este es el único aviso de «venta o alquiler» de Plaza Costa Sur que devolvió el buscador, pero no está confirmado: por eso área y precio quedan en null. Sería el local contiguo al de 454 m². POSIBLE ANUNCIO VIEJO: ID de 25.7 millones. Está en la categoría de venta. OJO, COMPETENCIA: según los resúmenes del buscador sobre los avisos de Costa Sur, el centro tiene como anclas a Supermercados Rey, Panafoto, Arrocha y Planet Fitness, y otro aviso ubica el Centro Comercial Costa Sur cerca de El Machetazo, Raenco y Ashley. Zona Juan Díaz porque la urbanización Costa Sur queda en ese corregimiento (el resultado no lo dice). Hallado el 29 nov, corrida Este del domingo.
 
-### B126 · Juan Díaz — LOCALES COMERCIALES COSTA SUR, PLAZA COSTA SUR - US$3,600 USD · NUEVO
+### B128 · Juan Díaz — LOCALES COMERCIALES COSTA SUR, PLAZA COSTA SUR - US$3,600 USD
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Costa Sur, Juan Díaz
 - **Contacto:** Grupo Gestión Inmobiliario (teléfono en el anuncio)
@@ -1236,7 +1252,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Agrupa varias unidades «desde 300 m²» en planta baja y segunda planta, con US$3,600 en el título sin decir para qué unidad: área y precio en null. Preguntar por la unidad de planta baja de ~300 m². Puede ser la misma plaza que Encuentra24 32591520. OJO, COMPETENCIA: según los resúmenes del buscador sobre los avisos de Costa Sur, el centro tiene como anclas a Supermercados Rey, Panafoto, Arrocha y Planet Fitness, y otro aviso ubica el Centro Comercial Costa Sur cerca de El Machetazo, Raenco y Ashley. Zona Juan Díaz porque la urbanización Costa Sur queda en ese corregimiento (el resultado no lo dice). Publicado en el sitio del corredor Grupo Gestión Inmobiliario; sin teléfono en el resultado. Hallado el 29 nov, corrida Este del domingo.
 
-### B127 · San Miguelito — Se alquila local en San Miguelito, cerca de la estación del Metro · NUEVO
+### B129 · San Miguelito — Se alquila local en San Miguelito, cerca de la estación del Metro · NUEVO
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** San Miguelito, cerca de una estación del Metro (el resultado no dice cuál ni da dirección)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1271,7 +1287,15 @@
 - **Confirmar en la llamada:** área techada real y si se puede subdividir (el total sí entra en presupuesto); que sea planta baja a pie de calle
 - **Notas:** Anuncio individual. FUERA DE RANGO: 560 m² supera incluso el margen de 400-500 m². Precio poco claro ($6,500 vs $6,300); ~$11.3-11.6/m² (cálculo propio), en el tope del presupuesto total. Alta visibilidad y flujo según el anuncio, pero el vecino inmediato es un supermercado competidor. Preguntar si se puede subdividir. Sin teléfono en el resultado. Corrida del 19 nov, 15:30: el anuncio volvió a aparecer; el buscador muestra un alquiler de US$6,300 al mes y esta vez no repite el área. [25 nov, corrida Este del miércoles] Reapareció en dos búsquedas (local esquinero en La Doña y local para supermercado en Tocumen y 24 de Diciembre); el buscador repite US$6,500 junto al supermercado El Machetazo. Sin datos nuevos de área, planta ni contacto.
 
-### C4 · Arraiján — Se Alquila local comercial listo para ocupar, ubicado en ARRAIJAN, PANAMERICANA
+### C4 · Las Mañanitas — MAÑANITAS / PLAZA LAS MAÑANITAS / 353 M2 / VIA PRINCIPAL / VACIO
+- **Datos:** 353 m² · US$7,500/mes · US$21.2/m² · planta varios niveles · ola 1 · 6/9 puntos
+- **Ubicación:** Plaza Las Mañanitas, sobre vía principal
+- **Contacto:** abrir el anuncio para ver el teléfono
+- **Anuncio:** <https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/mananitas-plaza-las-mananitas-353-m2-via-principal-vacio/31151971>
+- **Confirmar en la llamada:** si el alquiler es negociable (está sobre el tope de US$21/m²); si el total es negociable (supera el máximo de US$6,500/mes); cuánto mide la planta baja sola
+- **Notas:** Anuncio individual. Precio no aparece en el resultado. Son dos niveles: la planta baja sola (187 m²) queda fuera de rango para sala de ventas; preguntar si la planta alta sirve de depósito. Sin fecha en el resultado: verificar vigencia. En la misma plaza se anuncia un local de 137 m² a $1,200 (referencia de precio, ~$8.8/m², cálculo propio). Sin teléfono en el resultado. [20 nov, 05:00] Reapareció en dos búsquedas. Dato nuevo: 'Actualizado el: 23/05/2026', casi seis meses atrás, así que hay que verificar la vigencia. Otro aviso, de julio de 2026 y sin URL identificada, ofrece EN VENTA la plaza completa ('Se VENDE PLAZA COMERCIAL Las Mañanitas, a estrenar'): si cambia de dueño, confirmar quién firma el contrato. El precio sigue sin aparecer. [20 nov, 21:00] Reapareció en una búsqueda de Mañanitas 2000/Santa Clara; el buscador repite 187.30 m² en planta baja y 166.10 m² en planta alta, sin precio. Sin datos nuevos. [22 nov, 21:00] Reapareció en una búsqueda de locales de 250 m² en Las Mañanitas; el buscador repite 187.30 m² en planta baja y 166.10 m² arriba, sin precio, y lo describe como de construcción nueva sobre la vía principal. Sin datos nuevos de precio ni contacto. [23 nov, corrida Este del lunes] Reapareció en una búsqueda de Las Mañanitas: '353.40 M2' en dos plantas, sin alquiler en el resultado; sin datos nuevos de precio ni contacto. [24 nov, corrida Este del martes] Reapareció en dos búsquedas (Las Mañanitas y plazas nuevas de Pacora y Las Mañanitas); el buscador repite 353 m² repartidos en planta baja y planta alta, local a estrenar con seguridad 24 horas, sin precio. Sin datos nuevos de alquiler, promotora ni contacto. [25 nov, corrida Este del miércoles] Reapareció en una búsqueda de Las Mañanitas; el buscador repite 187.30 m² en planta baja y 166.10 m² en planta alta, con seguridad 24 horas, sin alquiler. Sin datos nuevos. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de administradoras de plazas; sin datos nuevos. [30 nov, 21:00, corrida Este del lunes] Primer alquiler visto para este aviso: US$7,500 al mes según el resumen del buscador, con 1 baño y 10 estacionamientos y fecha de actualización 04/08/2026 (antes se había visto 23/05/2026). Son ~US$21.2/m² sobre los 353 m² de las dos plantas (cálculo propio): supera el tope de US$21/m² y el máximo de US$6,500, por eso baja a C. Si los US$7,500 cubren las dos plantas, la planta baja sola (187 m²) sale muy cara. Confirmar el precio al llamar. Los 10 estacionamientos coinciden con el B de Compreoalquile «Local esquinero en planta baja con 10 estacionamientos, Las Mañanitas»: podría ser el mismo local (no confirmado). Sigue pesando en contra el supermercado Xtra cercano (pistas.md).
+
+### C5 · Arraiján — Se Alquila local comercial listo para ocupar, ubicado en ARRAIJAN, PANAMERICANA
 - **Datos:** 340 m² · US$6,800/mes · US$20/m² · planta baja · ola 2 · 6/9 puntos
 - **Ubicación:** Arraiján, vía Panamericana ('Local planta baja Via Principal via Panamericana'); Mitula lo ubica en Nuevo Arraiján e iCasas en Ciudad Vacamonte
 - **Contacto:** Galceb Group (teléfono en el anuncio)
@@ -1279,7 +1303,7 @@
 - **Confirmar en la llamada:** si el total es negociable (supera el máximo de US$6,500/mes)
 - **Notas:** CARO: US$20/m2 y total $6,800, por encima del maximo de ~$6,500; Mitula agrega 'mantenimiento: $1.50 X m2 7,617.50$ + ITBMS + Mant.' (cifra confusa, confirmar total real). Incluido por area ideal, planta baja y frente a la Panamericana; la ubicacion excepcional NO esta confirmada. DATO DE LISTADO, no de anuncio individual. Ubicacion inconsistente entre portales (Panamericana / Nuevo Arraijan / Ciudad Vacamonte). Mitula lo describe como pensado para 'oficinas, consultorios o showroom', con estacionamiento en la plaza. Sin fecha de publicacion. Corrida del 19 nov, 14:30: el listado volvió a aparecer y el buscador mencionó otra vez el local de 340 m² en planta baja sobre la vía Panamericana, pero en un resultado con 'USD 750' como precio; no cuadra con los US$6,800 vistos antes en Encuentra24 e iCasas (podría ser otra cifra del anuncio o un error del resultado): confirmar el alquiler real. 20 nov (corrida Oeste): volvió a aparecer en el buscador con la misma URL. Se repite el dato: 'Se Alquila local comercial listo para ocupar, ubicado en ARRAIJAN, PANAMERICANA', USD 6,800, 340 m² en planta baja. [22 nov, corrida Oeste del domingo] Reapareció en el listado de Encuentra24 de Arraiján: 'un local de 340 m² sobre la Vía Panamericana en Arraiján', sin datos nuevos de precio ni contacto. [23 nov, corrida Oeste del lunes] Reapareció en una búsqueda de Nuevo Arraiján: el resumen menciona locales de 130 a 340 m² en planta baja sobre la Panamericana, de US$2,600 a US$6,800, en Encuentra24; sin datos nuevos de esta unidad. [29 nov, corrida Oeste del domingo] Reapareció el listado de Arraiján en la búsqueda del aviso de Plaza Forum: el resumen describe un local de 340 m² en planta baja sobre la Panamericana, esta vez en Vista Alegre, a US$6,800 (unos US$20/m²) más mantenimiento de US$1.50/m² e ITBMS. Sigue la duda de la ubicación exacta (Nuevo Arraiján, Vista Alegre o Ciudad Vacamonte). [30 nov, corrida Oeste del lunes] Reapareció en el listado de Encuentra24 de Arraiján (búsquedas de Juan D. Arosemena/Burunga y de Cerro Silvestre/Vacamonte): el resumen lo describe como local de 340 m² sobre la Panamericana en Vista Alegre a US$6,800. Sin datos nuevos.
 
-### C5 · 24 de Diciembre — Via 24 de Diciembre, Alquilo Local Comercial 470m2 Terreno 2000m2
+### C6 · 24 de Diciembre — Via 24 de Diciembre, Alquilo Local Comercial 470m2 Terreno 2000m2
 - **Datos:** 470 m² · US$9,500/mes · US$20.2/m² · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Vía 24 de Diciembre (ubicación exacta no indicada en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1287,7 +1311,15 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; si el total es negociable (supera el máximo de US$6,500/mes); que sea planta baja a pie de calle
 - **Notas:** FUERA DE RANGO (470 m², en la banda de 400-500). Anuncio individual; el área sale solo del título y el alquiler no aparece en el resultado. El título habla de un terreno de 2,000 m², lo que sugiere un edificio independiente con patio (inferencia, no confirmado): preguntar área techada, estacionamiento, acceso de camión y si se puede alquilar solo una parte. POSIBLE ANUNCIO VIEJO: el ID (31.9 millones) es más bajo que el de los anuncios recientes (32.8-33.2 millones) y una segunda búsqueda con el título exacto no lo devolvió; verificar vigencia. En esa segunda búsqueda salió una 'galera en 24 de Diciembre' con terreno de 2,014 m² (anuncio 32148963): podría ser el mismo inmueble anunciado como galera, no confirmado. Ubicación exacta sobre la vía, planta, cercanía al Metro, anunciante y teléfono no aparecen. [24 nov, corrida Este del martes] Reapareció en una búsqueda de plazas nuevas de Tocumen y 24 de Diciembre. Dato nuevo: alquiler de US$9,500 al mes (unos US$20.2/m², cálculo propio; supera el máximo de US$6,500) y publicación de febrero de 2026, nueve meses atrás: verificar vigencia. El texto dice 'Local Comercial de 470 m2 area cerrada con baños y oficina'. La galera de 24 de Diciembre con terreno de 2,014 m² (32148963) volvió a salir en una búsqueda de Felipillo. Siguen sin aparecer la dirección exacta y el contacto.
 
-### C6 · 24 de Diciembre — Local de 190 m² en planta baja con seguridad 24 horas, 24 de Diciembre (título exacto no visible en el resultado)
+### C7 · 24 de Diciembre — Local en Esquina de La Doña · NUEVO
+- **Datos:** 204.8 m² · US$4,500/mes · US$22/m² · planta n/d · ola 1 · 5/9 puntos
+- **Ubicación:** Centro Comercial La Doña, 24 de Diciembre (local de esquina; sin calle exacta en el resultado)
+- **Contacto:** IVASI (Iván Sierra Inversiones) (teléfono en el anuncio)
+- **Anuncio:** <https://ivasipanama.com/properties/local-en-esquina-de-la-dona/>
+- **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; si el alquiler es negociable (está sobre el tope de US$21/m²); que sea planta baja a pie de calle
+- **Notas:** Hallado en la corrida Este del lunes 30 nov (búsqueda dirigida del local de 273 m² de La Doña). Anuncio individual en el sitio del corredor. Área: 204.80 m² más un altillo de 50 m² (~255 m² en total, cálculo propio); se anota solo el área principal, que queda bajo el mínimo aceptable de 220 m². Alquiler: US$4,500 + US$460.80 de mantenimiento (US$2.25/m², cálculo propio). Sobre los 204.8 m² son ~US$22/m² (sobre el tope de US$21/m²); contando el altillo serían ~US$17.7/m² (cálculos propios). Preguntar si el altillo sirve de depósito y si el local está en planta baja con frente al estacionamiento. Sin fecha ni teléfono en el resultado. Posible relación (no confirmada) con el aviso de Arturo Jordan «LA DOÑA ALQUILO 200 M2 $5,200 PLANTA BAJA» (Encuentra24 31966156, descartado por precio): preguntar si es el mismo local. IVASI dice tener en La Doña locales de 70 a 1,000 m² (otra ficha suya: https://ivasirealestate.com/local-comercial-alquiler-ciudad-de-panama/3493015, 78 m² a US$2,000): en la misma llamada, preguntar si hay unidades de 220-400 m² en planta baja. La estación 24 de Diciembre (Línea 2) da acceso al Centro Comercial La Doña (según una nota ya guardada en la base). Es un centro comercial: confirmar qué supermercado de cadena hay dentro o al lado.
+
+### C8 · 24 de Diciembre — Local de 190 m² en planta baja con seguridad 24 horas, 24 de Diciembre (título exacto no visible en el resultado)
 - **Datos:** 190 m² · US$4,650/mes · US$24.5/m² · planta baja · ola 1 · 5/9 puntos
 - **Ubicación:** 24 de Diciembre (sector no indicado; salió en una búsqueda de La Doña); probablemente Plaza Nuevo Tocumen (ver Encuentra24 30158837)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -1295,7 +1327,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; si el alquiler es negociable (está sobre el tope de US$21/m²)
 - **Notas:** DATO DE LISTADO: el buscador no dio la URL de la ficha ni dijo en qué página de Encuentra24 sale; se deja el listado de 24 de Diciembre devuelto en la misma búsqueda (asociación inferida). FUERA DE RANGO: 190 m² (bajo 220) y ~US$24.5/m² (cálculo propio), sobre el tope de US$21. Puede ser otra unidad de Plaza La Doña: el anuncio 31966156 de la base (200 m² en planta baja a US$5,200, Arturo Jordan) tiene características parecidas (planta baja, seguridad, estacionamientos); preguntar si es el mismo corredor o la misma plaza. Se guarda como referencia de precios de la zona. Sin anunciante, teléfono ni fecha. Hallado el 26 nov, corrida Este del jueves. [27 nov, 21:00, corrida Este del viernes] PROBABLE ANUNCIO INDIVIDUAL: salió la ficha 'PLAZA NUEVO TOCUMEN ALQUILER DE LOCAL DE 190 M2 A $4,650' (Encuentra24 30158837), con la misma área y el mismo precio. Si es el mismo aviso, el local está en Plaza Nuevo Tocumen y no en La Doña; llamar por esa ficha y no duplicar la llamada.
 
-### C7 · Tocumen — PLAZA NUEVO TOCUMEN ALQUILER DE LOCAL DE 190 M2 A $4,650
+### C9 · Tocumen — PLAZA NUEVO TOCUMEN ALQUILER DE LOCAL DE 190 M2 A $4,650
 - **Datos:** 190 m² · US$4,650/mes · US$24.5/m² · planta n/d · ola 1 · 5/9 puntos
 - **Ubicación:** Plaza Nuevo Tocumen, Nuevo Tocumen (según el título; dirección no indicada)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1303,7 +1335,15 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; si el alquiler es negociable (está sobre el tope de US$21/m²); que sea planta baja a pie de calle
 - **Notas:** Anuncio individual. FUERA DE RANGO: 190 m² (bajo 220) y ~US$24.5/m² (cálculo propio), sobre el tope de US$21. PROBABLE DUPLICADO del registro de 190 m² a US$4,650 cargado el 26 nov desde el listado de 24 de Diciembre de Encuentra24 (que lo describía en planta baja, con seguridad 24 horas y muchos estacionamientos): misma área y mismo precio; esta es la URL del anuncio individual. POSIBLE ANUNCIO VIEJO: el ID (30.1 millones) es mucho más bajo que el de los avisos recientes (~33.2 millones); verificar vigencia. En la misma plaza: local de 141 m² en planta baja a US$2,850 (Encuentra24 30587757) y la ficha de IVASI (44 locales desde 31.3 m²). Preguntar si hay locales contiguos libres para llegar a 250-300 m². Planta, anunciante, teléfono y fecha no aparecen en el resultado. Hallado el 27 nov, corrida Este del viernes.
 
-### C8 · La Chorrera — SE ALQUILA LOCAL EN ALTO DE PRADERA 1000 M2 IDEAL SUPER MARKET
+### C10 · 24 de Diciembre — ALQUILER LOCAL COMERCIAL LA DOÑA 24 DE DICIEMBRE - US$7,600 USD · NUEVO
+- **Datos:** área n/d · US$7,600/mes · US$/m² n/d · planta n/d · ola 1 · 5/9 puntos
+- **Ubicación:** La Doña, 24 de Diciembre (sin dirección exacta en el resultado)
+- **Contacto:** abrir el anuncio para ver el teléfono
+- **Anuncio:** <https://homerealtorconsulting.com/local-alquiler-ciudad-de-panama/8394631>
+- **Confirmar en la llamada:** área arrendable; si el total es negociable (supera el máximo de US$6,500/mes); que sea planta baja a pie de calle
+- **Notas:** Hallado en la corrida Este del lunes 30 nov (búsqueda dirigida del local de 273 m² de La Doña). Ficha individual en el sitio de un corredor. Solo se conoce el título: área, planta, fecha y teléfono no aparecen. US$7,600 supera el máximo de US$6,500 al mes. Probable mismo local (no confirmado, solo coincide el precio) que el C «Alquiler Local 336 m² en La 24 Diciembre Tocumen Kaf» (US$7,600, listado de Compreoalquile de 24 de Diciembre): si es el mismo, serían ~US$22.6/m² (cálculo propio). Una sola llamada aclara ambos.
+
+### C11 · La Chorrera — SE ALQUILA LOCAL EN ALTO DE PRADERA 1000 M2 IDEAL SUPER MARKET
 - **Datos:** 1000 m² · US$2,200/mes · US$2.2/m² · planta baja · ola 2 · 5/9 puntos
 - **Ubicación:** Alto de Pradera, La Chorrera (la etiqueta de ubicación del anuncio dice Barrio Colón); avenida principal a la entrada de la barriada, zona residencial
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -1311,7 +1351,7 @@
 - **Confirmar en la llamada:** área techada real y si se puede subdividir (el total sí entra en presupuesto)
 - **Notas:** MUY FUERA DE RANGO (1000 m2; fuera incluso de la banda 400-500). Incluido solo porque el total mensual ($2,200) esta dentro del presupuesto, esta en zona residencial y se anuncia para minisuper/supermercado. Los 1000 m2 podrian ser area de terreno y no de construccion: preguntar area techada. DATO DE LISTADO, no de anuncio individual. Sin fecha de publicacion. Descartar si se aplica el criterio de area de forma estricta. Corrida del 19 nov, 14:30: volvió a aparecer en el listado, esta vez con 'a monthly rent of $2,500' (antes US$2,200) y 'ideal for Mini Super or Super Markets'. PRECIO EN CONFLICTO: se deja el dato anterior; confirmar. [22 nov, corrida Oeste del domingo] Reapareció en el listado de Encuentra24 de La Chorrera: 1000 m² en Alto de Pradera a US$2,200, sin datos nuevos. [23 nov, corrida Oeste del lunes] Reapareció en el listado de Encuentra24 de La Chorrera: 1,000 m² en Alto de Pradera a US$2,200, 'ideal para supermercado'. Dato nuevo del resumen: queda cerca de una parada de autobuses. Sin contacto. [24 nov, corrida Oeste del martes] Reapareció en el listado de Encuentra24 de La Chorrera (búsqueda de Barrio Balboa): 1,000 m² en Alto de Pradera a US$2,200. Sin datos nuevos. [25 nov, corrida Oeste del miércoles] Reapareció en el listado de Encuentra24 de La Chorrera (búsqueda de El Coco): 1,000 m² a US$2,200, en Barrio Colón según el resumen. En otra búsqueda ('antiguo supermercado'), sin enlace propio, el resumen lo citó con el título 'LOCAL / ALTO DE PRADERA / CHORRERA / 1000 M2 / IDEAL SUPER MARKET', distinto al de la base: puede ser una segunda ficha del mismo local (no confirmado). Sin contacto. [27 nov, corrida Oeste del viernes] Reapareció en el listado de Encuentra24 de La Chorrera en tres búsquedas (Barrio Colón, Guadalupe y local para minisúper): 1,000 m² en Alto de Pradera a US$2,200, «ideal super market», cerca de paradas de autobús. Sin datos nuevos ni contacto. [28 nov, corrida Oeste del sábado] Reapareció en el listado de Encuentra24 de La Chorrera (búsqueda «ideal para minisúper» en Arraiján): el resumen lo cita como el local de 1,000 m² en Alto de Pradera descrito como ideal para supermercado. Sin datos nuevos ni contacto. [30 nov, corrida Oeste del lunes] Reapareció en el listado de Encuentra24 de La Chorrera en las búsquedas de Barrio Colón y Guadalupe: 1,000 m² en Alto de Pradera a US$2,200. Sin datos nuevos ni contacto.
 
-### C9 · La Chorrera — Se alquila local comercial de esquina en La Chorrera diagonal Musquita Sánchez
+### C12 · La Chorrera — Se alquila local comercial de esquina en La Chorrera diagonal Musquita Sánchez
 - **Datos:** 550 m² · US$1,500/mes · US$2.7/m² · planta n/d · ola 2 · 5/9 puntos
 - **Ubicación:** La Chorrera, sobre la vía principal, diagonal / a un costado del estadio Muquita Sánchez (el buscador lo presentó como resultado de Barrio Colón)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1319,7 +1359,7 @@
 - **Confirmar en la llamada:** área techada real y si se puede subdividir (el total sí entra en presupuesto); que sea planta baja a pie de calle
 - **Notas:** Anuncio individual. FUERA DE RANGO por tamaño (550 m², sobre 500), pero el total entra en presupuesto: ~US$2.7/m² (cálculo propio), una cifra muy baja para 550 m², así que hay que confirmar que los US$1,500 sean mensuales y que los 550 m² sean techados y no área de terreno. PUEDE ESTAR VIEJO: fecha del anuncio 14/02/2026; confirmar que siga disponible. A favor: esquina sobre vía principal, 10 estacionamientos. Preguntar si se puede arrendar una parte de unos 300 m², la planta, el acceso para camión y qué supermercado queda más cerca. El barrio exacto no aparece en el resultado (el estadio queda en el centro de La Chorrera). Sin anunciante ni teléfono en el resultado.
 
-### C10 · Vista Alegre — Local Comercial — Arraiján, Vista Alegre
+### C13 · Vista Alegre — Local Comercial — Arraiján, Vista Alegre
 - **Datos:** 550 m² · US$4,500/mes · US$8.2/m² · planta n/d · ola 2 · 5/9 puntos
 - **Ubicación:** Vista Alegre, Arraiján
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1327,7 +1367,7 @@
 - **Confirmar en la llamada:** área techada real y si se puede subdividir (el total sí entra en presupuesto); que sea planta baja a pie de calle
 - **Notas:** FUERA DE RANGO por tamaño (550 m²), pero el total entra en presupuesto (~US$8.2/m², cálculo propio): preguntar si se subdivide. El buscador no ligó expresamente el área y el precio a este ID: es el único anuncio individual de Encuentra24 en Vista Alegre que devolvió esa búsqueda; abrir el anuncio para confirmar antes de llamar. POSIBLE DUPLICADO de la ficha de iverpa.com 10007979 (550 m² a US$5,000). Por la numeración del ID (32.86 millones) sería de agosto de 2026 aproximadamente (inferencia). Anunciante, planta y teléfono no aparecen.
 
-### C11 · Vista Alegre — ALQUILER LOCAL ARRAIJAN
+### C14 · Vista Alegre — ALQUILER LOCAL ARRAIJAN
 - **Datos:** 550 m² · US$5,000/mes · US$9.1/m² · planta n/d · ola 2 · 5/9 puntos
 - **Ubicación:** Vista Alegre, Arraiján (el buscador menciona que queda junto a Super Pisos, sin ligarlo con certeza a esta ficha)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1335,7 +1375,7 @@
 - **Confirmar en la llamada:** área techada real y si se puede subdividir (el total sí entra en presupuesto); que sea planta baja a pie de calle
 - **Notas:** Era la pista pendiente del local de 550 m² en Vista Alegre a US$5,000. FUERA DE RANGO por tamaño (550 m², sobre 500), pero el total entra en presupuesto (~US$9.1/m², cálculo propio): preguntar si se puede subdividir o arrendar unos 300 m² y si los 550 m² son techados. Según el buscador, en otro portal figura como recién remodelado, junto a Super Pisos y con alta exposición comercial; no se sabe si es esta misma ficha. POSIBLE DUPLICADO del anuncio de Encuentra24 32862716 (550 m² a US$4,500, rebajado 10%): confirmar el precio vigente. El buscador nombra como posibles anunciantes a Bienes Raíces Silva, IVERPA o Galceb Group, sin decir cuál publica cada ficha. Fecha de publicación, planta y teléfono no aparecen. [25 nov, corrida Oeste del miércoles] El local volvió a aparecer en otros portales, no con este enlace: el listado de icasas de Vista Alegre (https://www.icasas.com.pa/alquiler/comerciales/arraijan/vista-alegre) muestra 'Local Comercial Recién Remodelado en Arraiján – Vista Alegre | 550 m² | $5,000 Mensuales', y en una búsqueda de Juan D. Arosemena el resumen cita en Mitula 'Local Comercial USD$ 5,000/mes Juan D. Arosemena, Arraijan 550 m²'. Se toma como el mismo local por área y precio (no confirmado); UBICACIÓN EN CONFLICTO: Vista Alegre o Juan D. Arosemena. Sigue fuera de rango por tamaño.
 
-### C12 · Pedregal — Local Comercial Terranova Plaza Pedregal, 320 m² en dos niveles (título exacto no visible en el resultado)
+### C15 · Pedregal — Local Comercial Terranova Plaza Pedregal, 320 m² en dos niveles (título exacto no visible en el resultado)
 - **Datos:** 320 m² · US$7,500/mes · US$23.4/m² · planta varios niveles · ola 3 · 5/9 puntos
 - **Ubicación:** Plaza Terranova, Pedregal (dirección exacta no indicada)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -1343,7 +1383,7 @@
 - **Confirmar en la llamada:** si el alquiler es negociable (está sobre el tope de US$21/m²); si el total es negociable (supera el máximo de US$6,500/mes); cuánto mide la planta baja sola
 - **Notas:** Zona oportunista. DATO DE LISTADO DÉBIL: el buscador no dio la URL de la ficha y devolvió tres listados de Compreoalquile; se deja el de Pedregal (66 avisos), el más fácil de revisar; también puede estar en https://www.compreoalquile.com/locales-comerciales-en-alquiler.html o en https://www.compreoalquile.com/locales-comerciales-en-panama-provincia.html. PRECIO EN CONFLICTO: US$5,000 en el encabezado y US$7,500 + ITBMS + US$500 de mantenimiento en la descripción; se anota el mayor (~US$23.4/m², cálculo propio, sobre el tope y sobre el máximo total). A US$5,000 serían ~US$15.6/m² (cálculo propio). Los 320 m² se reparten en dos niveles: preguntar cuánto mide la planta baja sola. Posible relación con el aviso de Terranova a US$6,500 + US$555 de mantenimiento que ya está en la base (mismo portal, otras cifras: puede ser otra unidad) y con la mención de '300 m² en planta baja en Terranova Plaza' en las notas de Encuentra24 32452212. Según el resultado, otros avisos de la misma plaza son de marzo y el local de 383 m² ya no está disponible: confirmar vigencia. Sin anunciante ni teléfono. Hallado el 26 nov, corrida Este del jueves.
 
-### C13 · San Miguelito — Local comercial en Los Andes I, zona peatonal exterior
+### C16 · San Miguelito — Local comercial en Los Andes I, zona peatonal exterior
 - **Datos:** 300 m² · US$7,500/mes · US$25/m² · planta n/d · ola 3 · 5/9 puntos
 - **Ubicación:** Los Andes I, zona peatonal exterior, San Miguelito
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -1351,7 +1391,7 @@
 - **Confirmar en la llamada:** si el alquiler es negociable (está sobre el tope de US$21/m²); si el total es negociable (supera el máximo de US$6,500/mes); que sea planta baja a pie de calle
 - **Notas:** CARO: ~US$25/m2 (cálculo propio), supera el tope de US$21/m2 y el máximo mensual de ~US$6,500; se incluye solo por ubicación (centro comercial Los Andes, junto a estación de Metro Los Andes). El texto del listado está fragmentado: no queda claro si los 7,500 son mensuales ni si incluyen mantenimiento. Está dentro de un centro comercial (verificar si califica como pie de calle; 'zona peatonal exterior' sugiere acceso directo desde afuera). Dato de página de listado, sin fecha ni contacto. Corrida del 19 nov ~13:30: volvió a aparecer en icasas con los mismos datos (US$7,500, 300 m² de construcción, zona peatonal exterior); el resultado lo ubica en Avenida Los Andes, Omar Torrijos. [24 nov, corrida Norte y San Miguelito del martes] Reapareció en el listado de icasas de San Miguelito con los mismos datos (Avenida Los Andes, Omar Torrijos; Los Andes I, zona peatonal exterior; 300 m² de construcción; $7,500). Sin datos nuevos; sigue caro. [29 nov, corrida Norte y San Miguelito del domingo] Reapareció en el listado de icasas de San Miguelito con los mismos datos (Avenida Los Andes, 300 m², US$7,500); el resumen advierte que ese precio puede estar mal leído. Sigue caro.
 
-### C14 · La Chorrera — Commercial space for rent La Chorrera (YD) (título tomado del slug de la URL)
+### C17 · La Chorrera — Commercial space for rent La Chorrera (YD) (título tomado del slug de la URL)
 - **Datos:** 455 m² · US$8,190/mes · US$18/m² · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Costa Verde / Arboledas, La Chorrera; frente a la carretera Arraiján-La Chorrera
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1359,7 +1399,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; si el total es negociable (supera el máximo de US$6,500/mes); que sea planta baja a pie de calle
 - **Notas:** FUERA DE RANGO: 455 m² (banda 400-500) y total de US$8,190, sobre el máximo de ~US$6,500; ~US$18/m², bajo el tope. El resultado llama 'terreno' a los 455 m²; como $8,190 entre 455 da $18.00/m² exactos, parece ser el área arrendable: confirmar área techada. UBICACIÓN MENOS PREFERIDA: sobre la Autopista (Costa Verde/Arboledas), donde están las tiendas grandes. POSIBLE DUPLICADO del anuncio 32259267 (ABS, ref. 26-6280), con el mismo precio y la misma área: podría ser el mismo inmueble publicado por otro corredor; comprobarlo antes de llamar dos veces. La frase de los 90,000 vehículos coincide con la del desarrollo de Barrio Colón que ya está en la base (32799024 y 33157966): podría ser el mismo proyecto (inferencia, no confirmado). Preguntar si hay una unidad de 220-400 m². Era una pista pendiente de corridas anteriores. Planta, anunciante y teléfono no aparecen. [20 nov, corrida Oeste de la tarde] Reapareció solo como enlace, sin datos nuevos. [21 nov, corrida Oeste de la tarde] Reapareció solo como enlace, sin datos nuevos. [23 nov, corrida Oeste del lunes] Reapareció solo como enlace, sin datos nuevos. [27 nov, corrida Oeste del viernes] Reapareció solo como enlace en la búsqueda de plazas nuevas en La Chorrera. Sin datos nuevos.
 
-### C15 · La Chorrera — Commercial for rent in La Chorrera (ABS), ref. 26-6280 (título tomado del slug de la URL)
+### C18 · La Chorrera — Commercial for rent in La Chorrera (ABS), ref. 26-6280 (título tomado del slug de la URL)
 - **Datos:** 455 m² · US$8,190/mes · US$18/m² · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** La Chorrera (barrio no indicado en el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1367,7 +1407,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; si el total es negociable (supera el máximo de US$6,500/mes); que sea planta baja a pie de calle
 - **Notas:** FUERA DE RANGO: 455 m² (banda 400-500) y total de US$8,190, sobre el máximo de ~US$6,500; ~US$18/m². ANUNCIO VIEJO: publicado el 08/04/2026, hace más de siete meses; verificar vigencia. POSIBLE DUPLICADO del anuncio 32840335 (YD, Costa Verde/Arboledas, 13/08/2026), con el mismo precio y la misma área: si es el mismo inmueble, queda frente a la Autopista (ubicación menos preferida); el buscador no lo confirma. Comprobarlo antes de llamar dos veces. Era una pista pendiente de corridas anteriores. Barrio, planta, anunciante y teléfono no aparecen. [21 nov, corrida Oeste de la tarde] Reapareció solo como enlace, sin datos nuevos. [27 nov, corrida Oeste del viernes] Reapareció solo como enlace en la búsqueda de plazas nuevas en La Chorrera. Sin datos nuevos.
 
-### C16 · La Chorrera — ALQUILER DE LOCAL COMERCIAL EN ANCLAS MALL
+### C19 · La Chorrera — ALQUILER DE LOCAL COMERCIAL EN ANCLAS MALL
 - **Datos:** 187 m² · US$4,000/mes · US$21.4/m² · planta n/d · ola 2 · 4/9 puntos
 - **Ubicación:** Anclas Mall, La Chorrera
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1375,7 +1415,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; si el alquiler es negociable (está sobre el tope de US$21/m²); que sea planta baja a pie de calle
 - **Notas:** FUERA DE RANGO (187 m², bajo 220) y ~US$21.4/m² (cálculo propio), apenas sobre el tope de US$21. Publicado el 26/10/2026 (reciente). Según el buscador da a la calle, con dos baños y estacionamiento. OJO: está en Anclas Mall y los criterios excluyen locales dentro de malls grandes; confirmar si es una plaza abierta o un centro comercial cerrado. En el mismo mall hay un local de 90 m² a US$1,500 (Encuentra24 33180353): preguntar si son contiguos; juntos sumarían ~277 m² y US$5,500 (~US$19.9/m², cálculo propio). Calle exacta, anunciante y teléfono no aparecen.
 
-### C17 · Juan Díaz — Locales Nuevos 2 Pisos en Alquiler/New 2-Story Com Spaces for Rent (Plaza Las Palmeras)
+### C20 · Juan Díaz — Locales Nuevos 2 Pisos en Alquiler/New 2-Story Com Spaces for Rent (Plaza Las Palmeras)
 - **Datos:** 576 m² · US$2,000/mes · US$3.5/m² · planta varios niveles · ola 3 · 4/9 puntos
 - **Ubicación:** Plaza Las Palmeras, Juan Díaz, a ~1 km de la Policlínica de Juan Díaz (según el resultado)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1383,7 +1423,7 @@
 - **Confirmar en la llamada:** área techada real y si se puede subdividir (el total sí entra en presupuesto); cuánto mide la planta baja sola
 - **Notas:** Zona oportunista. Anuncio individual (versiones en español e inglés con el mismo ID). FUERA DE RANGO por área total (576 m² en dos plantas), pero la planta baja sola mide 288 m², dentro del rango ideal: preguntar si se alquila solo la planta baja o si la planta alta sirve de depósito. PRECIO POR CONFIRMAR: el resultado dice '$2,000 el primer mes'; US$3.47/m² × 576 m² dan ~US$2,000 (cálculo propio), lo que sugiere que es el alquiler mensual, pero es muy bajo frente a otros avisos de Juan Díaz (US$10-20/m²): confirmar que no sea una promoción del primer mes. El anuncio lo sugiere para oficinas administrativas: confirmar que admita uso comercial con público, frente a la calle, acceso para camión y estacionamiento de clientes. Plaza nueva (ver resumen de plazas). Anunciante, teléfono y dirección exacta no aparecen. [20 nov, 21:00] Reapareció (español e inglés) en una búsqueda de San Pedro (Juan Díaz); el buscador repite 576 m² en total (288 m² por piso) a US$2,000/mes. Sin datos nuevos. [22 nov, 21:00] Reapareció en búsquedas de Juan Díaz y de administradoras de plazas; el buscador repite 576 m² en dos pisos (288 m² por piso) a US$2,000 y agrega que piden depósito y contrato mínimo de un año, y que los locales son nuevos y listos para ocupar. No apareció un contacto de la administración. [24 nov, corrida Este del martes] Reapareció en una búsqueda de Juan Díaz; el buscador repite 576 m² en dos pisos (288 m² por piso) a US$2,000 y advierte que el resultado no aclara si el alquiler cubre un piso o los dos: preguntarlo. [25 nov, corrida Este del miércoles] Reapareció en búsquedas de locales de 280 m² en Juan Díaz y de Crystal Plaza; el buscador repite 576 m² en dos pisos (288 m² por piso) a US$2,000 en la versión en español y agrega que cada unidad tiene dos estacionamientos privados. Sigue sin aclararse si el alquiler cubre un piso o los dos. [27 nov, 21:00, corrida Este del viernes] Reapareció en tres búsquedas (plazas nuevas y locales en Juan Díaz); el buscador dice que la ficha da 2025 como año de construcción. Sin datos nuevos de alquiler ni contacto. [29 nov, 21:00, corrida Este del domingo] Reapareció en la búsqueda de administradoras de plazas; sin datos nuevos.
 
-### C18 · San Miguelito — ¡Local Comercial en Alquiler en la Entrada de Brisas del Golf! 384 m² + Oficina
+### C21 · San Miguelito — ¡Local Comercial en Alquiler en la Entrada de Brisas del Golf! 384 m² + Oficina
 - **Datos:** 384 m² · US$9,000/mes · US$23.4/m² · planta n/d · ola 3 · 4/9 puntos
 - **Ubicación:** Entrada de Brisas del Golf, San Miguelito; ubicación en esquina
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1391,7 +1431,7 @@
 - **Confirmar en la llamada:** si el alquiler es negociable (está sobre el tope de US$21/m²); si el total es negociable (supera el máximo de US$6,500/mes); que sea planta baja a pie de calle
 - **Notas:** CARO: ~US$23.4/m² (cálculo propio), sobre el tope de US$21/m², y US$9,000 supera el máximo de ~US$6,500 al mes; solo sirve si el precio es muy negociable. Área en rango aceptable (384 m²) y esquinero con drive-thru (formato pensado para comida rápida o banco: habría que adecuarlo). Publicado el 14/07/2026 (cuatro meses): verificar vigencia. El resultado no indica planta, estacionamientos, mantenimiento ni contacto. Un segundo anuncio de Encuentra24, sin URL atribuida, describe una unidad de 384 m² con drive-thru dentro del centro comercial Brisas 507, sobre la vía principal de Brisas del Golf, al mismo precio de $9,000 y publicada el 09/04/2026: puede ser este mismo local; si lo es, está dentro de un centro comercial y hay que verificar que tenga frente a la calle. En los resultados aparece además un anuncio de VENTA de un local en la entrada de Brisas del Golf (https://www.encuentra24.com/panama-en/real-estate-for-sale-commercial/for-sale-local-commercial-entrance-golf-brisas/33019785); no se sabe si es el mismo inmueble. Zona oportunista. [22 nov] Volvió a aparecer en una búsqueda de plazas de Brisas del Golf, sin datos nuevos. [24 nov, corrida Norte y San Miguelito del martes] Reapareció en una búsqueda de plazas nuevas en Brisas del Golf, ahora con el título completo visible. Datos nuevos del resumen: la cuota de mantenimiento está incluida en los US$9,000; da como fecha de publicación junio de 2026 (antes se vio 14/07/2026), así que hay que verificar la vigencia. Sigue caro (~US$23.4/m²). [26 nov, corrida Norte y San Miguelito del jueves] Reapareció en una búsqueda de locales cerca de la estación San Miguelito, sin datos nuevos de este aviso. [27 nov, corrida Norte y San Miguelito del viernes] Reapareció en una búsqueda de plazas de Brisas del Golf. El resumen repite 384 m² con oficina y drive-thru a US$9,000 con mantenimiento incluido y menciona que queda cerca de PriceSmart y de la estación del Metro. Sin datos nuevos de planta ni contacto; sigue caro. [28 nov, corrida Norte y San Miguelito del sábado] Reapareció en una búsqueda de locales esquineros en Brisas del Golf: 384 m² en esquina, US$9,000, oficina privada y drive-thru; dato nuevo del resumen: 5 estacionamientos. Sigue caro. [29 nov, corrida Norte y San Miguelito del domingo] Reapareció en dos búsquedas de Brisas del Golf con los mismos datos (384 m², drive-thru, US$9,000, cerca de PriceSmart y de la estación del Metro). Un resumen lo cuenta entre los avisos de 'Brisas 507' (no confirmado; ver la ficha de Casa Solution de Brisas 507 en planta baja). Sigue caro.
 
-### C19 · San Miguelito — Commercial Space for Sale/Rent Paseo Drive Brisas del Golf
+### C22 · San Miguelito — Commercial Space for Sale/Rent Paseo Drive Brisas del Golf
 - **Datos:** 461.51 m² · US$8,300/mes · US$18/m² · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Paseo Drive, Paseo del Norte / Brisas Norte, sector de Brisas del Golf
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1399,7 +1439,7 @@
 - **Confirmar en la llamada:** si hay una unidad de 220-400 m² o se puede ajustar el área; si el total es negociable (supera el máximo de US$6,500/mes); que sea planta baja a pie de calle
 - **Notas:** FUERA DE RANGO: 461.51 m² (banda de 400-500) y US$8,300 al mes, sobre el máximo de ~US$6,500; US$18/m² según otra ficha de la misma unidad, más US$2.50/m² de mantenimiento. Solo sirve si aceptan subdividir o negociar. La asociación entre esta URL y los datos se dedujo de que el título del resultado ('for Sale/Rent') coincide con la ficha que ofrece la misma propiedad en venta por US$1.28 M o en alquiler: verificar al abrirla. También está en venta. El resultado no indica planta, estacionamientos, fecha, nombre del anunciante (el sitio es casanova.realty) ni teléfono. Paseo Drive es una plaza comercial nueva; Encuentra24 la etiqueta como Brisas del Golf y un listado de Mitula la ubica en 'Brisas del Norte en Panamá Norte': confirmar si cae en San Miguelito (oportunista) o en Ernesto Córdoba Campos (ola 1). Otros locales de la misma plaza vistos en la búsqueda, todos pequeños: 123.70 m² en planta baja a US$29/m² + US$2.50/m² de mantenimiento; 52 m² a US$1,500; una planta baja sin área indicada a US$3,500 + US$3 de mantenimiento. Aviso de Encuentra24 de la plaza, sin datos atribuibles: https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/rent-plaza-paseo-drive-a-local-new-brisas-del-golf-paseo-del-norte/29234765. El buscador advierte que varios avisos tienen meses de antigüedad.
 
-### C20 · San Miguelito — Local en Esquina con Terraza: Máxima Exposición en Brisas Mall
+### C23 · San Miguelito — Local en Esquina con Terraza: Máxima Exposición en Brisas Mall
 - **Datos:** 211 m² · US$5,000/mes · US$23.7/m² · planta baja · ola 3 · 3/9 puntos
 - **Ubicación:** Brisas Mall, Brisas del Golf, San Miguelito
 - **Contacto:** buscar la ficha en el listado para ver el teléfono

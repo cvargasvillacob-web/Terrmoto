@@ -200,3 +200,11 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Plaza Paseo Arraiján, Local 9: serían solo ~152 m² cerrados más 29.40 m² de terraza (Just Realty).
 - Westland Mall (Vista Alegre): un local de 232 m² en planta baja a US$3,950. No se cargó porque está dentro de un mall grande.
 - La frase «antiguo Justo y Bueno» no dio anuncios en el Oeste.
+
+## Este (corrida del 30 nov, ángulo Justo & Bueno)
+
+- Plaza Nuevo Tocumen: la ficha de la plaza (inmuebles.wasi.co 5686849) nombra a El Machetazo entre sus comercios. Si está dentro, pesa en contra de los locales de 141 y 190 m² (Encuentra24 30587757 y 30158837).
+- Centro Comercial La Doña: IVASI dice tener locales de 70 a 1,000 m². En la llamada por el esquinero de 204.8 m² (US$4,500 + US$460.80 de mantenimiento), preguntar por unidades de 220 a 400 m² en planta baja.
+- Infoguía tiene una ficha del «Justo y Bueno Pedregal» (urb=156): sirve para confirmar la dirección del de Pedregal Mall antes del recorrido.
+- Plaza Las Mañanitas, 353 m² (Encuentra24 31151971): ya muestra precio, US$7,500 (~US$21.2/m²), así que bajó a C. Hay que confirmar si cubre las dos plantas.
+- La frase «antiguo Justo y Bueno» no dio anuncios en el Este. Ningún Justo & Bueno conocido del Este tiene novedades.
