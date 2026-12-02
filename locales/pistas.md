@@ -241,3 +241,11 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - City Plaza Aeropuerto I (Vía Tocumen), de Regency: plaza con distribución flexible de locales. No se sabe si alquila o vende; preguntar qué hay disponible.
 - Plaza de 37 locales en 24 de Diciembre (kwobarrio 3646370): queda a ~400 m de la estación Hospital del Este. Falta saber a qué unidad corresponden los US$1,600.
 - Plaza Villalobos: el aviso de Mitula ahora menciona 14 estacionamientos de carga y descarga.
+
+## Norte y San Miguelito (corrida del 2 dic, ángulo «para supermercado»)
+
+- Traspaso del negocio «Mini Super 2012» en la Calle Francisco Arias Paredes, Edificio Meconsa, local No. 2, Ciudad Bolívar (Las Cumbres). Aparece en la Gaceta Oficial No. 30415, probablemente de fines de 2025 o principios de 2026; no se pudo abrir el PDF. Se traspasa el negocio, no necesariamente el local, y no se sabe el tamaño. Ver si el local quedó libre.
+- El local en venta «ideal para minisúper» de 292 m² (Encuentra24 31152417) hoy sale en Belisario Frías: US$110,000 frente a un avalúo de US$300,000, en dos fincas. Probablemente es el mismo inmueble que el «minisúper de Belisario Frías» anotado el 28 nov. Basta una llamada.
+- Signature Plaza (Brisas del Golf), como referencia de precio: 215 m² a B/.6,455 (~US$30/m²). Si el A del gimnasio (300 m² a US$2,000) está en esa plaza, su precio sería muy bajo; confirmarlo en la llamada.
+- La Gran Estación (San Miguelito): un local a US$3,250 en Capital Bienes Raíces. Puede ser el mismo A de 352 m² de iCasas o una unidad de Encuentra24 32079586; una sola llamada.
+- Ningún aviso de alquiler del Norte dice «para supermercado» ni «cuarto frío».
