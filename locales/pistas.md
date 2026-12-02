@@ -249,3 +249,18 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Signature Plaza (Brisas del Golf), como referencia de precio: 215 m² a B/.6,455 (~US$30/m²). Si el A del gimnasio (300 m² a US$2,000) está en esa plaza, su precio sería muy bajo; confirmarlo en la llamada.
 - La Gran Estación (San Miguelito): un local a US$3,250 en Capital Bienes Raíces. Puede ser el mismo A de 352 m² de iCasas o una unidad de Encuentra24 32079586; una sola llamada.
 - Ningún aviso de alquiler del Norte dice «para supermercado» ni «cuarto frío».
+
+## Oeste (corrida del 2 dic, ángulo «para supermercado»)
+
+- Plaza West (Vista Alegre, sobre la Interamericana). Una sola llamada cubre los dos avisos:
+  - Inmopanama: local de 260 m² en planta baja, sin precio; no dice si es alquiler o venta.
+  - Rent-A-House RAH 24-7528: «locales desde 200 m² en planta baja» desde US$2,000.
+- Competencia en Vista Alegre y Nuevo Arraiján: Supermercados Rey y Super Xtra en Vista Alegre (Carretera Panamericana) y Super 99 Valle Hermoso en Nuevo Arraiján (directorio near-place). Pesa en contra de Plaza West, Plaza Vista Alegre y Westland; medir distancias.
+- Anclas Mall (La Chorrera): el aviso presenta al Súper Xtra como atractivo principal del mall (Encuentra24 33180407). Competencia directa para sus locales de 187 y 90 m².
+- Colliers comercializa locales de 61 a 131 m² en la Vía Puerto de Vacamonte. Preguntar si hay 2 o 3 contiguos (~220–260 m²). Puede ser Vecentro Plaza.
+- Revisar antes de llamar:
+  - Veral, 375 m² en Barrio Balboa: un resumen dice «agotado»; otro dice que son 185 m² en la Av. Libertador.
+  - LOA69199 (El Trapichito): otro resumen habla de 842 m² «ideal para supermercado». Abrir la ficha.
+  - Encuentra24 32275280 (375 m², US$2,500): podría ser de dos niveles.
+  - Burunga Plaza 2000 (225 m²): siguen los dos precios (US$2,250 o US$3,500); confirmar también la planta.
+- Ningún aviso del Oeste dice «para supermercado» ni «cuarto frío» esta semana, salvo los ya anotados.
