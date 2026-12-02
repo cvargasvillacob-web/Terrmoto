@@ -228,3 +228,16 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Plaza Vista Alegre: hay un aviso general de la plaza (Encuentra24 33129598), «a 100 m de la estación del Metro», desde B/.1,680. Pedir el plano para unir locales.
 - OnDGo está en Quintas de Montelimar (La Chorrera) y Grupo Gestión Inmobiliario lleva sus locales. Solo salieron unidades en planta alta de 104 y 112 m².
 - Plaza Panamá Oeste, 376 m²: el resumen la ubica en la Av. de las Américas.
+
+## Este (corrida del 1 dic, ángulo plazas nuevas)
+
+- Terranova Place (Pedregal): aviso nuevo del 30 nov, Encuentra24 33330023. Son 210 m² en planta baja a US$3,670 (~US$17.5/m²), con 20 estacionamientos.
+  - La descripción no coincide con el título: habla de 937 m² entre planta alta, planta baja y sótano, de unidades de 46 a 1,000 m² y de un sótano «apto para cuarto frío».
+  - Confirmar qué unidad es y si se le puede sumar un local vecino. Junto con el de 157 m² y el de 174 m² ya anotados, conviene una sola llamada.
+- Plaza Santa Fe, Los Balcones de Santa Fe (Pacora), con IVASI: tiene una tienda ancla sin nombre, 30 locales y una estación de combustible. Los locales se entregan en obra gris, de 100 a 1,000 m². La ficha parece vieja («próxima apertura»).
+  - Preguntar si ya abrió, qué locales quedan libres y si la ancla es un supermercado.
+  - Usar la misma llamada a IVASI para el esquinero de La Doña.
+- Posible competencia en 24 de Diciembre: hay una «plaza comercial nueva anclada al supermercado El Fuerte y La Onda» (capital-bienesraices 4408591). Ubicarla y medir la distancia a los locales de 24 de Diciembre que tenemos.
+- City Plaza Aeropuerto I (Vía Tocumen), de Regency: plaza con distribución flexible de locales. No se sabe si alquila o vende; preguntar qué hay disponible.
+- Plaza de 37 locales en 24 de Diciembre (kwobarrio 3646370): queda a ~400 m de la estación Hospital del Este. Falta saber a qué unidad corresponden los US$1,600.
+- Plaza Villalobos: el aviso de Mitula ahora menciona 14 estacionamientos de carga y descarga.
