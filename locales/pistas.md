@@ -264,3 +264,14 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Encuentra24 32275280 (375 m², US$2,500): podría ser de dos niveles.
   - Burunga Plaza 2000 (225 m²): siguen los dos precios (US$2,250 o US$3,500); confirmar también la planta.
 - Ningún aviso del Oeste dice «para supermercado» ni «cuarto frío» esta semana, salvo los ya anotados.
+
+## Este (corrida del 2 dic, ángulo «para supermercado»)
+
+- A de Las Mañanitas (Encuentra24 32519383): el aviso dice «local de 369.60 m² con opción a mezanine adicional del mismo metraje», a US$14/m². Eso da ~US$5,174, no los US$4,989 anunciados. Está dentro del Parque Logístico San Carlos, igual que el aviso hermano 32519254. Confirmar el precio real, si incluye el mezanine y si tiene frente comercial.
+- Terranova Place parece republicado como Encuentra24 33338766 (misma referencia 4068): repite los 937 m², el sótano «ideal para cuarto frío» y los US$3,670.
+- Traspasos de minisúper en Tocumen (Gaceta Oficial). Son traspasos del negocio, no locales libres; en el recorrido, ver si siguen operando:
+  - el de marzo de 2026 en «Luchin», Gaceta 30494;
+  - Mini Super Chevere, Nuevo Belén (2024);
+  - Mini Super Muñoz (2025).
+- Competencia de barrio: «Mini Súper Con Ventaja», en la barriada Nuevo Tocumen (Waze). Medir la distancia a Plaza Nuevo Tocumen.
+- Referencia de precio: MegaMall (Nuevo Tocumen), locales de 180–200 m² a US$1,500 (~US$7.5–8.3/m²). Es un centro comercial cerrado, no sirve como local.
