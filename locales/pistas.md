@@ -275,3 +275,19 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Mini Super Muñoz (2025).
 - Competencia de barrio: «Mini Súper Con Ventaja», en la barriada Nuevo Tocumen (Waze). Medir la distancia a Plaza Nuevo Tocumen.
 - Referencia de precio: MegaMall (Nuevo Tocumen), locales de 180–200 m² a US$1,500 (~US$7.5–8.3/m²). Es un centro comercial cerrado, no sirve como local.
+
+## Norte y San Miguelito (corrida del 3 dic, ángulo Justo & Bueno)
+
+- **La Gran Estación (San Miguelito): una sola llamada a la administración del centro cubre unas seis unidades de la base.**
+  - 352 m² a US$3,780 (el A de iCasas).
+  - 288 m² a US$3,250 + ITBMS: 139 m² en planta baja y 149 m² de mezanine (Capital Bienes Raíces 10440925).
+  - 179.30 m² en planta baja a US$3,250 + US$468.93 de mantenimiento (iCasas). Tiene el mismo precio que el de Capital: aclarar si son la misma unidad.
+  - 225 m² a US$2,000 (Servmor 22630 y Casa Solution). Casa Solution dice 125 m² en planta baja y 100 m² de mezanine.
+  - 208 m² a US$2,500, sin enlace.
+  - Encuentra24 32079586.
+  - Se vende además un local de 550 m² en el mismo centro (Encuentra24 16983780).
+  - Ojo: es un centro comercial, no una plaza de barrio.
+- Plaza Villa Zaita, locales #17 y 18 en planta baja: ya tienen enlace (listado de Trovit, Villa Zaita), pero sin área ni precio. Pueden ser chicos: el mismo listado tiene un local de 79.26 m². Preguntar si son contiguos.
+- Mini Super 2012 (Ciudad Bolívar): el traspaso sale también en la Gaceta 30423, además de la 30415. No hay aviso de alquiler del local; verlo en el recorrido.
+- Pista débil: un local «a unos 299 m de la estación Pan de Azúcar» (resumen de Mitula), sin ficha.
+- «Antiguo Justo y Bueno» no dio anuncios en el Norte. Los Justo & Bueno conocidos del Norte siguen sin novedades.
