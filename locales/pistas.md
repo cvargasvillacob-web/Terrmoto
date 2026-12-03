@@ -291,3 +291,19 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Mini Super 2012 (Ciudad Bolívar): el traspaso sale también en la Gaceta 30423, además de la 30415. No hay aviso de alquiler del local; verlo en el recorrido.
 - Pista débil: un local «a unos 299 m de la estación Pan de Azúcar» (resumen de Mitula), sin ficha.
 - «Antiguo Justo y Bueno» no dio anuncios en el Norte. Los Justo & Bueno conocidos del Norte siguen sin novedades.
+
+## Oeste (corrida del 3 dic, ángulo Justo & Bueno)
+
+- Nuevo A en La Chorrera (Encuentra24 32127874): local terminado de 379 m² a US$4,200 + ITBMS (~US$11.1/m²). El aviso es del 14/03/2026.
+  - **Confirmar la planta antes de llamar.** El resumen dice «first-floor», que puede ser planta alta. Compreoalquile ubica un local de 379 m² en Plaza Panamá Oeste, donde ya tenemos uno de 370 m² en planta alta; si es ese, se descarta.
+  - Probablemente es el mismo local que el B de Compreoalquile de 379 m².
+- Aldalay (Barrio Balboa, cerca de la Av. de las Américas): plaza nueva con un local de ~250 m² («Square Aldalay», listado de Casas24) y otro de 204 m² (Inmopanama). Una sola llamada para ambos.
+- Un mismo anunciante tiene tres locales en La Chorrera, con avisos seguidos en Encuentra24:
+  - 147 m² en planta baja a US$1,500, con más de 25 estacionamientos (32994201);
+  - 120 m² (32994114);
+  - 80 m² (32994279).
+  - Si los de 147 y 120 m² son contiguos, suman ~267 m².
+- Infoguía urb=214 resuelto: los Justo & Bueno de Arraiján eran Plaza Nuevo Chorrillo, Galerías de Arraiján (Panamericana) y Plaza Edén (Panamericana).
+  - Galerías de Arraiján podría ser la «Plaza Galería» de IVASI: 28 locales en planta baja y N 100, doble acceso y 86 estacionamientos. Verlo en el recorrido.
+- Barrio Colón (Encuentra24 32530687): local semiabierto de 588 m² a US$1,500, cerca del estadio Muquita Sánchez. Bajó a C.
+- Plaza Paseo Arraiján, Local 9: confirmado que tiene ~152 m² cerrados (ficha vencida de Servmor).
