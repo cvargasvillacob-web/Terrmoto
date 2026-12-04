@@ -1,8 +1,8 @@
 *Locales para supermercado de 250 m²*
 Reporte del 3 dic 2026
 
-En seguimiento: 196 anuncios (28 A · 142 B · 26 C)
-Nuevos en las últimas 24 horas: 5
+En seguimiento: 198 anuncios (28 A · 143 B · 27 C)
+Nuevos en las últimas 24 horas: 7
 
 *Prioridad A: llamar primero (28)*
 1. Pacora — Locales en Centro Comercial Pacora (ID 13263) - US$4,503 USD
@@ -90,7 +90,7 @@ Nuevos en las últimas 24 horas: 5
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (4)*
+*Otros nuevos, con datos por confirmar (6)*
 • San Miguelito — Commercial Spaces for Rent in La Gran Estación de San Miguelito (Serv…
    225 m² · US$2,000/mes · US$8.9/m² · NUEVO
    https://servmorrealty.com/en/property/commercial-property-to-rent-in-panama/22630
@@ -103,5 +103,11 @@ Nuevos en las últimas 24 horas: 5
 • La Chorrera — Local comercial de 204 m² en Aldalay Plaza (título exacto no visible…
    204 m² · NUEVO
    https://www.inmopanama.com/aldalay-plaza
+• Pedregal — Large commercial place at the entrance of Villalobos
+   datos por confirmar · NUEVO
+   https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/large-commercial-place-at-the-entrance-of-villalobos/32668649
+• Juan Díaz — Alquiler Local Comercial Planta Baja + Mezanina en Av. José Agustin A…
+   513 m² · US$3,150/mes · US$6.1/m² · NUEVO
+   https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/alquiler-local-comercial-planta-baja-mezanina-en-av-jose-agustin-arango-plaza-carolina-panama-mar27-3319/33330420
 
 _Datos tomados del buscador web: confirmar área, precio y vigencia al llamar._

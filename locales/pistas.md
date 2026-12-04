@@ -307,3 +307,17 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Galerías de Arraiján podría ser la «Plaza Galería» de IVASI: 28 locales en planta baja y N 100, doble acceso y 86 estacionamientos. Verlo en el recorrido.
 - Barrio Colón (Encuentra24 32530687): local semiabierto de 588 m² a US$1,500, cerca del estadio Muquita Sánchez. Bajó a C.
 - Plaza Paseo Arraiján, Local 9: confirmado que tiene ~152 m² cerrados (ficha vencida de Servmor).
+
+## Este (corrida del 3 dic, ángulo Justo & Bueno)
+
+- Antiguo Justo & Bueno en Ciudad Radial (Juan Díaz, Calle 147 B Este), según Waze. Infoguía también lista locales de la cadena en «Pty 507» y «City Plaza» de Juan Díaz; City Plaza puede ser el G-17 de El Crisol. Ver en el recorrido qué ocupa hoy el de Ciudad Radial.
+- Una sola llamada al mismo corredor (sigla «MAR27/27ML» en Encuentra24) cubre tres avisos:
+  - Terranova Place (4068)
+  - Plaza Carolina en la Av. José Agustín Arango (3319): 513 m² entre planta baja y mezanina a US$3,150, 10 estacionamientos; lo ofrece para bodega u oficina.
+  - Radiant Tower (1026)
+- Pedregal: «Large commercial place at the entrance of Villalobos» (Encuentra24 32668649), sin datos. Puede ser Plaza Villalobos.
+- Referencias de precio en Megamall (Nuevo Tocumen, dentro del mall, no sirven):
+  - 285.75 m² (162.5 m² en planta baja) a US$2,850
+  - local #2165 de 228.48 m² a US$2,000 con mantenimiento incluido
+  - 559 m² a US$5,000 + US$1,990.49 de mantenimiento + ITBMS
+- Silver Plaza (Las Mañanitas) ya tiene un Little Caesars.
