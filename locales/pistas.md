@@ -330,3 +330,16 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Plaza Milla 8: tiene unos 24 locales en dos niveles. El local de 141.36 m² también está en venta a US$180,000.
 - Pista débil: plazadellago.net tiene una página de «Inauguración Plaza del Lago». Si es la de Ciudad del Lago (Las Cumbres), podría dar el contacto de la administración.
 - No apareció ninguna plaza nueva ni inauguración en el Norte.
+
+## Oeste (corrida del 4 dic, ángulo plazas nuevas)
+
+- A de 379 m² en La Chorrera (Encuentra24 32127874). Su gemelo 32444416, «Chorrera Centro, Barrio Colón», pide US$4,200 + ITBMS con mantenimiento incluido. Casi seguro está en Plaza Panamá Oeste. La planta sigue sin confirmar:
+  - **Indicios de planta baja:** iCasas lo ubica «en el primer piso» y aparte ofrece los del segundo piso a US$4,000. Compreoalquile dice «planta baja» con ~200 estacionamientos. La tienda Tigo de la plaza es el «local 1-B, planta baja».
+  - **Indicio de planta alta:** otro aviso (ref. 26-4928, 05/09/2026) ofrece 376 m² en planta alta a los mismos US$4,200, con 3 oficinas.
+  - **Primera pregunta al llamar:** si tiene entrada a nivel de calle. Una visita a la plaza lo resuelve.
+  - Coworkers Realty también lleva locales en Plaza Panamá Oeste (ficha 4586711, US$1,000).
+- La Línea 3 del Metro todavía no opera; terminaría hacia abril de 2027. Los avisos de Vista Alegre «a pasos de la estación» hablan de una estación futura.
+- Estudios ambientales de dos plazas nuevas en Arraiján, ambas promovidas por personas naturales. Sin fecha ni tamaños; revisar a mano los PDF 92683, 24378, 44754 y 19060 de documentoesia.
+  - una «Plaza Comercial» en Ciudad del Futuro (Juan D. Arosemena);
+  - una plaza de 8 locales en dos plantas en Vista Alegre.
+- Uniplaza Costa Verde: 120 m² a US$2,640 (Encuentra24 32706387 y 32734972).
