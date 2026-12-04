@@ -321,3 +321,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - local #2165 de 228.48 m² a US$2,000 con mantenimiento incluido
   - 559 m² a US$5,000 + US$1,990.49 de mantenimiento + ITBMS
 - Silver Plaza (Las Mañanitas) ya tiene un Little Caesars.
+
+## Norte y San Miguelito (corrida del 4 dic, ángulo plazas nuevas)
+
+- Estudio 56607: es una modificación de enero de 2022 de «Plaza Zaita» o «Plaza Villazaita», en Las Cumbres, de Inversiones Milla 8.5, S.A. Ya estaba aprobada en 2016 (DRPM-IA-035-2016), así que no es una obra nueva. Puede ser la Plaza Villa Zaita de BRCOT; falta confirmarlo con el PDF.
+- Plazas «La Onda y El Fuerte»: hay avisos de la misma serie en Villa Zaita (25 y 35 m²), La Chorrera (32758390) y Burunga (32758412), probablemente de Century Administradora. Una sola llamada puede preguntar por unidades de 220 a 400 m², o por locales contiguos, en las tres plazas. Si El Fuerte vende comida, es competencia.
+- Breslau, 240 m² a US$3,600: el mismo aviso sale en Mitula de 24 de Diciembre, en Mitula de Las Cumbres y en iCasas de Victoriano Lorenzo. Preguntar la ubicación real antes de ir.
+- Plaza Milla 8: tiene unos 24 locales en dos niveles. El local de 141.36 m² también está en venta a US$180,000.
+- Pista débil: plazadellago.net tiene una página de «Inauguración Plaza del Lago». Si es la de Ciudad del Lago (Las Cumbres), podría dar el contacto de la administración.
+- No apareció ninguna plaza nueva ni inauguración en el Norte.
