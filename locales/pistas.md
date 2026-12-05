@@ -343,3 +343,17 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - una «Plaza Comercial» en Ciudad del Futuro (Juan D. Arosemena);
   - una plaza de 8 locales en dos plantas en Vista Alegre.
 - Uniplaza Costa Verde: 120 m² a US$2,640 (Encuentra24 32706387 y 32734972).
+
+## Este (corrida del 4 dic, ángulo plazas nuevas)
+
+- **Crystal Plaza (Juan Díaz, frente a Los Pueblos y a la parada del Metrobús).** Nuevo A: 277 m² en planta baja a US$2,800 + US$2.25/m² de mantenimiento (~US$623 al mes), con Capital Bienes Raíces (ficha 9399665).
+  - Probablemente es el mismo «Local 1-B» del aviso Encuentra24 31243554, a US$2,700. Ese aviso ofrece también uno de 200 m² a US$2,000, o los dos juntos (477 m²) a US$4,400. Una sola llamada.
+  - Confirmar qué precio rige y si los 277 m² están todos en planta baja: una ficha de venta de la misma unidad dice 177 m² en planta baja.
+  - Ver qué supermercados de cadena hay en Los Pueblos.
+- **Plaza Más Santa Fe (Pacora, Av. José Agustín Arango, Urb. Santa Isabel).** Ya abrió y la administra Plazas Más (plazasmas.com).
+  - Inquilinos: Mr. Precio, Domino's y una panadería, con 228 estacionamientos. No se sabe cuál es la tienda ancla.
+  - Locales 13 a 17 libres, de 79 y 105 m² en planta baja. Preguntar a la administración por las áreas, si son contiguos y cuál es la ancla.
+  - Una sola llamada cubre IVASI, Encuentra24 19240751 y MercadoLibre MPA-559524516.
+- Posible competencia en Pacora: «Supermercado Plaza Pacora» (Waze). Ubicarlo y medir la distancia a Plaza Más Santa Fe y al Centro Comercial Pacora.
+- Plaza Canaima (Felipillo): un banco vende locales en planta baja (dos de 140 m² y uno de 143 m², a ~US$900/m²) frente a una parada del Metrobús. Si los dos de 140 m² son contiguos sumarían ~280 m²; preguntar si se alquilarían.
+- «Plaza Santa Fé» de Tocumen: venden locales desde US$195,000 (Encuentra24 33121258). No es la de Pacora.

@@ -1,10 +1,10 @@
 *Locales para supermercado de 250 m²*
 Reporte del 4 dic 2026
 
-En seguimiento: 200 anuncios (29 A · 144 B · 27 C)
-Nuevos en las últimas 24 horas: 7
+En seguimiento: 203 anuncios (30 A · 146 B · 27 C)
+Nuevos en las últimas 24 horas: 5
 
-*Prioridad A: llamar primero (29)*
+*Prioridad A: llamar primero (30)*
 1. Pacora — Locales en Centro Comercial Pacora (ID 13263) - US$4,503 USD
    300.24 m² · US$4,503/mes · US$15/m²
    https://dpanamarealestate.com/local-alquiler-pacora/8256765
@@ -48,7 +48,7 @@ Nuevos en las últimas 24 horas: 7
    222.49 m² · US$2,200/mes · US$9.9/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-burunga
 15. La Chorrera — SE ALQUILA AMPLIO LOCAL TERMINADO 379MT2 LA CHORRERA
-   379 m² · US$4,200/mes · US$11.1/m² · NUEVO
+   379 m² · US$4,200/mes · US$11.1/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/se-alquila-amplio-local-terminado-379mt2-la-chorrera/32127874
 16. La Chorrera — LOCAL COMERCIAL SE ALQUILA CHORRERA CENTRO 379MT2
    379 m² · US$4,200/mes · US$11.1/m² · NUEVO
@@ -83,31 +83,28 @@ Nuevos en las últimas 24 horas: 7
 26. San Miguelito — alquiler Local en Omar Torrijos, San Miguelito (8137040)
    260 m² · US$2,600/mes · US$10/m²
    https://www.icasas.com.pa/propiedad/5090-9571-19246fe-49e5ad2d80c5-7329
-27. San Miguelito — ¡LOCAL COMERCIAL EN ALQUILER EN SAN MIGUELITO – GRAN ESTACIÓN!
+27. Juan Díaz — LOCALES EN PLANTA BAJA, CRYSTAL PLAZA (unidad de 277 m²)
+   277 m² · US$2,800/mes · US$10.1/m² · NUEVO
+   https://capital-bienesraices.com/local-alquiler-juan-diaz/9399665
+28. San Miguelito — ¡LOCAL COMERCIAL EN ALQUILER EN SAN MIGUELITO – GRAN ESTACIÓN!
    352 m² · US$3,780/mes · US$10.7/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito/p_4
-28. San Miguelito — Local de 224 m² en Plaza Premier, Brisas del Golf (título exacto no v…
+29. San Miguelito — Local de 224 m² en Plaza Premier, Brisas del Golf (título exacto no v…
    224 m² · US$2,500/mes · US$11.2/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/local-rental-in-brisas-del-golf-plaza-premier-kc/32691244
-29. San Miguelito — Local Comercial sobre la vía España (icasas lo lista en Victoriano Lo…
+30. San Miguelito — Local Comercial sobre la vía España (icasas lo lista en Victoriano Lo…
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (5)*
-• La Chorrera — Rent - Commercial Place - Square Aldalay, La Chorrera (título según e…
-   250 m² · NUEVO
-   https://www.casas24.com/panama-en/commercial-properties-commercial-espaces-to-rent/prov-panama-la-chorrera
-• La Chorrera — Local comercial de 204 m² en Aldalay Plaza (título exacto no visible…
-   204 m² · NUEVO
-   https://www.inmopanama.com/aldalay-plaza
+*Otros nuevos, con datos por confirmar (3)*
+• Las Mañanitas — Local Comercial en Alquiler en Las Mañanitas (Rent-A-House, ref. PA 2…
+   204 m² · US$2,650/mes · US$13/m² · NUEVO
+   https://rentahouse.org/panama/comercial_en_alquiler_en_panama_en_las-mananitas.html
+• Pacora — Alquiler De Locales De 100m2 A 1505m2 En Plaza Mas Santa Fe, Pacora
+   datos por confirmar · NUEVO
+   https://inmueble.mercadolibre.com.pa/MPA-559524516-alquiler-de-locales-de-100m2-a-1505m2-en-plaza-mas-santa-fe-pacora-_JM
 • La Chorrera — Se Alquilan Locales Comerciales Plaza Panama Oeste - US$1,000 USD
    datos por confirmar · NUEVO
    https://coworkersrealty.com/local-alquiler-la-chorrera/4586711
-• Pedregal — Large commercial place at the entrance of Villalobos
-   datos por confirmar · NUEVO
-   https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/large-commercial-place-at-the-entrance-of-villalobos/32668649
-• Juan Díaz — Alquiler Local Comercial Planta Baja + Mezanina en Av. José Agustin A…
-   513 m² · US$3,150/mes · US$6.1/m² · NUEVO
-   https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/alquiler-local-comercial-planta-baja-mezanina-en-av-jose-agustin-arango-plaza-carolina-panama-mar27-3319/33330420
 
 _Datos tomados del buscador web: confirmar área, precio y vigencia al llamar._
