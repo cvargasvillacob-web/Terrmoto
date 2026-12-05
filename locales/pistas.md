@@ -357,3 +357,11 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Posible competencia en Pacora: «Supermercado Plaza Pacora» (Waze). Ubicarlo y medir la distancia a Plaza Más Santa Fe y al Centro Comercial Pacora.
 - Plaza Canaima (Felipillo): un banco vende locales en planta baja (dos de 140 m² y uno de 143 m², a ~US$900/m²) frente a una parada del Metrobús. Si los dos de 140 m² son contiguos sumarían ~280 m²; preguntar si se alquilarían.
 - «Plaza Santa Fé» de Tocumen: venden locales desde US$195,000 (Encuentra24 33121258). No es la de Pacora.
+
+## Norte y San Miguelito (corrida del 5 dic, ángulo «para supermercado»)
+
+- Traspaso del «Mini Super Qing Cong» (mayo de 2026), en la Urb. Nuevo Veranillo, calle principal, detrás del centro comercial Los Andes (Belisario Porras), cerca de la estación Los Andes. Probablemente sale en la Gaceta 30534 o 30523. Se traspasa el negocio, no el local; en el recorrido, ver si sigue operando y qué tamaño tiene. También hay un traspaso del «Mini Super Jhovanita» en Belisario Porras (marzo de 2026), sin dirección.
+- Brisas del Golf: los avisos de la zona piden ~US$22–26/m² (por ejemplo, 125 m² a US$2,719). Frente a eso, el A del gimnasio (300 m² a US$2,000, ~US$6.7/m²) es muy bajo. Al llamar, confirmar ese precio antes que nada y preguntar si incluye las dos unidades.
+- Plaza Premier, 224 m² (Encuentra24 32691244): las cifras del aviso no cuadran. Confirmar si son US$2,500 o US$4,480, y si «first floor» es planta baja.
+- Los Andes Mall, 290 m² (Bienes Online): el aviso dice «primer nivel»; confirmar si es planta baja. Sigue sin precio.
+- Ningún aviso de alquiler del Norte dice «para supermercado» ni «cuarto frío».
