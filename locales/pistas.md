@@ -365,3 +365,15 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Plaza Premier, 224 m² (Encuentra24 32691244): las cifras del aviso no cuadran. Confirmar si son US$2,500 o US$4,480, y si «first floor» es planta baja.
 - Los Andes Mall, 290 m² (Bienes Online): el aviso dice «primer nivel»; confirmar si es planta baja. Sigue sin precio.
 - Ningún aviso de alquiler del Norte dice «para supermercado» ni «cuarto frío».
+
+## Oeste (corrida del 5 dic, ángulo «para supermercado»)
+
+- Traspasos de minisúper de 2026 en la Gaceta Oficial (se traspasa el negocio, el local no queda libre). En el recorrido, ver si siguen abiertos y qué tamaño tienen:
+  - «Minisuper Kenson», Urb. Nuevo Emperador, calle principal (agosto, probablemente Gaceta 30589).
+  - Un minisúper en Barrio Balboa o El Coco, La Chorrera (mayo, probablemente Gaceta 30523).
+  - «Mini Super Full Market», Urb. Buena Vista, Barrio Colón (marzo).
+  - «Minisuper Capital», San Isidro, calle Martin Luther King, Arraiján (abril).
+- Aviso sin enlace en «Las Ollas», La Chorrera: terreno en esquina con tres locales de ~75 m² a US$575 cada uno, ofrecidos para minisúper o bodega (resumen de Mitula de La Chorrera). Si son contiguos sumarían ~225 m² por ~US$1,725. Hay que buscar la ficha a mano.
+- Uni Plaza / Costa Verde, 210 m²: Mitula lo da a US$3,045, pero otro resumen asocia el mismo texto a US$4,000 + mantenimiento. Preguntarlo en la misma llamada.
+- Referencia de precio: Westland Mall tiene un local de 293.67 m² en planta baja; ahí se piden ~US$27–28/m². Es un mall grande, no sirve.
+- Ningún aviso de alquiler del Oeste dice «para supermercado» ni «cuarto frío».
