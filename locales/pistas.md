@@ -389,3 +389,15 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Competencia de barrio: «Mini Súper Nuevo Felipillo», sobre la Panamericana (Mapcarta). Medir la distancia a Plaza Canaima.
 - Galerías Panamericana (Las Mañanitas): un resumen menciona un local de 342 m² a US$3,730 (~US$10.9/m²), sin enlace propio. Preguntarlo en la llamada por el aviso 28982886. Es un posible antiguo Justo & Bueno.
 - Ningún anuncio de alquiler del Este dice «para supermercado» ni «cuarto frío».
+
+## Norte y San Miguelito (corrida del 6 dic, ángulo administradoras de plazas)
+
+- **Plaza del Lago (Ciudad del Lago, Las Cumbres), administrada por UNESA. Se puede tratar directo, sin corredor.**
+  - Contacto: tel. 302-7238 / 302-7239 / 6443-5767, ventas_comerciales@unesa.com (plazadellago.net).
+  - La página «Locales disponibles» muestra unidades de ~81 y ~184 m² en una plaza de 48 locales en dos plantas. Preguntar si hay locales contiguos en planta baja: 184 + 81 m² darían ~265 m².
+  - **Ojo:** el directorio del sitio tiene una página «Supermercado Xtra». Si Xtra opera ahí, es competencia de cadena: descarta la plaza y pesa en contra del local de 260 m² de Ciudad del Lago. Confirmarlo antes de llamar.
+- **Los Andes Mall:** solo números generales (280-8250 / 394-9999, info@losandesmall.com). Una llamada cubre cuatro registros de la base: 290 m² (Bienes Online), 207 m² (Encuentra24 32580289), el de US$2,500 (Capital) y 380.56 m² (D Panamá).
+- **Villa Lucre Mall pierde atractivo:** el aviso del P.H. pone los locales en los niveles 100 y 200, no en planta baja. Además, una tienda de un centro de Villa Lucre está «entre dos farmacias y un Super 99»; no se sabe si es el mismo centro.
+- **La Gran Estación:** no tiene administración localizable. Llamar por corredores, empezando por Capital Bienes Raíces (10440925). Un medio la ubica en Pueblo Nuevo, no en San Miguelito.
+- **Signature Plaza** (referencia de precio): local de 175 m² en primer nivel a US$2,525–2,625, ~US$15/m² (Easyland).
+- Sin página ni contacto oficial: Plaza Milla 8, Brisas Mall y Plaza Villa Zaita (BRCOT). Para Villa Zaita siguen los teléfonos de los estudios ambientales: Inmobiliaria Zaita, 310-0555.
