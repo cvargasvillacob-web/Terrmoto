@@ -377,3 +377,15 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - Uni Plaza / Costa Verde, 210 m²: Mitula lo da a US$3,045, pero otro resumen asocia el mismo texto a US$4,000 + mantenimiento. Preguntarlo en la misma llamada.
 - Referencia de precio: Westland Mall tiene un local de 293.67 m² en planta baja; ahí se piden ~US$27–28/m². Es un mall grande, no sirve.
 - Ningún aviso de alquiler del Oeste dice «para supermercado» ni «cuarto frío».
+
+## Este (corrida del 5 dic, ángulo «para supermercado»)
+
+- Competencia cerca de Crystal Plaza y Los Pueblos (Juan Díaz). No es concluyente; medir en el mapa antes de llamar por el A de 277 m².
+  - No se encontró Super 99, Xtra ni El Machetazo dentro del C.C. Los Pueblos.
+  - En Los Pueblos 2000 hay un Deli Club Market, una tienda de comida asiática.
+  - Un directorio pone un Rey en Juan Díaz, sin dirección.
+  - Xtra tiene presencia en Juan Díaz.
+- Plaza Canaima (Felipillo): el local de 140 m² en planta baja cuesta US$1,680 (~US$12/m²), según Grupo Mi Vivienda (9703769). Si dos de 140 m² son contiguos, saldrían ~280 m² por ~US$3,360.
+  - Competencia de barrio: «Mini Súper Nuevo Felipillo», sobre la Panamericana (Mapcarta). Medir la distancia a Plaza Canaima.
+- Galerías Panamericana (Las Mañanitas): un resumen menciona un local de 342 m² a US$3,730 (~US$10.9/m²), sin enlace propio. Preguntarlo en la llamada por el aviso 28982886. Es un posible antiguo Justo & Bueno.
+- Ningún anuncio de alquiler del Este dice «para supermercado» ni «cuarto frío».
