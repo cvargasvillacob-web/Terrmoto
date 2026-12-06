@@ -401,3 +401,14 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **La Gran Estación:** no tiene administración localizable. Llamar por corredores, empezando por Capital Bienes Raíces (10440925). Un medio la ubica en Pueblo Nuevo, no en San Miguelito.
 - **Signature Plaza** (referencia de precio): local de 175 m² en primer nivel a US$2,525–2,625, ~US$15/m² (Easyland).
 - Sin página ni contacto oficial: Plaza Milla 8, Brisas Mall y Plaza Villa Zaita (BRCOT). Para Villa Zaita siguen los teléfonos de los estudios ambientales: Inmobiliaria Zaita, 310-0555.
+
+## Oeste (corrida del 6 dic, ángulo administradoras de plazas)
+
+- **Plazas «La Onda y El Fuerte»: posible competencia.** Hay una página de empleos de «Supermercado El Fuerte y Almacén La Onda». Lo más probable es que El Fuerte sea un supermercado ancla de esas plazas. Aclararlo antes de llamar por los avisos de La Chorrera (32758390), Burunga (32758412) y Villa Zaita.
+- **El A de 300 m² en El Coco** (Id2781, US$2,400): junto a la ficha salió un precio de USD 300,000, que sería de venta. Confirmar que siga en alquiler antes de llamar.
+- **Aldalay Plaza** (Barrio Balboa, calle Leopoldo Castillo, ~100 m de la Av. de las Américas): tel. 345-5911, según el directorio VyMaps; sin verificar. El local de 204 m² lo lleva Inmopanama.
+- **Plaza Panamá Oeste:** solo tiene página de Facebook. Panama Real Estate Brokers tiene una ficha de alquileres de la plaza; abrirla para ver la planta del local de 379 m².
+- **Plaza Galería / Galerías de Arraiján:** tiene administración propia en el centro, sin teléfono público. Corredor: Panama Select (125 m² a B/.2,875).
+- **Aviso sin enlace en La Chorrera:** «Amplio local en plaza comercial», planta baja, desde 300.31 m². El precio que salió al lado (US$8,500) puede no ser de ese local.
+- **Plaza Los Guayacanes:** locales en planta baja de hasta 305 m², a US$595–1,700 (Compreoalquile).
+- **Sin página ni contacto propio:** Uniplaza Vacamonte, Plaza West, Plaza Vista Alegre y Plaza 2000 de Burunga.
