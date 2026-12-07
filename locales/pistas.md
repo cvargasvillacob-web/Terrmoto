@@ -412,3 +412,15 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Aviso sin enlace en La Chorrera:** «Amplio local en plaza comercial», planta baja, desde 300.31 m². El precio que salió al lado (US$8,500) puede no ser de ese local.
 - **Plaza Los Guayacanes:** locales en planta baja de hasta 305 m², a US$595–1,700 (Compreoalquile).
 - **Sin página ni contacto propio:** Uniplaza Vacamonte, Plaza West, Plaza Vista Alegre y Plaza 2000 de Burunga.
+
+## Este (corrida del 6 dic, ángulo administradoras de plazas)
+
+- **Galerías Panamericana (Las Mañanitas): el promotor es Grupo Calpe, y se puede tratar directo con él.**
+  - Contacto: tel. 340-6390 y ventas@grupocalpe.com.pa (Instagram de la plaza y VyMaps; confirmar al llamar).
+  - Preguntar si hay unidades de 220–400 m² en planta baja, por el local de 342 m² a US$3,730 y si alguna fue un antiguo Justo & Bueno.
+- **P.H. Centro Comercial La Doña:** registrado en Panamá Emprende con la actividad «alquiler de locales comerciales» (Vía Panamericana, 24 de Diciembre), sin teléfono. Preguntar en su oficina durante el recorrido.
+  - Hay un local de 337 m² con administración de US$2.25/m² + ITBMS; probablemente es el C de 336 m² a US$7,600.
+- **Plaza Santa Fe de La Siesta (Tocumen):** una ficha de venta de RE/MAX describe una «Plaza Santa Fe» con Riba Smith como ancla. Aclarar si es esta antes de llamar por el B nuevo (panama-real-estate 38544).
+- **Plaza Villalobos:** un aviso viejo pone como dueño a «Plaza Comercial Villalobos» (Encuentra24 19891132 / 24502536), así que se podría tratar directo. No hay teléfono.
+- **Crystal Plaza:** hay otro local en planta baja de 150 o 160 m² a US$1,400 (Encuentra24 31813764). El P.H. cobra US$322 de mantenimiento; no salió el nombre de su administración.
+- **Sin administración localizable:** Costa Sur, Terranova, Plaza Más Santa Fe (ya se sabe que es Plazas Más), Plaza Canaima, Plaza Nuevo Tocumen y Plaza Las Mañanitas.
