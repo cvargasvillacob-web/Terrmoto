@@ -424,3 +424,10 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Plaza Villalobos:** un aviso viejo pone como dueño a «Plaza Comercial Villalobos» (Encuentra24 19891132 / 24502536), así que se podría tratar directo. No hay teléfono.
 - **Crystal Plaza:** hay otro local en planta baja de 150 o 160 m² a US$1,400 (Encuentra24 31813764). El P.H. cobra US$322 de mantenimiento; no salió el nombre de su administración.
 - **Sin administración localizable:** Costa Sur, Terranova, Plaza Más Santa Fe (ya se sabe que es Plazas Más), Plaza Canaima, Plaza Nuevo Tocumen y Plaza Las Mañanitas.
+
+## Norte y San Miguelito (corrida del 7 dic, ángulo Justo & Bueno)
+
+- **Local de 240 m² a US$3,600 (US$15/m²).** La base lo tiene como Breslau en Tocumen, pero dos resúmenes lo atribuyen a «Capital Sales Panama» (30 jul 2026) y lo ubican en Plaza del Lago, Las Cumbres. Antes había salido en Nuevo Tocumen y en Victoriano Lorenzo. Preguntar la ubicación real antes de ir. Si es Plaza del Lago, la duda del Xtra pesa sobre este local y sobre el de 260 m² de Ciudad del Lago.
+- **Xtra en Plaza del Lago:** no se confirma ni se descarta. Un directorio ubica un Super Xtra a «un minuto» de Corredor de los Pobres (Las Cumbres), sin nombrar Plaza del Lago. Preguntar directo a UNESA (302-7238) o medirlo en el mapa.
+- **Los Andes Mall, 290 m²:** dk-realty 1182758 dice US$7,000 en el título y US$8,000 en la descripción, «primer nivel». Está dentro de un mall, así que es C.
+- La frase «antiguo Justo y Bueno» no dio anuncios nuevos en el Norte. Facebook Marketplace y los grupos no son visibles desde el buscador.
