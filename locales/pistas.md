@@ -431,3 +431,13 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Xtra en Plaza del Lago:** no se confirma ni se descarta. Un directorio ubica un Super Xtra a «un minuto» de Corredor de los Pobres (Las Cumbres), sin nombrar Plaza del Lago. Preguntar directo a UNESA (302-7238) o medirlo en el mapa.
 - **Los Andes Mall, 290 m²:** dk-realty 1182758 dice US$7,000 en el título y US$8,000 en la descripción, «primer nivel». Está dentro de un mall, así que es C.
 - La frase «antiguo Justo y Bueno» no dio anuncios nuevos en el Norte. Facebook Marketplace y los grupos no son visibles desde el buscador.
+
+## Oeste (corrida del 7 dic, ángulo Justo & Bueno)
+
+- **Barrio Colón, Av. de las Américas, «frente a la Policía 12»** (Encuentra24 33333588): local de 602 m² con 45 m de frente, que el aviso ofrece «para minisúper o supermercado». Pide US$6,000 al mes (~US$10/m²), aunque el encabezado dice «USD 0.00». Es más grande que el rango: preguntar si alquilan unos 300 m² y si los 602 m² son techados.
+- **Ojo con el A7 de El Coco (Id2781, 300 m², US$2,400).** El aviso Mitula «2350jd» tiene casi el mismo texto y pide US$8,500. Confirmar en una sola llamada cuál precio rige antes de tratarlo como A.
+- **Plaza LG, 315 m²:** un resumen la pone en planta alta a US$1,450. Si no es planta baja, se descarta.
+- **«Las Ollas» (La Chorrera):** podría ser de OceanGate Real Estate: locales «para minisúper o bodega» de 70 m² a US$450 (hace ~2 semanas). Si son contiguos sumarían ~210–225 m².
+- **Posible plaza en Vista Alegre:** estudio ambiental «Locales Casco Antiguo Vía Vacamonte» (documentoesia 42624), sin fecha ni tamaño. Revisar el PDF.
+- **Anuto Marketplace** (pa.anuto.app) tiene avisos de particulares, por ejemplo «Se alquila local comercial en La Chorrera». Sirve para buscar dueños directos.
+- Plaza Edén y Galerías de Arraiján: los directorios siguen sin actualizar; verlos en el recorrido.
