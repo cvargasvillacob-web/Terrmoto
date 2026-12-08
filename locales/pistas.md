@@ -450,3 +450,13 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Los Pueblos** (Encuentra24 31798217): ahora tiene precio, US$2,950, con 40 estacionamientos y doble acceso. Falta el área.
 - **Terranova Place:** se republicó por tercera vez (Encuentra24 33356390, «ELP27-4068»).
 - **Antiguos Justo & Bueno del Este:** sus dueños no anuncian con esa frase; hay que ir al sitio. Se suman Plaza Belén, Villa Catalina y Los Caobos a la lista del recorrido.
+
+## Norte y San Miguelito (corrida del 8 dic, ángulo plazas nuevas)
+
+- **Villa Zaita Mall:** según un aviso de Coworkers Realty, el almacén Campeón llegaría a la planta alta. El centro, que ya tiene Super 99 y El Fuerte, se sigue llenando.
+- **Plaza Villa Zaita (BRCOT):** los locales se entregan con baño y fachada de vidrio, y la plaza tiene estación de policía. El aviso Encuentra24 32962042 (US$1,400) suma generador, rociadores y seguridad 24 h. Sirve para la llamada en que se pregunte si los locales #17 y 18 son contiguos.
+- **Brisas del Golf:** salieron dos plazas, aún sin área ni precio:
+  - «Plaza Brisas del Golf 2» (Encuentra24 32734048). Puede ser la del local de 300 m² a US$3,500.
+  - Golf Park Plaza (33092317). Un aviso de esa plaza da US$2,853 en planta baja; probablemente mide ~110–130 m².
+- **Local de 240 m² (Breslau / Capital Sales):** otro resumen lo vuelve a ubicar en Victoriano Lorenzo (unidades de 120 y 240 m²; las de 120 m² a US$1,800). La ubicación sigue sin resolverse.
+- **Dueños directos:** no apareció ninguno en el Norte. En Locanto San Miguelito solo hay locales chicos (B/.400 y B/.800) y en Anuto, casas.
