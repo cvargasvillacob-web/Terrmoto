@@ -441,3 +441,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Posible plaza en Vista Alegre:** estudio ambiental «Locales Casco Antiguo Vía Vacamonte» (documentoesia 42624), sin fecha ni tamaño. Revisar el PDF.
 - **Anuto Marketplace** (pa.anuto.app) tiene avisos de particulares, por ejemplo «Se alquila local comercial en La Chorrera». Sirve para buscar dueños directos.
 - Plaza Edén y Galerías de Arraiján: los directorios siguen sin actualizar; verlos en el recorrido.
+
+## Este (corrida del 7 dic, ángulo Justo & Bueno)
+
+- **Locanto Tocumen** («Oficinas y locales en renta», locanto.com.pa/tocumen/Oficinas-locales-en-renta/303/) publica avisos de particulares del Este que Anuto no tiene. Revisarla a mano para encontrar dueños directos.
+- **Local en La Doña entrando por Los Pilones** (Anuto y Locanto): el título dice 253.15 m² a US$750 negociables, pero la descripción habla de 81 m² con 3 recámaras. Confirmar el área antes de tomarlo en serio.
+- **Precios en La Doña:** en el C.C. La Doña piden ~B/.26/m² (Panama Select: 68 m² a B/.1,800), por encima del tope. Ahí conviene buscar en calles interiores y no dentro del centro comercial.
+- **Los Pueblos** (Encuentra24 31798217): ahora tiene precio, US$2,950, con 40 estacionamientos y doble acceso. Falta el área.
+- **Terranova Place:** se republicó por tercera vez (Encuentra24 33356390, «ELP27-4068»).
+- **Antiguos Justo & Bueno del Este:** sus dueños no anuncian con esa frase; hay que ir al sitio. Se suman Plaza Belén, Villa Catalina y Los Caobos a la lista del recorrido.

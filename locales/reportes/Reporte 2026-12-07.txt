@@ -1,8 +1,8 @@
 *Locales para supermercado de 250 m²*
 Reporte del 7 dic 2026
 
-En seguimiento: 214 anuncios (30 A · 155 B · 29 C)
-Nuevos en las últimas 24 horas: 7
+En seguimiento: 215 anuncios (30 A · 156 B · 29 C)
+Nuevos en las últimas 24 horas: 8
 
 *Prioridad A: llamar primero (30)*
 1. Pacora — Locales en Centro Comercial Pacora (ID 13263) - US$4,503 USD
@@ -96,10 +96,13 @@ Nuevos en las últimas 24 horas: 7
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (7)*
+*Otros nuevos, con datos por confirmar (8)*
 • Tocumen — Commercial premises for rent in Plaza Santa Fe, La Siesta, Tocumen
    datos por confirmar · NUEVO
    https://panama-real-estate.com/property/38544
+• 24 de Diciembre — SE ALQUILA LOCAL COMERCIAL LA DOÑA (TOCUMEN) $750/Mes 253.15 Metr (tí…
+   US$750/mes · NUEVO
+   https://pa.anuto.app/s/centro-comercial
 • Juan Díaz — Commercial space for rent, Costa Sur Shopping Center (título tomado d…
    datos por confirmar · NUEVO
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/commercial-space-for-rent-costa-sur-shopping-center/32758093
