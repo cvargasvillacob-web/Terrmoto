@@ -460,3 +460,14 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Golf Park Plaza (33092317). Un aviso de esa plaza da US$2,853 en planta baja; probablemente mide ~110–130 m².
 - **Local de 240 m² (Breslau / Capital Sales):** otro resumen lo vuelve a ubicar en Victoriano Lorenzo (unidades de 120 y 240 m²; las de 120 m² a US$1,800). La ubicación sigue sin resolverse.
 - **Dueños directos:** no apareció ninguno en el Norte. En Locanto San Miguelito solo hay locales chicos (B/.400 y B/.800) y en Anuto, casas.
+
+## Oeste (corrida del 8 dic, ángulo plazas nuevas)
+
+- **A7 de El Coco (Id2781, 300 m², US$2,400): dudoso.** Está guardado con una URL de Mitula que hoy sale como «Locales Comerciales en venta». Eso cuadra con los US$300,000 que salieron el 6 dic. El aviso de US$8,500 (2350jd) sí es de alquiler. Tratarlo como dudoso hasta llamar.
+- **Vista Alegre, «Puente Sobre Autopista»** (iCasas, Mitula, Trovit): 245 m² a US$2,700 (~US$11/m²). Es casi seguro el aviso de Veral en Slideprop cuyo título dice 125 m². Si se confirma que los 245 m² son del local, sería A.
+- **Market Plaza, Costa Verde:** según La Prensa («Tal Cual», 5 nov 2026), el BNP compraría 10 locales de esa plaza por US$3.38 millones para la «Plaza Edison de Panamá Oeste». Preguntar si siguen en alquiler.
+- **Plaza en venta en Vista Alegre** (Interamericana, junto a la línea del Metro): 22 locales en planta baja y 13 apartamentos, US$2,000,000, zonificación C2. Preguntar al dueño si alquila 3 o 4 locales contiguos. Posiblemente es el aviso Encuentra24 30391109.
+- **Plaza Libertadores (Av. Libertador, La Chorrera):** locales de 120 a 166 m² a B/.1,000–1,800 en Locanto; dos contiguos darían ~286 m². Es el mismo corredor que Plaza La Onda / El Fuerte.
+- **Los tres locales seguidos de La Chorrera ya tienen datos:** 147 m² a US$1,500 y 120 m² a US$800 (altura de 7 m, puede ser galera). Si son contiguos, ~267 m² por ~US$2,300. Una sola llamada cubre los tres.
+- **OnDGo:** el aviso nombra como futuras sedes a Cinemark, Banco Nacional, McDonald's y Subway. Sus locales siguen en planta alta.
+- **Dueños directos:** no apareció ninguno en el Oeste. Locanto y Anuto solo tienen locales chicos.
