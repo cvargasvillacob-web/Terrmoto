@@ -480,3 +480,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Plaza nueva en Llano Bonito (vía principal de Juan Díaz):** hay un local de 70 m² a US$1,300 + ITBMS. Sirve solo si tiene varios locales contiguos. Puede ser el aviso 32693372.
 - **La 25 Plaza:** solo aparece su estudio ambiental de 2023. Verla en el recorrido.
 - **Dueños directos:** no se confirmó ninguno en el Este. Locanto dice que algunos avisos son «directos con el dueño», sin decir cuáles.
+
+## Norte y San Miguelito (corrida del 9 dic, ángulo «para supermercado»)
+
+- **Plaza Galápagos (Villa Lucre, frente a la estación del Metro).** Tiene 6 locales disponibles desde 91.27 m² (Encuentra24 31883832); uno de 91 m² en planta baja sale a US$1,400. Solo sirve si tres locales contiguos en planta baja suman ~274 m². Es la misma plaza del aviso de Borealty 9409743, así que basta una llamada. En contra: cerca hay un Rey y un Super 99.
+- **Policlínica nueva junto a la estación Villa Zaita.** La CSS traslada la ULAPS de Las Cumbres a la Policlínica Dr. Edilberto Culiolis, al lado de la estación (TVN, sin fecha visible). Atraerá más gente a pie hacia la estación.
+- **Pista del 3 dic resuelta.** El local «a 299 m de la estación Pan de Azúcar» es de 175 m² dentro de Los Andes Mall. Se descarta.
+- **Minisúper en venta de Belisario Frías (El Poderoso)** (Encuentra24 31152417). Sigue en remate a US$110,000 y suma una puerta enrollable con zona de carga, además del cuarto frío y las neveras. Es el único local del Norte con cuarto frío: preguntar si el dueño lo alquilaría.
+- **Local de 240 m².** Mitula lo pone ahora en Parque Lefevre, la cuarta ubicación distinta. Preguntar dónde está antes de ir.
+- **Panama Plaza.** 330 m² en planta baja a US$9,900, por encima del tope. Sigue fuera de zona.
