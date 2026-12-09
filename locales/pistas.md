@@ -471,3 +471,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Los tres locales seguidos de La Chorrera ya tienen datos:** 147 m² a US$1,500 y 120 m² a US$800 (altura de 7 m, puede ser galera). Si son contiguos, ~267 m² por ~US$2,300. Una sola llamada cubre los tres.
 - **OnDGo:** el aviso nombra como futuras sedes a Cinemark, Banco Nacional, McDonald's y Subway. Sus locales siguen en planta alta.
 - **Dueños directos:** no apareció ninguno en el Oeste. Locanto y Anuto solo tienen locales chicos.
+
+## Este (corrida del 8 dic, ángulo plazas nuevas)
+
+- **Plaza de 24 de Diciembre con ancla La Onda y El Fuerte:** un aviso de Locanto/Anuto ofrece ahí un local a PAB 1,000 en una plaza «anclada a La Onda y El Fuerte». Esto confirma que El Fuerte es el ancla, así que es competencia para los locales de alrededor.
+- **Mitula, Sector 3 de Tocumen, 254 m²:** por segunda vez un resumen da US$4,960 al mes (~US$19.5/m²), con 2 baños y 244 m² abiertos. Si se confirma que tiene frente comercial y no es depósito, sería A. La ubicación sigue sin resolverse.
+- **Local de 560 m² junto a El Machetazo (24 de Diciembre):** se republicó como Encuentra24 33328695, así que sigue en oferta. El Machetazo al lado es competencia.
+- **Plaza nueva en Llano Bonito (vía principal de Juan Díaz):** hay un local de 70 m² a US$1,300 + ITBMS. Sirve solo si tiene varios locales contiguos. Puede ser el aviso 32693372.
+- **La 25 Plaza:** solo aparece su estudio ambiental de 2023. Verla en el recorrido.
+- **Dueños directos:** no se confirmó ninguno en el Este. Locanto dice que algunos avisos son «directos con el dueño», sin decir cuáles.
