@@ -489,3 +489,14 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Minisúper en venta de Belisario Frías (El Poderoso)** (Encuentra24 31152417). Sigue en remate a US$110,000 y suma una puerta enrollable con zona de carga, además del cuarto frío y las neveras. Es el único local del Norte con cuarto frío: preguntar si el dueño lo alquilaría.
 - **Local de 240 m².** Mitula lo pone ahora en Parque Lefevre, la cuarta ubicación distinta. Preguntar dónde está antes de ir.
 - **Panama Plaza.** 330 m² en planta baja a US$9,900, por encima del tope. Sigue fuera de zona.
+
+## Oeste (corrida del 9 dic, ángulo «para supermercado»)
+
+- **Vista Alegre, «Puente Sobre Autopista» (Corporación Veral):**
+  - Hoy todos los portales dan 245 m² en planta baja a US$2,700 (~US$11/m²), con estacionamiento para clientes. El título de Slideprop todavía dice 125 m².
+  - Si los 245 m² son del local, pasa a A: es la primera pregunta de la llamada.
+  - Veral figura en Torre Bicsa, Av. Balboa, con licencia PJ-1010-14; no apareció su teléfono.
+  - El nombre podría referirse al puente de Vacamonte (en ampliación); si es así, el local queda junto a la autopista.
+- **Central Plaza (Arraiján):** 28 locales en planta baja, de 50 a 227 m², con planta eléctrica y rociadores (Slideprop 3207PG, 26 jun 2026). Slideprop la ubica en Vista Alegre e iCasas en Cocolí. Solo serviría la unidad de 227 m², si está libre.
+- **Traspaso del minisúper «S.U.P.E.R SISI» en Burunga** (abril de 2026, Gaceta 30504 o 30512). Se traspasa el negocio, no el local. Ver en el recorrido si sigue abierto.
+- **Alto de Pradera, 1,000 m² «ideal para supermercado»** (C, ~US$2,200): sin novedades. Es muy grande; solo serviría si alquilan una parte.
