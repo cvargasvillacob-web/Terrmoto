@@ -1,8 +1,8 @@
 *Locales para supermercado de 250 m²*
 Reporte del 10 dic 2026
 
-En seguimiento: 220 anuncios (30 A · 160 B · 30 C)
-Nuevos en las últimas 24 horas: 1
+En seguimiento: 224 anuncios (30 A · 164 B · 30 C)
+Nuevos en las últimas 24 horas: 5
 
 *Prioridad A: llamar primero (30)*
 1. Pacora — Locales en Centro Comercial Pacora (ID 13263) - US$4,503 USD
@@ -96,9 +96,21 @@ Nuevos en las últimas 24 horas: 1
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (1)*
+*Otros nuevos, con datos por confirmar (5)*
+• La Chorrera — Alquiler de oficina - plaza victoria - P95046
+   355.35 m² · US$4,264/mes · US$12/m² · NUEVO
+   https://www.inmopanama.com/alquiler-de-oficina-plaza-victoria_p-95046.htm?view=1
 • San Miguelito — Local comercial de 260 m² en 2 niveles, alta visibilidad, Paraíso, Sa…
    260 m² · US$1,800/mes · US$6.9/m² · NUEVO
    https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/prov-panama-san-miguelito
+• Cerro Silvestre — Local comercial en Cerro Silvestre, desde 150 hasta 455 m², precio pr…
+   datos por confirmar · NUEVO
+   https://casas.mitula.com.pa/alquiler-locales-comerciales-nuevo-arraijan
+• La Chorrera — Local en El Coco, La Chorrera, US$1,500, 2 baños y 2 estacionamientos…
+   US$1,500/mes · NUEVO
+   https://casas.caripanama.com/casas/alquiler-locales-comerciales-chorrera
+• La Chorrera — Alquiler de local comercial en Costa Verde - La Chorrera (DR)
+   datos por confirmar · NUEVO
+   https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/alquiler-de-local-comercial-en-costa-verde-la-chorrera-dr/32967601
 
 _Datos tomados del buscador web: confirmar área, precio y vigencia al llamar._

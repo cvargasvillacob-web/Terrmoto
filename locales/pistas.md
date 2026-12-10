@@ -522,3 +522,11 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Plaza Las Camelias (La Cabima, vía María Henríquez, Las Cumbres):** tiene locales en alquiler, sin tamaño ni precio. Verla en el recorrido.
 - **«Santa Librada, Ernesto Córdoba» en Mitula:** el local de 200 m² a US$4,500 es en realidad de Obarrio (Victoria Plaza), mal ubicado por Mitula.
 - **La frase literal «antiguo Justo y Bueno» no sirve en el buscador:** devuelve locales del Casco Antiguo. Para los Justo & Bueno hay que ir al sitio.
+
+## Oeste (corrida del 10 dic, ángulo Justo & Bueno)
+
+- **Plaza Victoria (La Chorrera, frente a la Av. de las Américas): local de 355.35 m² a US$4,264 (~US$12/m²)** (Inmopanama P95046). El portal lo publica como oficina; lo primero es preguntar si es un local en planta baja con frente a la calle. Plaza Victoria es una de las direcciones del antiguo Justo & Bueno, así que conviene ver en el recorrido si es ese espacio.
+- **Cerro Silvestre: plaza en preinauguración** con unidades de 150 a 455 m² y «precio promocional» de US$1,500 al mes (listado de Mitula, Nuevo Arraiján). Falta saber el nombre de la plaza, la planta, si hay una unidad de 220 a 400 m² y el precio cuando termine la promoción. Puede ser Plaza Total o Paseo Arraiján.
+- **Plaza Vista Alegre:** ~US$30/m² (114.69 m² a US$3,440). Unir tres locales costaría ~US$9,300 al mes, por encima del tope. Se descarta esa vía.
+- **El aviso «para mini market» de Nuevo Arraiján (US$4,000)** lo publica «Alquilando Panamá», una agencia, no el dueño.
+- **Búsquedas de Justo & Bueno en el Oeste:** ni la marca con el nombre de la plaza ni «donde estaba Justo y Bueno» dan anuncios. Buscar por el nombre de la plaza sin la marca sí funcionó, como con Plaza Victoria.
