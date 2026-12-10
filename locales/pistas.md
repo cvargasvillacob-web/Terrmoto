@@ -513,3 +513,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Pista débil: «Minisuper Linda», Urbanización Los Lotes de Pacora**, en una Gaceta de 2026 (posiblemente la 30474). Si es un traspaso, ver en el recorrido si el local quedó libre.
 - **«Solo Cliente Directo» en Encuentra24** significa que no trabajan con otros corredores, no que publique el dueño.
 - Ningún aviso de alquiler del Este dice «para supermercado» ni «cuarto frío».
+
+## Norte y San Miguelito (corrida del 10 dic, ángulo Justo & Bueno)
+
+- **Paraíso (San Miguelito):** local de 260 m² en 2 niveles a US$1,800 (~US$6.9/m²), «disponible de inmediato». Salió en el listado de Encuentra24 de San Miguelito, sin enlace propio. Lo primero es preguntar cuánto mide la planta baja: si son ~130 m², no sirve.
+- **A «Altos de Panamá» (Mitula, 296 m², US$2,400):** un segundo resumen y Properstar lo dan con 196 m², adaptado para restaurante. Con 196 m² dejaría de ser A; confirmar el área antes de llamar.
+- **Esquinero de Villa Lucre (393 m²):** pasa a C. El aviso dice «393 m² en PB, 300 en mezanine», US$8,875 + ITBMS y US$850 de mantenimiento.
+- **Plaza Las Camelias (La Cabima, vía María Henríquez, Las Cumbres):** tiene locales en alquiler, sin tamaño ni precio. Verla en el recorrido.
+- **«Santa Librada, Ernesto Córdoba» en Mitula:** el local de 200 m² a US$4,500 es en realidad de Obarrio (Victoria Plaza), mal ubicado por Mitula.
+- **La frase literal «antiguo Justo y Bueno» no sirve en el buscador:** devuelve locales del Casco Antiguo. Para los Justo & Bueno hay que ir al sitio.
