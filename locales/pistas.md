@@ -500,3 +500,16 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Central Plaza (Arraiján):** 28 locales en planta baja, de 50 a 227 m², con planta eléctrica y rociadores (Slideprop 3207PG, 26 jun 2026). Slideprop la ubica en Vista Alegre e iCasas en Cocolí. Solo serviría la unidad de 227 m², si está libre.
 - **Traspaso del minisúper «S.U.P.E.R SISI» en Burunga** (abril de 2026, Gaceta 30504 o 30512). Se traspasa el negocio, no el local. Ver en el recorrido si sigue abierto.
 - **Alto de Pradera, 1,000 m² «ideal para supermercado»** (C, ~US$2,200): sin novedades. Es muy grande; solo serviría si alquilan una parte.
+
+## Este (corrida del 9 dic, ángulo «para supermercado»)
+
+- **Una sola llamada a IVASI (Iván Sierra Inversiones) cubre cuatro registros:**
+  - el de 254 m² de Mitula en «Sector 3, Tocumen». Preguntar dónde queda, si son 254 o 244 m², el precio (¿US$4,960?) y si tiene frente a calle en planta baja; si se confirma, pasa a A;
+  - el esquinero de La Doña;
+  - Plaza Santa Fe de Pacora;
+  - Plaza Nuevo Tocumen (wasi 5686849).
+- **Esquinero de La Doña (204 m²), posible precio más bajo:** un listado da US$20/m² (~US$4,080) más US$2.25/m² de mantenimiento; IVASI lo anuncia a US$4,500. Probablemente es el mismo local del aviso de Compreoalquile (expensas de US$459). La diferencia sirve para negociar.
+- **Plaza Villalobos:** las unidades de 242–251 m² llegan hasta US$6,275 (~US$25/m²), en el límite de descarte. Preguntar qué unidad corresponde a cada precio.
+- **Pista débil: «Minisuper Linda», Urbanización Los Lotes de Pacora**, en una Gaceta de 2026 (posiblemente la 30474). Si es un traspaso, ver en el recorrido si el local quedó libre.
+- **«Solo Cliente Directo» en Encuentra24** significa que no trabajan con otros corredores, no que publique el dueño.
+- Ningún aviso de alquiler del Este dice «para supermercado» ni «cuarto frío».
