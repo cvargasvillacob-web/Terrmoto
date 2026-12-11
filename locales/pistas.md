@@ -530,3 +530,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Plaza Vista Alegre:** ~US$30/m² (114.69 m² a US$3,440). Unir tres locales costaría ~US$9,300 al mes, por encima del tope. Se descarta esa vía.
 - **El aviso «para mini market» de Nuevo Arraiján (US$4,000)** lo publica «Alquilando Panamá», una agencia, no el dueño.
 - **Búsquedas de Justo & Bueno en el Oeste:** ni la marca con el nombre de la plaza ni «donde estaba Justo y Bueno» dan anuncios. Buscar por el nombre de la plaza sin la marca sí funcionó, como con Plaza Victoria.
+
+## Este (corrida del 10 dic, ángulo Justo & Bueno)
+
+- **Posible Xtra en Los Pueblos.** Un aviso de Encuentra24 se titula «Alquilo galera por el Extra de Los Pueblos» (32591767). Si existe, es competencia de cadena para el A de 277 m² de Crystal Plaza, frente a Los Pueblos, y para los demás locales de Los Pueblos. Medir en el mapa antes de llamar.
+- **Terranova (Pedregal):** el local de 174 m² está en planta alta y el de 157 m² en planta baja, así que ya no se pueden unir para llegar a ~331 m² en planta baja. El aviso 4068 sigue publicado (Encuentra24 33356390).
+- **Los Pueblos 2000:** local de 292 m² en venta a US$610,000, con 20 estacionamientos (Encuentra24 32271210). Se puede preguntar al dueño si lo alquilaría. En contra: está dentro del centro comercial y cerca del posible Xtra.
+- **Vía Tocumen:** edificio comercial de 554 m² a US$4,700 (~US$8.5/m²) en un listado de Inmopanamá; puede no estar vigente. Preguntar si alquilan solo la planta baja y en qué tramo de la vía queda.
+- **Plaza Santa Fe de La Siesta:** 105 m² a US$840. Se descarta.
+- **Antiguos Justo & Bueno del Este** (buscados por el nombre de la plaza): no hay avisos en Plaza Sur, Pedregal Mall, Plaza Belén, Villa Catalina ni Los Caobos. Hay que verlos en el recorrido.
