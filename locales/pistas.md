@@ -539,3 +539,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Vía Tocumen:** edificio comercial de 554 m² a US$4,700 (~US$8.5/m²) en un listado de Inmopanamá; puede no estar vigente. Preguntar si alquilan solo la planta baja y en qué tramo de la vía queda.
 - **Plaza Santa Fe de La Siesta:** 105 m² a US$840. Se descarta.
 - **Antiguos Justo & Bueno del Este** (buscados por el nombre de la plaza): no hay avisos en Plaza Sur, Pedregal Mall, Plaza Belén, Villa Catalina ni Los Caobos. Hay que verlos en el recorrido.
+
+## Norte y San Miguelito (corrida del 11 dic, ángulo plazas nuevas)
+
+- **A «Altos de Panamá» (Mitula, «296 m²», US$2,400): casi seguro mide 196 m².** Un resumen repite 196 m² adaptado para restaurante. Un aviso de Plaza Norte, Altos de Panamá (Galceb 9159146), dice «196 m² / 2 niveles», con solo 136 m² en planta baja. Si se confirma, baja a B y no sirve.
+- **Super 99 en La Cabima:** un aviso ubica Plaza La Cabima «frente al Super 99». Es competencia para Plaza Las Camelias, que además solo tiene locales de 112 m² en planta alta (B/.650).
+- **Centro Comercial Villa Zaita, fases I y II (CODSA):** la fase II tiene 32 locales y parece ya construida, aunque la página no tiene fecha. Preguntar a Inmobiliaria Zaita (310-0555) por locales contiguos en planta baja. En contra: el centro ya tiene Super 99 y El Fuerte.
+- **Policlínica Dr. Edilberto Culiolis, junto a la estación Villa Zaita:** el traslado ya empezó, según La Prensa.
+- **Villa Zaita, «junto a El Fuerte»** (Encuentra24 33072705): un resumen dice 300 m² a US$1,300 y que el aviso ya no está disponible. Abrirlo para confirmar.
+- **Plaza Fortuna (219 m²):** queda detrás de Casa Gala y KFC, con aire central; el mismo aviso lo ofrece en venta a US$550,000.
