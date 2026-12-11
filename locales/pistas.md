@@ -548,3 +548,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Policlínica Dr. Edilberto Culiolis, junto a la estación Villa Zaita:** el traslado ya empezó, según La Prensa.
 - **Villa Zaita, «junto a El Fuerte»** (Encuentra24 33072705): un resumen dice 300 m² a US$1,300 y que el aviso ya no está disponible. Abrirlo para confirmar.
 - **Plaza Fortuna (219 m²):** queda detrás de Casa Gala y KFC, con aire central; el mismo aviso lo ofrece en venta a US$550,000.
+
+## Oeste (corrida del 11 dic, ángulo plazas nuevas)
+
+- **Arraiján Town Center:** venden un local a US$446,500 (Encuentra24 33284054, del 19 nov 2026). El nombre no estaba anotado y puede ser un desarrollo nuevo. Preguntar dónde queda, si alquilan y de qué tamaño son los locales.
+- **Montelimar Plaza (La Chorrera):** 44 locales modulares desde 54 m² que se pueden unir; 5 o 6 módulos darían ~270–324 m². Un aviso de venta indica 2027. Probablemente es la plaza en preventa de Montelimar / Costa Verde ya anotada (con supermercado ancla). La novedad es que los módulos se unen.
+- **Plaza comercial completa en venta en Arraiján** por US$750,000 (Diana Bienes Raíces 686386), sin dirección. Solo sirve si el dueño alquila varios locales juntos.
+- **La plaza en preinauguración de Cerro Silvestre no se identificó.** Paseo Arraiján (Proyecta, desde 2011) solo tiene bodegas grandes.
+- **Para descartar a mano:** el local «para panadería» de Cerro Silvestre (listado de iCasas) mide ~150 m² según todos los resúmenes; sigue como B solo porque no tiene área cargada.
+- **Costa Verde (DR), Encuentra24 32967601:** 162 m² a US$5,022–5,943. Se descarta.
