@@ -578,3 +578,11 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Terreno esquinero de 3,628 m² en venta en Villa Zaita** (US$1,104,660, a menos de un minuto de la estación). Solo sirve para un local a la medida.
 - **Plaza Milla 8, 130 m² (Encuentra24 32394504):** podría ya no estar disponible.
 - Ningún aviso del Norte dice «para supermercado» ni «cuarto frío».
+
+## Oeste (corrida del 12 dic, ángulo «para supermercado»)
+
+- **Arraiján Town Center:** está en Burunga, Calle La 2000. Es un centro comercial cerrado con food court y juegos, no una plaza de barrio. Alquila locales chicos: 57–65 m², 65.78 m² a US$870 y 118.97 m² a B/.3,789 con mantenimiento. Contacto según directorios, sin verificar: atc.com.pa, 210-1425 / 388-1380. Puede quedar cerca de Plaza 2.000, donde está el A de 225 m² de Burunga; averiguar si el centro tiene supermercado.
+- **Centro de La Chorrera (Barrio Balboa): esquinero de 100 m² que se está desocupando**, a US$2,000 (Encuentra24 32941231). Su número es casi seguido al aviso de dos locales contiguos de 100 m² (32941285), así que probablemente es el mismo anunciante. Si están juntos sumarían ~300 m²: basta una sola llamada.
+- **Plaza Victoria (355 m²):** InfoGuía la ubica en la Av. Interamericana, Barrio Balboa, y Waze en la Panamericana. Tiene más de 125 estacionamientos. Sigue sin confirmarse que esté en planta baja; ubicarla bien antes del recorrido.
+- **Alto de Pradera, 1,000 m² «ideal para supermercado»:** ahora sale a US$2,500 en Inmopanama e iCasas.
+- Ningún aviso nuevo del Oeste dice «para supermercado» o «cuarto frío», y no apareció ningún traspaso de minisúper de diciembre.
