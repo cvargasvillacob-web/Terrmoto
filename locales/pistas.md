@@ -569,3 +569,12 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **A de Las Mañanitas (32519383):** un resumen habla de «369 m² de terreno». Confirmar que esa área sea del local construido.
 - **Plaza Nuevo Tocumen, 190 m²:** lo publica Arturo Jordan Commercial Real Estate.
 - **Crystal Plaza tiene otras unidades en venta** (277 m² en planta baja, 200 m² y otras). Se puede preguntar si los dueños alquilan, aunque pesa el Xtra.
+
+## Norte y San Miguelito (corrida del 12 dic, ángulo «para supermercado»)
+
+- **Dos locales de 115 m² en planta baja con estacionamientos amplios** (listado de Mitula, José Domingo Espinar / Villa Lucre). Si son contiguos sumarían ~230 m². Un resumen los ubica en Plaza Dragón (El Crisol), sin confirmar. Preguntar si están juntos y cuánto cuestan.
+- **Mini Súper Villa Zaita, a la entrada de Villa Zaita:** competencia de barrio para los locales cerca de la estación (traspaso en Gaceta 28633 de 2018; sigue en Infoguía). Verificar en el recorrido si sigue abierto.
+- **La Gaceta 30474 (3 mar 2026)** trae el traspaso del «Minisuper Las Vegas» en Chilibre (fuera de zona). Probablemente también el de «Minisuper Linda» en Pacora; abrir el PDF para confirmarlo.
+- **Terreno esquinero de 3,628 m² en venta en Villa Zaita** (US$1,104,660, a menos de un minuto de la estación). Solo sirve para un local a la medida.
+- **Plaza Milla 8, 130 m² (Encuentra24 32394504):** podría ya no estar disponible.
+- Ningún aviso del Norte dice «para supermercado» ni «cuarto frío».
