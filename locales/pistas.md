@@ -557,3 +557,15 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **La plaza en preinauguración de Cerro Silvestre no se identificó.** Paseo Arraiján (Proyecta, desde 2011) solo tiene bodegas grandes.
 - **Para descartar a mano:** el local «para panadería» de Cerro Silvestre (listado de iCasas) mide ~150 m² según todos los resúmenes; sigue como B solo porque no tiene área cargada.
 - **Costa Verde (DR), Encuentra24 32967601:** 162 m² a US$5,022–5,943. Se descarta.
+
+## Este (corrida del 11 dic, ángulo plazas nuevas)
+
+- **Confirmado: hay un Super Xtra «Los Pueblos» en la Vía José Agustín Arango, frente al C.C. Los Pueblos** (Uber Eats, cajeros BAC, Infoguía). Crystal Plaza también está frente a Los Pueblos, probablemente a unos cientos de metros. Es competencia de cadena para el A de 277 m² (Capital 9399665) y los demás locales de Los Pueblos. Medir la distancia antes de llamar; si queda a menos de 700 m, bajarlo.
+- **Dos esquineros en Pedregal, cerca de la estación del Metro.** Puede ser el mismo inmueble: 265 m² + altillo ≈ 315 m². Si lo es, basta una llamada y la diferencia de precio sirve para negociar.
+  - 315 m² en dos niveles a US$4,200, con 7 estacionamientos (Encuentra24 32952373 y su gemelo 32952375).
+  - 265 m² con altillo a US$3,000, de Galceb (10350953).
+  - Preguntar cuánto mide la planta baja.
+- **Local de 254 m² de IVASI:** un resumen lo ubica en Altos de Tocumen, con 244 m² abiertos y ventanales a la calle principal, así que parece tener frente comercial. Falta el precio.
+- **A de Las Mañanitas (32519383):** un resumen habla de «369 m² de terreno». Confirmar que esa área sea del local construido.
+- **Plaza Nuevo Tocumen, 190 m²:** lo publica Arturo Jordan Commercial Real Estate.
+- **Crystal Plaza tiene otras unidades en venta** (277 m² en planta baja, 200 m² y otras). Se puede preguntar si los dueños alquilan, aunque pesa el Xtra.
