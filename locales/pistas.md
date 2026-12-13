@@ -602,3 +602,18 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Terranova:** la republicación 33356390 la ubica en «la plaza Villa Lobos, Pedregal». Podría ser la misma Plaza Villalobos.
 - **Pista débil:** la Gaceta 30494 (31 mar 2026) trae también el traspaso de un minisúper en Pedregal, además del de «Luchín» en Tocumen. Abrir el PDF.
 - **«Plaza Pacora Gardens» (Pacora):** sede de una Naviferia del IMA del 14 al 19 dic. No estaba anotada; verla en el recorrido.
+
+## Norte y San Miguelito (corrida del 13 dic, ángulo administradoras de plazas)
+
+- **Plaza Villa Zaita, locales #17 y 18:** un resumen les atribuyó 250 m² a US$1,400. No se confirmó, y US$1,400 coincide con Encuentra24 32962042 de la misma plaza, así que puede ser una mezcla. Preguntarlo en la llamada a BRCOT: si fuera cierto, sería un A.
+- **Colliers pan7000219, 283 m² (B):** el título dice Plaza Galápagos, Av. Domingo Díaz, pero la URL dice Villa Zaita Mall. Sin precio. Aclarar la ubicación, la planta y el precio.
+- **La Cabima, 280 m² en dos niveles a US$1,900 (B):** puede ser una casa comercial. Falta la ficha propia (buscar «La Cabima 280» en Encuentra24) y cuánto mide la planta baja. Hay un Super 99 en La Cabima.
+- **C.C. Villa Zaita fases I y II (CODSA):**
+  - la fase II tiene 32 locales y 85 estacionamientos;
+  - la oficina está en Torre Global Bank, piso 40, Calle 50;
+  - la página no dice qué locales están libres. El tel. sigue siendo 310-0555.
+- **Plaza Dragón (El Crisol):** Waze da el tel. 217-4188, sin confirmar que sea la administración. No hay avisos de alquiler allí. Sigue sin confirmarse que los dos locales de 115 m² estén en esta plaza: verla en el recorrido o llamar.
+- **Plaza Galápagos:** no tiene administración localizable; solo la ofrecen corredores (GURA, Tribaldos, Grupo Gestión Inmobiliario, Borealty, Colliers). Grupo Gestión ofrece «desde 74 m²» desde US$1,105.
+- **Plaza Fortuna:** 38 locales y 160 estacionamientos compartidos. No apareció la administración, ni tampoco la de Plaza Conquistador, Plaza Milla 8 ni Plaza Las Camelias.
+- **Plaza comercial entera en venta en La Cabima** (Encuentra24 31587100): solo sirve si el dueño alquila varios locales juntos.
+- Sin anuncios nuevos útiles en Alcalde Díaz, Gonzalillo, Santa Librada, Pan de Azúcar ni Los Andes. Brisas del Golf y los alrededores de la estación San Miguelito quedan para la próxima corrida del Norte.
