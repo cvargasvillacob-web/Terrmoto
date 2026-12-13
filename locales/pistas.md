@@ -586,3 +586,19 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Plaza Victoria (355 m²):** InfoGuía la ubica en la Av. Interamericana, Barrio Balboa, y Waze en la Panamericana. Tiene más de 125 estacionamientos. Sigue sin confirmarse que esté en planta baja; ubicarla bien antes del recorrido.
 - **Alto de Pradera, 1,000 m² «ideal para supermercado»:** ahora sale a US$2,500 en Inmopanama e iCasas.
 - Ningún aviso nuevo del Oeste dice «para supermercado» o «cuarto frío», y no apareció ningún traspaso de minisúper de diciembre.
+
+## Este (corrida del 12 dic, ángulo «para supermercado»)
+
+- **Nuevo A en el C.C. Los Pueblos (DK Realty 6241716): 369 m² a US$4,500.** El área y el precio salen solo del título. No llamarlo primero:
+  - está dentro de un centro comercial grande;
+  - está frente al Super Xtra Los Pueblos, casi seguro a menos de 700 m;
+  - medir esa distancia antes.
+  - Lo mismo vale para el esquinero de Los Pueblos de Sansón Díaz (US$5,000, 15 estacionamientos; si es el de 200 m², serían ~US$25/m²).
+- **Esquineros de Pedregal:**
+  - La ficha de Galceb (265 m²) menciona trifásica, cuarto frío, depósito e «ideal para minisúper». Los 265 m² son «de construcción», así que la planta baja puede ser menor.
+  - El de 315 m² también se anuncia para minisúper.
+  - Coinciden en esquina, Metro, 7 estacionamientos y 2 baños. Una llamada a Galceb aclara si son el mismo y cuánto mide la planta baja.
+- **Tocumen:** local en planta baja de un edificio de más de 400 apartamentos, «ideal para minisúper» (Bienes Online, listado de Tocumen, p. 12). Falta todo: área, precio y dirección.
+- **Terranova:** la republicación 33356390 la ubica en «la plaza Villa Lobos, Pedregal». Podría ser la misma Plaza Villalobos.
+- **Pista débil:** la Gaceta 30494 (31 mar 2026) trae también el traspaso de un minisúper en Pedregal, además del de «Luchín» en Tocumen. Abrir el PDF.
+- **«Plaza Pacora Gardens» (Pacora):** sede de una Naviferia del IMA del 14 al 19 dic. No estaba anotada; verla en el recorrido.
