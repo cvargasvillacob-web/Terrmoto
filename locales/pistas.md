@@ -617,3 +617,16 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Plaza Fortuna:** 38 locales y 160 estacionamientos compartidos. No apareció la administración, ni tampoco la de Plaza Conquistador, Plaza Milla 8 ni Plaza Las Camelias.
 - **Plaza comercial entera en venta en La Cabima** (Encuentra24 31587100): solo sirve si el dueño alquila varios locales juntos.
 - Sin anuncios nuevos útiles en Alcalde Díaz, Gonzalillo, Santa Librada, Pan de Azúcar ni Los Andes. Brisas del Golf y los alrededores de la estación San Miguelito quedan para la próxima corrida del Norte.
+
+## Oeste (corrida del 13 dic, ángulo administradoras de plazas)
+
+- **Plaza Victoria (La Chorrera, 355 m², aviso P95046):**
+  - Un directorio le da el tel. 830-4143 (near-place); no se sabe si es de la administración.
+  - La dirección varía según la fuente: Barrio Balboa, sobre la Interamericana o la Panamericana, y un sitio la ubica en «La Mitra».
+  - Llamar para saber quién la administra y si el local está en planta baja.
+- **Plaza Vacamonte:** hay un estudio ambiental de 2024 de **Promotora La Ensenada, S.A.**, probablemente documentoesia.miambiente.gob.pa/91889.pdf. Abrirlo para ver la dirección y los tamaños de los locales.
+- **Market Plaza (Costa Verde):** US$23/m² + ITBMS en planta baja, en obra gris. Unos 300 m² saldrían en ~US$6,900 al mes, por encima del tope. En Terrazas de Costa Verde la administración cuesta US$570 al mes.
+- **Arraiján Town Center:** solo lo ofrecen corredores, con locales de 57 a 97 m² (96.86 m² a US$3,800). Siguen sin verificarse los teléfonos y si tiene supermercado.
+- **Plaza 2.000 (Burunga, A de 225 m²):** volvió a salir en iCasas («Gran oportunidad…», ubicada en Cocolí). Sin administración localizable. Falta confirmar el precio (US$2,250 o US$3,500 + ITBMS) y la planta.
+- **Westland Mall:** US$27–50/m² y ya tiene supermercado. Descartado.
+- Sin avisos ni administración en Plaza Italia, Vacamonte, Nuevo Arraiján, Guadalupe, El Coco, Cerro Silvestre ni Juan D. Arosemena. Nuevo D: Plaza OnDGo (110 m², Galceb).
