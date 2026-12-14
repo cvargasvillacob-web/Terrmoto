@@ -1,6 +1,6 @@
 # Locales para llamar — 2026-12-14
 
-347 anuncios revisados: 31 de prioridad A, 177 de prioridad B, 31 de prioridad C y 108 descartados. Actualizado el 14 dic a las 05:02 (hora de Panamá).
+347 anuncios revisados: 31 de prioridad A, 177 de prioridad B, 31 de prioridad C y 108 descartados. Actualizado el 14 dic a las 06:35 (hora de Panamá).
 
 > Los datos salen de resultados del buscador web, no de la lectura del anuncio completo (los portales bloquean el acceso automatizado). Área, precio y vigencia deben confirmarse al abrir el anuncio y en la llamada.
 
@@ -275,7 +275,7 @@
 - **Confirmar en la llamada:** cuánto mide la planta baja sola
 - **Notas:** DATO DE LISTADO: no apareció la URL de la ficha; el título en inglés sugiere la versión en inglés del listado de Las Cumbres de Encuentra24, devuelta en la misma búsqueda (asociación inferida). Los 300 m² incluyen un mezzanine: confirmar cuánto es planta baja. El precio (B/.1,000, ~US$3.3/m² por cálculo propio) es muy bajo para el área: verificar que no sea un error o un alquiler parcial. Sin fecha ni contacto. Distinto del aviso de grupogestioninmobiliario de La Cabima a US$1,000 (dos locales de ~200 m² abiertos y 175 m² techados), aunque coincide el precio.
 
-### B2 · Las Cumbres — ALQUILER DE LOCAL COMERCIAL DOS NIVELES EN LA CABIMA 280 M2 2-BAÑOS 1- DEPOSITO COCINA 2- RECAMARAS 1- OFICINA $1,900 · NUEVO
+### B2 · Las Cumbres — ALQUILER DE LOCAL COMERCIAL DOS NIVELES EN LA CABIMA 280 M2 2-BAÑOS 1- DEPOSITO COCINA 2- RECAMARAS 1- OFICINA $1,900
 - **Datos:** 280 m² · US$1,900/mes · US$6.8/m² · planta varios niveles · ola 1 · 9/9 puntos
 - **Ubicación:** La Cabima (el resultado no da calle ni plaza)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
@@ -883,7 +883,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS
 - **Notas:** DATO DE LISTADO: buscar la ficha de 290 m² en la página de BienesOnLine de locales en alquiler en San Miguelito. OJO CON EL TIPO: está DENTRO de Los Andes Mall (cerca de los elevadores, según el resumen) y el criterio excluye locales dentro de malls grandes; se guarda porque el área es ideal y el mall queda junto a la estación Los Andes del Metro (dato general, no del anuncio). Preguntar si tiene acceso desde la calle o el estacionamiento y por dónde entraría el camión de reparto. Sin precio, fecha, anunciante ni teléfono. Puede ser la misma unidad que el aviso de Capital Bienes Raíces en Los Andes Mall a US$2,500 (agregado aparte, sin área): no confirmado. Zona oportunista. Hallado el 23 nov. [24 nov, corrida Norte y San Miguelito del martes] Reapareció en una búsqueda por la estación Los Andes (un local de 290 m² en Los Andes Mall en BienesOnLine), sin precio ni otros datos nuevos. [30 nov, corrida Norte y San Miguelito del lunes] Reapareció en una búsqueda por la estación Los Andes: el resumen vuelve a citar 'a 290 m² space' en Los Andes Mall, sin precio. Sin datos nuevos. [1 dic, corrida Norte y San Miguelito del martes] Reapareció en una búsqueda de Los Andes. El resumen repite el local de 290 m² en Los Andes Mall, sin precio, y menciona en el mismo listado otro de 151 m² a US$3,484 (no se sabe si es del mall). [5 dic, corrida Norte y San Miguelito del sábado] Reapareció en la búsqueda de Pan de Azúcar y Los Andes: el resumen repite el local de 290 m² «en primer nivel» en Los Andes Mall, sin precio. Confirmar si «primer nivel» es planta baja. [7 dic, corrida Norte y San Miguelito del lunes] Ya tiene precio en otra copia del aviso con el mismo título: dk-realty 1182758 (https://dk-realty.com/local-alquiler-los-andes-mall-san-miguelito/1182758), «US$7,000 USD» en el título y «$8,000 mensual» en la descripción, según el resumen; serían ~US$24-28/m², sobre el tope. Se cargó aparte como C. El resumen vuelve a decir «primer nivel, prácticamente frente a los elevadores». [13 dic, 05:00, corrida Norte y San Miguelito del domingo] Reapareció en la búsqueda de Pan de Azúcar y Los Andes: el resumen repite el local de 290 m² en Los Andes Mall, sin precio. Menciona además, en el mismo portal, uno de 230 m² en dos niveles sobre el pasillo principal y otro de 180 m² en planta baja más 50 m² de mezanine o bodega, sin precio ni enlace propio; no se cargan aparte porque Los Andes Mall ya tiene contacto en pistas.md. Sin datos nuevos.
 
-### B78 · San Miguelito — Comercial Para arrendamiento — Villa Zaita (Colliers): «Local de 283 m2 | Plaza Galapagos, Ave. Domingo Diaz» · NUEVO
+### B78 · San Miguelito — Comercial Para arrendamiento — Villa Zaita (Colliers): «Local de 283 m2 | Plaza Galapagos, Ave. Domingo Diaz»
 - **Datos:** 283 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 5/9 puntos
 - **Ubicación:** Plaza Galápagos, Av. Domingo Díaz, frente a Villa Lucre, según el texto de la ficha; la URL y el título de Colliers dicen Villa Zaita / Villa Zaita Mall
 - **Contacto:** Colliers (teléfono en el anuncio)
@@ -1619,7 +1619,7 @@
 - **Confirmar en la llamada:** área arrendable; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Ficha individual del sitio del corredor Sansón Díaz (sansondiaz.com). ÁREA NO APARECE: es la primera pregunta. En la misma búsqueda, Compreoalquile muestra un local de 200 m² con 1 baño a USD 5,000 en Los Pueblos (página de listado, sin enlace propio): podría ser este, no confirmado. Si fuera de 200 m², saldría a ~US$25/m² (cálculo propio), en el límite de descarte. A favor: esquina y 15 estacionamientos propios junto al local. EN CONTRA: queda dentro del complejo de Los Pueblos (centro comercial grande) y frente al Super Xtra «Los Pueblos» (pistas, 11 dic). Medir la distancia antes de llamar. Fecha, planta y teléfono no aparecen. El resultado no dice que publique el dueño. Hallado el 12 dic, corrida Este del sábado.
 
-### B170 · San Miguelito — ALQUILER LOCALES COMERCIAL PH GALAPAGOS DESDE 74 M2 - US$1,105 USD · NUEVO
+### B170 · San Miguelito — ALQUILER LOCALES COMERCIAL PH GALAPAGOS DESDE 74 M2 - US$1,105 USD
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** P.H. Plaza Galápagos, frente a Villa Lucre (la URL la ubica en Villa Lucre, San Miguelito)
 - **Contacto:** Grupo Gestión Inmobiliario (aviso publicado en su sitio) (teléfono en el anuncio)
@@ -1627,7 +1627,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Agrupa varias unidades «desde 74 m²» y «desde US$1,105 según el nivel», por eso área y precio van en blanco. La administración de US$230 sale del resumen y probablemente es de esta ficha (no confirmado). Solo sirve si hay 3 o 4 locales contiguos en planta baja que sumen 220-400 m². Es el mismo corredor que Plaza Fortuna (GGI 168060): una llamada a GGI puede cubrir las dos plazas. Sin fecha ni teléfono en el resultado. Hallado el 13 dic (corrida Norte y San Miguelito del domingo).
 
-### B171 · San Miguelito — Alquiler de local comercial en plaza galapagos · NUEVO
+### B171 · San Miguelito — Alquiler de local comercial en plaza galapagos
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Galápagos, frente a Villa Lucre (el resultado no da dirección)
 - **Contacto:** Grupo Tribaldos (aviso publicado en su sitio) (teléfono en el anuncio)
@@ -1635,7 +1635,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Sin área, precio, planta ni fecha. El resumen nombra a Grupo Tribaldos entre los corredores de la plaza y dice que al menos uno de los avisos de Plaza Galápagos tiene ~969 días, sin precisar cuál: confirmar vigencia. Una sola llamada para Plaza Galápagos. Hallado el 13 dic (corrida Norte y San Miguelito del domingo).
 
-### B172 · San Miguelito — ALQUILER LOCALES EN PLAZA GALÀPAGOS · NUEVO
+### B172 · San Miguelito — ALQUILER LOCALES EN PLAZA GALÀPAGOS
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Galápagos, frente a Villa Lucre y junto a la estación Villa Lucre del Metro según el resumen (Encuentra24 la clasifica en Juan Díaz)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1643,7 +1643,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Agrupa varios tamaños «desde US$1,300», por eso área y precio van en blanco. Probablemente es viejo: el número de Encuentra24 es muy anterior a los avisos actuales y un resumen habla de ~602 días. Si el de ~200 m² a US$1,300 fuera de este aviso y siguiera libre, saldría a ~US$6.5/m² (cálculo propio): preguntarlo en la llamada de Plaza Galápagos. Sin anunciante ni teléfono en el resultado. Hallado el 13 dic (corrida Norte y San Miguelito del domingo).
 
-### B173 · San Miguelito — Local en alquiler en Panamá Juan Diaz CC Galapago 15-1429 am Teléfono Contacto 66004478 - LOA3327 · NUEVO
+### B173 · San Miguelito — Local en alquiler en Panamá Juan Diaz CC Galapago 15-1429 am Teléfono Contacto 66004478 - LOA3327
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** «CC Galapago», Juan Díaz según el título; probablemente Plaza Galápagos (Av. Domingo Díaz, frente a Villa Lucre), no confirmado
 - **Contacto:** 6600-4478
@@ -1651,7 +1651,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. El teléfono 6600-4478 sale del título de la ficha; no se sabe si es del dueño o de un corredor. Probablemente es un aviso viejo (código LOA3327, muy bajo frente a los LOA6xxxx recientes de Bienes Online): confirmar que siga vigente. No está confirmado que «CC Galapago» sea Plaza Galápagos. Hallado el 13 dic (corrida Norte y San Miguelito del domingo).
 
-### B174 · San Miguelito — LOCAL EN ALQUILER PLAZA CONQUISTADOR - FORTUNA · NUEVO
+### B174 · San Miguelito — LOCAL EN ALQUILER PLAZA CONQUISTADOR - FORTUNA
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza Conquistador, Fortuna, Villa Lucre (según la URL)
 - **Contacto:** abrir el anuncio para ver el teléfono
@@ -1659,7 +1659,7 @@
 - **Confirmar en la llamada:** área arrendable; alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. Área y precio en blanco porque el resumen no los ata a esta ficha. El número de Encuentra24 es anterior al del local 124 (32578435, 172 m² a US$2,300, ya en la base): puede ser una publicación vieja de ese mismo local o el de 170 m² que el resumen da por vencido. Preguntar si sigue vigente y si hay locales contiguos en planta baja. Sin anunciante ni teléfono en el resultado. Hallado el 13 dic (corrida Norte y San Miguelito del domingo).
 
-### B175 · San Miguelito — Se alquila local comercial en plaza el conquistador - P22281 · NUEVO
+### B175 · San Miguelito — Se alquila local comercial en plaza el conquistador - P22281
 - **Datos:** área n/d · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 3/9 puntos
 - **Ubicación:** Plaza El Conquistador (Villa Lucre o Av. Domingo Díaz; el resultado no da dirección)
 - **Contacto:** abrir el anuncio para ver el teléfono
