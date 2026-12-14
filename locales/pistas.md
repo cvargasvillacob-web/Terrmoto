@@ -630,3 +630,14 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Plaza 2.000 (Burunga, A de 225 m²):** volvió a salir en iCasas («Gran oportunidad…», ubicada en Cocolí). Sin administración localizable. Falta confirmar el precio (US$2,250 o US$3,500 + ITBMS) y la planta.
 - **Westland Mall:** US$27–50/m² y ya tiene supermercado. Descartado.
 - Sin avisos ni administración en Plaza Italia, Vacamonte, Nuevo Arraiján, Guadalupe, El Coco, Cerro Silvestre ni Juan D. Arosemena. Nuevo D: Plaza OnDGo (110 m², Galceb).
+
+## Este (corrida del 13 dic, ángulo administradoras de plazas)
+
+- **Plaza Villalobos (Pedregal):** el estudio ambiental de 2023 «Locales Comerciales Plaza Villalobos» (documentoesia.miambiente.gob.pa) trae el promotor y una persona de contacto con teléfono. Los datos están guardados aparte, fuera del repositorio (`locales/privado/`). Sin verificar: confirmarlos antes de llamar.
+- **Breslau Properties:** sus locales de Tocumen estarían **dentro de Megamall** (Nuevo Tocumen); en planta baja ofrece desde 90.47 m² a US$10/m² (Encuentra24 32967479). Si el A de 240 m² a US$3,600 es de Megamall, no sirve. Lo primero en la llamada es preguntar en qué plaza está.
+- **Plaza Tocumen:** es un P.H. de galeras y oficinas sobre la Vía Tocumen, no una plaza de barrio. Ofrece una galera de 525 m² en dos niveles a US$3,500.
+- **Plaza nueva en 24 de Diciembre «frente a la estación del metro»:** locales de 29 a 1,712 m², desde US$650, más de 500 estacionamientos. Puede ser la misma plaza de 37 locales cerca de Hospital del Este (kwobarrio 3646370). Preguntar si hay una unidad de 250-350 m² en planta baja.
+- **Los Pueblos:** «locales de 200 y 300 m², US$2,500», sin URL. Queda frente al Super Xtra Los Pueblos.
+- **Plaza comercial de Juan Díaz (Encuentra24 32586386):** un resumen le liga un local de 385 m² en dos niveles, sin precio. Abrir el aviso para ver la planta baja.
+- **IVASI 254 m²:** por cuarta vez un resumen da US$4,960, pero sale de un listado que agrupa varias unidades. Confirmarlo en la llamada.
+- Sin administradora ni contacto público: C.C. Pacora, Pacora Gardens, C.C. La Doña, Felipillo, Plaza Las Mañanitas, Altos de Tocumen y Nuevo Tocumen.
