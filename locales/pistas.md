@@ -666,3 +666,21 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Mis Provincias / Milla 8: sin avisos; los locales tienen inquilinos.
   - Los Andes / Pan de Azúcar: el de 207 m² de Los Andes Mall ahora muestra un mantenimiento de US$1,243.57 al mes.
   - Estación San Miguelito: nada en el rango.
+
+## Oeste (corrida del 14 dic, ángulo Justo & Bueno)
+
+- **Una sola llamada a Veral Real Estate cubriría varios avisos.** La sigla «(DR)» aparece en su aviso nuevo de Arraiján (US$500, varios locales) y en Encuentra24 32799024 (La Chorrera), 33067945 (Vista Alegre) y 32967601 (Costa Verde). Veral también lleva el de «Puente Sobre Autopista» en Vista Alegre (245 m² a US$2,700): si esos 245 m² son del local, sería un A.
+- **Plaza LG, Vista Alegre, 315 m²:**
+  - Hay tres precios: US$1,900 en Mitula, US$1,450 en iCasas y el que está guardado en la base.
+  - Si está en planta baja, sería un A barato.
+  - Primero preguntar la planta y después cuál precio rige.
+- **Bienes Online, 250 m² a US$4,000 (A):** el título dice «(DMFS)» y el resumen menciona luz y agua. Preguntar si van incluidas en el precio o si solo tiene esos servicios.
+- **Cerro Silvestre:**
+  - Mapcarta registra una «Plaza Mundial» (mapcarta.com/es/W384866062). Podría ser la plaza en preinauguración: verla en el recorrido.
+  - Paseo Arraiján, Local 9 (181 m² a US$1,814), es de 2011, así que probablemente no es esa plaza.
+- **Antiguos Justo & Bueno del Oeste, buscados por el nombre de la plaza:** Plaza Edén, Vista Mar, Valle Dorado, Galerías de Arraiján, City Plaza, Plaza Nuevo Chorrillo, Av. Rockefeller y PH Servicentro de Vacamonte. En ninguna apareció un local de 200 a 350 m² en planta baja.
+- **Siguen sin resolverse:**
+  - Plaza 2.000: el precio y la planta.
+  - Costa Verde 339 m²: la ficha propia.
+  - Barrio Balboa: si los dos locales contiguos suman ~300 m².
+  - A de El Coco (Id2781): si es alquiler o venta, y si cuesta US$2,400 o US$8,500.
