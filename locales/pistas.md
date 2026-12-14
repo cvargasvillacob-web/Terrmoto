@@ -641,3 +641,28 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Plaza comercial de Juan Díaz (Encuentra24 32586386):** un resumen le liga un local de 385 m² en dos niveles, sin precio. Abrir el aviso para ver la planta baja.
 - **IVASI 254 m²:** por cuarta vez un resumen da US$4,960, pero sale de un listado que agrupa varias unidades. Confirmarlo en la llamada.
 - Sin administradora ni contacto público: C.C. Pacora, Pacora Gardens, C.C. La Doña, Felipillo, Plaza Las Mañanitas, Altos de Tocumen y Nuevo Tocumen.
+
+## Norte y San Miguelito (corrida del 14 dic, ángulo Justo & Bueno)
+
+- **City Plaza El Crisol, bodega de 468.66 m² (B, Encuentra24 32666934):**
+  - 275.91 m² en planta baja y 192.75 m² de sótano, con elevador de carga, frente a la estación El Crisol.
+  - Un resumen da US$3,046 al mes, sin decir de qué aviso sale.
+  - Los avisos 33000182 y 33117742 y uno de Rent-A-House ofrecen la misma unidad: basta una llamada.
+  - En esa llamada, preguntar si es el antiguo Justo & Bueno G-17 y si está en el área de locales o en la industrial.
+- **Brisas Mall:**
+  - Ningún aviso dice que el local sea el antiguo Justo & Bueno.
+  - El de 341 m² sale a US$7,250–7,500 (~US$21–22/m², sobre el tope), y Encuentra24 lo marca como «ya no disponible».
+  - El de 253 m² («esquina, planta baja, US$5,000») puede ser una mezcla con el esquinero de 211 m².
+  - Una llamada a un corredor del mall aclara las dos cosas.
+- **Brisas del Golf «JG» (B, Encuentra24 32590145):** planta baja junto a PriceSmart, en Zárate, a US$23/m², sobre el tope. Falta el área.
+- **Plaza Galápagos:** US$15.50/m² con mantenimiento incluido. Tres locales contiguos de ~274 m² saldrían en ~US$4,250 al mes, dentro del presupuesto. Preguntarlo en la llamada a esa plaza.
+- **Paraíso, 260 m²:** lo publica Quality Properties Group, una agencia y no el dueño. Sigue sin saberse cuánto mide la planta baja.
+- **La Cabima, 280 m²:**
+  - está en la esquina de una plaza;
+  - el anunciante es una persona natural, quizás el dueño directo;
+  - sigue sin ficha propia (página 18 del listado de Encuentra24).
+- **Título suelto «Planta Baja – 288m² | Calle Transitada»:** puede ser el de 288 m² de La Gran Estación o uno distinto. Buscar el título exacto en la próxima corrida.
+- **Sin novedades:**
+  - Mis Provincias / Milla 8: sin avisos; los locales tienen inquilinos.
+  - Los Andes / Pan de Azúcar: el de 207 m² de Los Andes Mall ahora muestra un mantenimiento de US$1,243.57 al mes.
+  - Estación San Miguelito: nada en el rango.
