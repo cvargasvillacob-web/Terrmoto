@@ -684,3 +684,19 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Costa Verde 339 m²: la ficha propia.
   - Barrio Balboa: si los dos locales contiguos suman ~300 m².
   - A de El Coco (Id2781): si es alquiler o venta, y si cuesta US$2,400 o US$8,500.
+
+## Este (corrida del 14 dic, ángulo Justo & Bueno)
+
+- **«Plaza La Onda y El Fuerte», 24 de Diciembre (B, Encuentra24 32758542):**
+  - Unidades desde 19 m² (US$579). El aviso hermano 32758562 ofrece «desde 2,000 m²» a US$18,000.
+  - Queda frente a la estación Hospital del Este. Según el sitio de Grupo Raphael, El Fuerte abrió ahí en 2020, sobre la Interamericana.
+  - El supermercado El Fuerte es el ancla de la plaza, así que es competencia directa: medir la distancia antes de interesarse.
+- **Los avisos «La Onda y El Fuerte» parecen una sola serie** (32758390 La Chorrera, 32758412 Burunga, 32758542 y 32758562 en 24 de Diciembre). Puede que los publique una sola administradora (¿Century Administradora?).
+- **«Plaza de 29 a 1,712 m², desde US$650»: no usar esos números en una llamada.** Pueden venir mal leídos del aviso KAF de 289 m², que tiene 29 estacionamientos y US$650 de expensas. Mitula sí muestra 1,712 m² en dos plantas a US$16,500.
+- **Título «Planta Baja – 288m² | Calle Transitada»:** es Encuentra24 30698511, en San Francisco. US$5,500, fuera de zona. Descartado.
+- **Las Mañanitas:**
+  - El de 353 m² (31151971) solo tiene 187.30 m² en planta baja.
+  - Nuevo D: una ofibodega frente a la estación (32686481); un resumen da 344.74 m² a US$2,700.
+- **Antiguos Justo & Bueno del Este:** no hay avisos en Ciudad Radial, Tocumen ni Nuevo Tocumen (sin contar Megamall), La Doña ni Pacora Gardens. Hay que ir al sitio. Pacora Gardens se puede ver durante la Naviferia del IMA (14-19 dic).
+- **Plaza Tocumen:** solo ofrece oficinas: una de 20 m² a US$500 + US$50 y otra en el piso 1 a US$25/m².
+- **Siguen sin reaparecer:** 32061926 (Plaza Las Mañanitas) y 32586386 (Juan Díaz, 385 m²).
