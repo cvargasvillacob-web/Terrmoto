@@ -726,3 +726,27 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Colliers pan7000219.
   - La Cabima, 280 m².
 - **Sin plazas nuevas de 200-350 m² en el Norte.** Clayton Station Plaza (57 locales) queda fuera de zona.
+
+## Oeste (corrida del 15 dic, ángulo plazas nuevas)
+
+- **Veral, «Puente Sobre Autopista» (Vista Alegre): probablemente NO es un A.** Según Slideprop, los 245 m² son del terreno y el aviso es de alquiler o venta. El local podría ser el de 125 m² del título. En la llamada a Veral, preguntar primero cuántos m² techados tiene el local.
+- **Proyecta, tres plazas «en planificación»** (proyecta.com.pa/proyectos-comerciales), sin tamaños ni fecha:
+  - **Chorrera Downtown**, sobre la Av. de las Américas. Es la única de las tres en un barrio interior. Preguntarle a Proyecta por el tamaño de los locales y la fecha.
+  - **Galerías Costa Verde**, 12 locales, con Ricardo Pérez como ancla.
+  - **Paseo Montemadero.**
+- **Cerro Silvestre:**
+  - La plaza en preinauguración sigue sin nombre, y «Plaza Mundial» no dio resultados.
+  - La única plaza nueva registrada es «Locales Comerciales (Plaza Total)», de Naryken, S.A., con estudio ambiental de enero de 2025. No está confirmado que sea la misma.
+  - El aviso de Mitula lo publica un corredor, no el dueño.
+- **Montelimar Plaza:**
+  - Solo hay avisos de venta (44 locales desde 52-54 m², ~US$2,888/m²), con 153 estacionamientos.
+  - No salió precio de alquiler ni quién la comercializa.
+- **Plaza Vacamonte:** el estudio ambiental de Promotora La Ensenada, S.A. es de categoría I, de octubre de 2024, en el corregimiento de Vista Alegre (documentoesia 91889). Abrirlo a mano: desde aquí el sitio está bloqueado.
+- **Vista Alegre:** hay un estudio ambiental categoría I de «locales comerciales y vivienda» (consulweb.miambiente.gob.pa, DIRPO-IF-033/8874). Puede ser la plaza de 8 locales en dos plantas ya anotada.
+- **Datos sueltos, sin zona ni ficha, que no se cargaron:**
+  - Compreoalquile: un local de 300 m² en planta baja con frente a calle a US$3,900 y un esquinero de 300 m² a US$3,000, en el listado nacional.
+  - El Coco: 700 m² a US$4,200.
+  - Vacamonte: US$3,500 + ITBMS, sin área.
+- **Encuentra24 32444416 (379 m², Barrio Colón):** menciona oficinas ya divididas y estacionamiento subterráneo. Puede ser el mismo aviso de planta alta ref. 26-4928.
+- **Plaza LG (315 m²):** sigue sin saberse la planta. Los precios que han salido son US$1,450 en iCasas y US$1,900 en Mitula; la base no tiene precio guardado.
+- Sin anuncios nuevos en esta corrida.
