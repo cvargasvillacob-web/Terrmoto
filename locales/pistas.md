@@ -700,3 +700,29 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Antiguos Justo & Bueno del Este:** no hay avisos en Ciudad Radial, Tocumen ni Nuevo Tocumen (sin contar Megamall), La Doña ni Pacora Gardens. Hay que ir al sitio. Pacora Gardens se puede ver durante la Naviferia del IMA (14-19 dic).
 - **Plaza Tocumen:** solo ofrece oficinas: una de 20 m² a US$500 + US$50 y otra en el piso 1 a US$25/m².
 - **Siguen sin reaparecer:** 32061926 (Plaza Las Mañanitas) y 32586386 (Juan Díaz, 385 m²).
+
+## Norte y San Miguelito (corrida del 15 dic, ángulo plazas nuevas)
+
+- **Plaza Villa Zaita, locales #17 y 18: casi seguro NO suman 250 m².**
+  - El aviso de US$1,400 (Encuentra24 32962042) sale a US$17.66/m², o sea ~79 m².
+  - Acobir ofrece unidades de 79 y 86 m² a US$1,000.
+  - Juntos darían ~160-170 m². El «250 m² a US$1,400» del 13 dic fue una mezcla de avisos.
+  - Confirmarlo con BRCOT, pero ya no cuenta como A posible.
+- **A «Altos de Panamá»:** una tercera fuente (panama-real-estate) también da 196 m² a US$2,400. En la llamada probablemente baje a B.
+- **Plaza Signature, Brisas del Golf (B):** 200 m² a US$2,200 (~US$11/m²), en el listado de Inmopanama de San Miguelito.
+  - El precio es sospechosamente bajo: otros avisos de la plaza piden US$15–30/m².
+  - Confirmar la planta, si sigue disponible y si hay un local vecino libre.
+- **Plaza del Lago:** el espacio de 3,058 m² vuelve a estar en alquiler (Encuentra24 33381193, antes 31152710).
+  - En la llamada a UNESA (302-7238), preguntar qué negocio lo ocupaba.
+  - Eso puede aclarar si hay un Xtra en la plaza.
+- **Estudio ambiental 96441:** «Local Comercial» en la Transístmica, esquina con la Calle La Cabima (Alcalde Díaz). Abrir el PDF a mano para ver el tamaño, la fecha y el promotor.
+- **Terrazas de Villa Lucre (Rufina Alfaro):** estudio ambiental de categoría II.
+  - Prevé 6 edificios de vivienda y uno comercial de 3 niveles, con ~15 locales por nivel.
+  - El terreno se vendió y cambió el promotor.
+  - Falta saber si se construyó y si tiene locales contiguos en planta baja.
+  - Los PDF candidatos son 25748, 44754, 93483, 5068, 62261 y 92981.
+- **Siguen sin resolverse:**
+  - Villa Zaita «junto a El Fuerte» (33072705): abrir el aviso a mano.
+  - Colliers pan7000219.
+  - La Cabima, 280 m².
+- **Sin plazas nuevas de 200-350 m² en el Norte.** Clayton Station Plaza (57 locales) queda fuera de zona.
