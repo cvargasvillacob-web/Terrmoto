@@ -372,7 +372,7 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - «Minisuper Kenson», Urb. Nuevo Emperador, calle principal (agosto, probablemente Gaceta 30589).
   - Un minisúper en Barrio Balboa o El Coco, La Chorrera (mayo, probablemente Gaceta 30523).
   - «Mini Super Full Market», Urb. Buena Vista, Barrio Colón (marzo).
-  - «Minisuper Capital», San Isidro, calle Martin Luther King, Arraiján (abril).
+  - «Minisuper Capital», San Isidro, calle Martin Luther King, corregimiento Omar Torrijos (San Miguelito), no Arraiján (abril; Gaceta 30502).
 - Aviso sin enlace en «Las Ollas», La Chorrera: terreno en esquina con tres locales de ~75 m² a US$575 cada uno, ofrecidos para minisúper o bodega (resumen de Mitula de La Chorrera). Si son contiguos sumarían ~225 m² por ~US$1,725. Hay que buscar la ficha a mano.
 - Uni Plaza / Costa Verde, 210 m²: Mitula lo da a US$3,045, pero otro resumen asocia el mismo texto a US$4,000 + mantenimiento. Preguntarlo en la misma llamada.
 - Referencia de precio: Westland Mall tiene un local de 293.67 m² en planta baja; ahí se piden ~US$27–28/m². Es un mall grande, no sirve.
@@ -772,3 +772,26 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - El A del C.C. Pacora reapareció en Compreoalquile con unos 6 estacionamientos asignados.
   - El local de 470 m² de la Vía 24 de Diciembre estaría pasando la estación Altos de Tocumen.
 - **No hay plazas nuevas en el Este.** Pacora Gardens, Brisas de Pacora, Ciudad del Este y Hospital del Este no dieron preventas ni estudios ambientales recientes.
+
+## Norte y San Miguelito (corrida del 16 dic, ángulo «para supermercado»)
+
+- **Brisas del Golf, 308 m² en dos niveles, junto a la salida de una estación del Metro (B).** En Compreoalquile se anuncia para «retail, supermercados». Sin ficha propia: sale en los listados de San Miguelito de Encuentra24 y Compreoalquile.
+  - Precio confuso:
+    - Encuentra24 da US$1,500 + US$1 de mantenimiento (~US$4.9/m², muy bajo para la zona).
+    - Compreoalquile da US$255 de expensas, sin el alquiler.
+    - Mitula tiene una línea «Brisas del Golf / local US$3,600».
+  - Preguntar:
+    - cuánto mide la planta baja (si son ~154 m², no sirve);
+    - si queda junto a la estación de Brisas del Golf o a la de San Miguelito;
+    - que no sea el A de 300 m² del gimnasio a US$2,000.
+- **Los Andes, 300 m² de construcción en planta baja**, sobre el pasillo hacia el Metro y el Metrobús, a 330 m de la estación (listado de Mitula «andes»), sin precio. Probablemente es el C «Los Andes I» de iCasas (US$7,500). Preguntarlo en la llamada a Los Andes Mall.
+- **Los Andes Mall, 207 m²:** Casas24 da US$2,500 + US$359 de mantenimiento, frente a los US$4,000 + US$1,243.57 de la ficha 32580289. Puede ser el mismo aviso de Capital Bienes Raíces.
+- **Traspasos de minisúper en Omar Torrijos (San Miguelito):** «Mini Super Lovi» (Gaceta 30590, 14 ago 2026) y «Minisuper Capital» (Gaceta 30502, abril). Son traspasos del negocio, así que el local no queda libre. En el recorrido, ver si siguen abiertos y de qué tamaño son.
+- **Plaza Signature:** no salió la ficha del local de 200 m² a US$2,200. Puede haber confusión con «Plaza Signature Point» de la Vía España, que tiene 170 m² en planta baja a US$2,500.
+- **Plaza Villa Zaita:** 79 m² a US$1,400, con 20 estacionamientos. Confirma que los locales #17 y 18 no llegan a 250 m².
+- **Cuarto frío:** ningún local en alquiler del Norte lo tiene. Solo apareció una galera de 1,400 m² en San Pedro, Juan Díaz (B/.3,500), fuera de grupo.
+- **Siguen sin resolverse:**
+  - 33072705: Villa Zaita, «junto a El Fuerte».
+  - Colliers pan7000219.
+  - La Cabima, 280 m².
+  - Los dos locales de 115 m².
