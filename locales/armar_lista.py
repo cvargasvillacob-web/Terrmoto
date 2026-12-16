@@ -234,6 +234,8 @@ def fusionar(base, hallazgos, ahora):
     for h in hallazgos:
         if not h.get("url"):
             continue  # sin enlace no se puede comprobar ni llamar
+        # El buscador a veces devuelve URLs con espacios, que cortan el enlace en WhatsApp.
+        h["url"] = str(h["url"]).strip().replace(" ", "%20")
         k = clave(h)
         previo = indice.get(k)
         if previo is None:

@@ -795,3 +795,23 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Colliers pan7000219.
   - La Cabima, 280 m².
   - Los dos locales de 115 m².
+
+## Oeste (corrida del 16 dic, ángulo «para supermercado»)
+
+- **Nuevo A: «Alquilo Local Brisas del Golf Arraiján», 304 m² a B/.2,600 (~US$8.6/m²).** Se anuncia como ideal para restaurante, guardería o preescolar, «dividido en secciones», y lleva ~30 días publicado. Sale en el listado de Encuentra24 de Arraiján, sin ficha propia.
+  - Un resumen advierte que el área no está claramente ligada al precio. Confirmar primero el área techada y la planta.
+  - Un resumen lo ubica en Juan D. Arosemena, cerca de la vía principal.
+  - Hay un Super 99 en Brisas del Golf, y un aviso de 75 m² de Easy Land dice que está «en un centro comercial con supermercado». Medir la distancia antes de llamar.
+  - Comparar con el A de Rent-A-House PA 24-6302 (306 m²): el precio y la descripción no coinciden.
+- **Nuevo B: plaza en Guadalupe (La Chorrera), sobre la Interamericana.** Locales en planta baja desde 136 m² a US$11/m² de promoción (US$16/m² regular), con entrega inmediata e «ideal para minisúper».
+  - Preguntar si se pueden unir dos locales (~272 m²), cuánto dura la promoción, el nombre de la plaza y el contacto.
+- **Plaza 2.000 (Burunga):** todos los portales dan ahora US$2,250, y los US$3,500 + ITBMS no volvieron a salir.
+  - La publican C&M Bienes Raíces y Grupo Gestión Inmobiliario (5 estacionamientos).
+  - Una ficha dice «245 m² de terreno», no 225 m². La planta sigue sin confirmarse.
+- **Traspasos de minisúper (Gaceta Oficial):** son traspasos del negocio, no del local. Verlos en el recorrido.
+  - «Mini Super 14 Hora», corregimiento Juan D. Arosemena (Gaceta 30527, mayo de 2026).
+  - «Mini Super Félix», en Burunga (sin fecha).
+  - Un traspaso en Vista Alegre (Gaceta 30488), sin confirmar que sea un minisúper.
+- **La Marquesa (Arraiján):** un local de 248.25 m² en alquiler o venta, sin enlace. Plaza La Marquesa queda en la Vía Chapala.
+- **Sin novedades:** Plaza LG (la planta), Costa Verde 339 m², Barrio Balboa, el A de El Coco y la plaza de Cerro Silvestre.
+- **Arreglo:** `armar_lista.py` ahora codifica los espacios de las URL. El enlace del A nuevo venía con espacios y se cortaba en el mensaje de WhatsApp.
