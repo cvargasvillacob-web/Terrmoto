@@ -750,3 +750,25 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Encuentra24 32444416 (379 m², Barrio Colón):** menciona oficinas ya divididas y estacionamiento subterráneo. Puede ser el mismo aviso de planta alta ref. 26-4928.
 - **Plaza LG (315 m²):** sigue sin saberse la planta. Los precios que han salido son US$1,450 en iCasas y US$1,900 en Mitula; la base no tiene precio guardado.
 - Sin anuncios nuevos en esta corrida.
+
+## Este (corrida del 15 dic, ángulo plazas nuevas)
+
+- **Juan Díaz, Encuentra24 32586386 (B):** 385 m² en dos niveles a US$1,600 (~US$4.2/m², sospechosamente bajo), con 2 baños y 10 estacionamientos.
+  - El teléfono sale del resumen del buscador: verificarlo en el aviso antes de llamar.
+  - Falta saber cuánto mide la planta baja y confirmar el precio.
+- **Plaza Las Mañanitas, Encuentra24 32061926:** son 53.97 m² en planta alta a US$550, así que pasa a D. Probablemente es la misma unidad que 32081408.
+- **Plaza Las Mañanitas, 353 m² (31151971):** Galceb también lo publica (10256557, US$7,500). Es otra vía para preguntar por los locales de esa plaza.
+- **Megamall (Nuevo Tocumen):** un resumen habla de un local de 244 m² en planta baja «cerca de la entrada del Super 99» (CZ Real Estate, US$4,200).
+  - Si hay un Super 99 en Megamall, es competencia para Plaza Nuevo Tocumen y para el A de Breslau, si ese local está en Megamall.
+- **C.C. La Doña:** 300 m² en planta baja a US$7,000 (~US$23/m²), sin enlace. Dentro del centro comercial los precios pasan el tope.
+- **IVASI:**
+  - El local de 254 m² de Altos de Tocumen sigue sin precio.
+  - Su sitio solo muestra Plaza La Siesta (122 m², nuevo D, probablemente viejo) y una venta de 136 m² en Plaza Santa Fe.
+  - Preguntar por todo en una sola llamada.
+- **Esquineros de Pedregal:** sin aclarar.
+  - El de 315 m² (32952373) dice «apto para minimercado», pero sin la medida de la planta baja.
+  - Un resumen cita, sin enlace, otro esquinero de dos niveles de 360 m² a US$3,800 en la zona; puede ser otra versión del mismo local.
+- **Coincidencias probables, sin confirmar:**
+  - El A del C.C. Pacora reapareció en Compreoalquile con unos 6 estacionamientos asignados.
+  - El local de 470 m² de la Vía 24 de Diciembre estaría pasando la estación Altos de Tocumen.
+- **No hay plazas nuevas en el Este.** Pacora Gardens, Brisas de Pacora, Ciudad del Este y Hospital del Este no dieron preventas ni estudios ambientales recientes.
