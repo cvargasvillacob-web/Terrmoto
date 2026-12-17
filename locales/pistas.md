@@ -836,3 +836,24 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - La Doña, 273 m² (dos locales unidos) a US$6,850, ~US$25/m², sobre el tope.
   - El edificio de Ferra en Felipillo, 699 m² a US$1,900.
 - **Siguen sin aclarar:** Juan Díaz 32586386, si el A de Breslau está en Megamall, y la ficha del local de Tocumen en el edificio de más de 400 apartamentos.
+
+## Norte y San Miguelito (corrida del 17 dic, ángulo Justo & Bueno)
+
+- **Nuevo A poco firme en City Plaza El Crisol: «Local» de 341.25 m² a US$5,119 + US$426 de mantenimiento (~US$15/m²), de Regency Properties.**
+  - Regency no dice la planta.
+  - Otro aviso de «341 m²» cobra «planta baja 35 por metro, planta alta 15 por metro». US$15 × 341.25 da US$5,119, casi exacto, así que puede ser planta alta.
+  - La URL dice «bodega» y el aviso tiene entre 3 y 9 meses.
+  - Lo primero en la llamada: la planta.
+- **Regency Properties administra City Plaza El Crisol** (cityplaza.regency.com.pa). Una sola llamada cubre:
+  - el local de 341.25 m²;
+  - la bodega de 468.66 m² (275.91 m² en planta baja), que ahora tiene precio: US$3,046 + US$585 de mantenimiento;
+  - la pregunta de cuál fue el Justo & Bueno G-17.
+  - Además, junto a la salida del Metro hay locales de 85 a 110 m² en planta baja a ~US$1,700 (SMC 9485072).
+- **Brisas del Golf, 308 m²:** la plaza queda «al lado de la salida de la estación». Probablemente es la estación Brisas del Golf (Línea 2), no la de San Miguelito. Siguen sin saberse el precio y cuánto mide la planta baja.
+- **Signature Plaza:** se divide en locales de ~110 m² (Easyland: 109.90 m² a US$1,701 y 109.35 m² a US$1,648). Los «200 m² a US$2,200» podrían ser dos locales unidos. Preguntar por dos contiguos.
+- **Villa Zaita «300 m² cerca del Metro»:** son casas (panama-real-estate 65228, ya no disponible; Galceb 10259925). De ahí salió la confusión con el 33072705, que sería de 100 m² a US$2,500.
+- **Plaza del Lago, 3,058 m² (33381193):** un resumen dice «ya no disponible», sin aclarar si se refiere a esta ficha o a la vieja.
+- **Sin locales nuevos:**
+  - Plaza Villa Zaita: solo terrenos.
+  - Los Andes / Pan de Azúcar.
+  - Mis Provincias / Milla 8: solo locales de ~130 m².
