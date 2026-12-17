@@ -815,3 +815,24 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **La Marquesa (Arraiján):** un local de 248.25 m² en alquiler o venta, sin enlace. Plaza La Marquesa queda en la Vía Chapala.
 - **Sin novedades:** Plaza LG (la planta), Costa Verde 339 m², Barrio Balboa, el A de El Coco y la plaza de Cerro Silvestre.
 - **Arreglo:** `armar_lista.py` ahora codifica los espacios de las URL. El enlace del A nuevo venía con espacios y se cortaba en el mensaje de WhatsApp.
+
+## Este (corrida del 16 dic, ángulo «para supermercado»)
+
+- **IVASI «254 m²»:** casi seguro es su esquinero de La Doña, no uno de Altos de Tocumen.
+  - Mide 204.80 m² más un altillo de 50 m².
+  - Los US$4,960 serían US$4,500 de alquiler + US$460.80 de mantenimiento.
+  - La planta baja queda bajo los 220 m², y la ficha tiene ~807 días.
+  - El registro de Mitula sería el mismo local. En la llamada a IVASI, confirmar si sigue disponible.
+- **Esquinero de Pedregal de 265 m²:** panama-real-estate lo publica (fichas 69232 y 69233) a **US$3,500**, no a US$3,000, en planta baja con mezanine y cuarto frío, «para minimercado». Puede ya no estar disponible. Sigue sin saberse si es el mismo que el de 315 m².
+- **Pedregal, «Golden Frog» (B, Encuentra24 31411192):**
+  - 300 m² de construcción a US$950 (~US$3.2/m², sospechoso), con trifásica y 2 estacionamientos.
+  - Lo sugieren para taller o bodega, y lo publicaron el 18 mar 2026: puede estar vencido o no ser un local de venta.
+- **Nuevo Tocumen, 150 m², «ideal para Mini Super»:** está en planta baja sobre la vía principal, pasando la estación Altos de Tocumen. Sigue en D por el área.
+- **A de Las Mañanitas (369.6 m²):** un resumen sin enlace lo atribuye a CZ Real Estate y lo ubica en planta baja del PH Las Mañanitas, junto a la estación. Eso choca con la nota del Parque Logístico San Carlos: preguntar dónde queda.
+- **Traspasos de minisúper (Gaceta Oficial), para el recorrido:**
+  - «Mini Super Lesley», corregimiento de Juan Díaz (Gaceta 30494, 31 mar 2026). Puede ser el «minisúper de Pedregal» ya anotado.
+  - «Mini Super Elisa NG», Nuevo Tocumen (Gaceta 30304, jun 2025).
+- **Reaparecieron sin URL propia:**
+  - La Doña, 273 m² (dos locales unidos) a US$6,850, ~US$25/m², sobre el tope.
+  - El edificio de Ferra en Felipillo, 699 m² a US$1,900.
+- **Siguen sin aclarar:** Juan Díaz 32586386, si el A de Breslau está en Megamall, y la ficha del local de Tocumen en el edificio de más de 400 apartamentos.

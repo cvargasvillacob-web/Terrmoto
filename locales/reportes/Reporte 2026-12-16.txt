@@ -1,8 +1,8 @@
 *Locales para supermercado de 250 m²*
 Reporte del 16 dic 2026
 
-En seguimiento: 245 anuncios (32 A · 182 B · 31 C)
-Nuevos en las últimas 24 horas: 3
+En seguimiento: 246 anuncios (32 A · 183 B · 31 C)
+Nuevos en las últimas 24 horas: 4
 
 *Prioridad A: llamar primero (32)*
 1. Pacora — Locales en Centro Comercial Pacora (ID 13263) - US$4,503 USD
@@ -102,7 +102,10 @@ Nuevos en las últimas 24 horas: 3
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (2)*
+*Otros nuevos, con datos por confirmar (3)*
+• Pedregal — Commercial Space for Rent in Pedregal, Golden Frog, 300m2
+   300 m² · US$950/mes · US$3.2/m² · NUEVO
+   https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/commercial-space-for-rent-in-pedregal-golden-frog-300m2/31411192
 • San Miguelito — Local de 308 m² en dos niveles en Brisas del Golf, junto a la salida…
    308 m² · US$1,500/mes · US$4.9/m² · NUEVO
    https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/prov-panama-san-miguelito
