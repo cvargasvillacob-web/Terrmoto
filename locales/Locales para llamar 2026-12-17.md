@@ -1,6 +1,6 @@
 # Locales para llamar — 2026-12-17
 
-361 anuncios revisados: 33 de prioridad A, 183 de prioridad B, 31 de prioridad C y 114 descartados. Actualizado el 17 dic a las 05:02 (hora de Panamá).
+361 anuncios revisados: 33 de prioridad A, 183 de prioridad B, 31 de prioridad C y 114 descartados. Actualizado el 17 dic a las 06:35 (hora de Panamá).
 
 > Los datos salen de resultados del buscador web, no de la lectura del anuncio completo (los portales bloquean el acceso automatizado). Área, precio y vigencia deben confirmarse al abrir el anuncio y en la llamada.
 
