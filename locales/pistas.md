@@ -857,3 +857,19 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Plaza Villa Zaita: solo terrenos.
   - Los Andes / Pan de Azúcar.
   - Mis Provincias / Milla 8: solo locales de ~130 m².
+
+## Oeste (corrida del 17 dic, ángulo Justo & Bueno)
+
+- **La Marquesa Plaza (Nuevo Emperador, vía a Chapala):**
+  - West Developers dice que queda «frente al Super 99 de Brisas del Golf» y tiene más de 50 locales. Un aviso de Mercado Libre le da como anclas a Xtra y Titán, con locales de 96 a 250 m² en tres plantas.
+  - Nuevo B: local de 248.25 m² en alquiler o venta, sin precio ni planta (listado de Encuentra24 de Arraiján).
+  - Pesa en contra para este B y para el A de 304 m² de Brisas del Golf, Arraiján. Medir la distancia al Super 99 y al Xtra en el recorrido antes de llamar.
+- **Esquinero de La Chorrera frente a la Autopista (B):** 351.90 m², con 238.77 m² en planta baja y ~113 m² de mezanine (Mitula, «Opción #2»).
+  - El precio de US$4,000 + US$2.50/m² de mantenimiento no está claramente ligado a esta opción.
+  - Queda en la Autopista, no en un barrio interior. Ahí están El Machetazo, B-sí y Xtra.
+- **Plaza LG (315 m²): probablemente se descarta.** El aviso de Mitula pide B/.1,450 + US$150 de administración, en planta alta y con 108 m² de construcción. Es la segunda vez que sale planta alta. Preguntar la planta y los m² techados antes de descartarlo.
+- **Local de 550 m² en Juan D. Arosemena / Vista Alegre (C):** tiene tres precios: US$1,800 en Mitula, US$4,500 en Encuentra24 y US$5,000 en Iverpa. Preguntar cuál rige y si se puede alquilar una parte.
+- **Plaza 2.000:** «sin gastos de administración». La planta sigue sin confirmarse.
+- **Aviso «para mini market» de Nuevo Arraiján (US$4,000):** un resumen habla de 60 m², sin confirmar que sea este aviso.
+- **Justo & Bueno en plazas de barrio del Oeste:** ninguna tiene un local libre de 200 a 350 m² en planta baja. Se buscaron La Marquesa, Plaza Total y Plaza Mundial, Juan D. Arosemena, Burunga, El Coco y Guadalupe.
+- **Cerro Silvestre:** ningún portal nombra Plaza Total ni Plaza Mundial. La plaza en preinauguración solo se va a poder identificar en el recorrido.
