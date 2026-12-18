@@ -894,3 +894,24 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Plazas de Altos de Tocumen sobre la Vía 24 de Diciembre.
   - Pacora centro y Plaza Más Santa Fe.
   - Plaza Villalobos: solo un local de 157 m² en obra gris, sin precio.
+
+## Norte y San Miguelito (corrida del 18 dic, ángulo plazas nuevas)
+
+- **Plaza Nueva, La Cabima, Vía Caimitillo (B):** «locales comerciales» a US$15/m² (listado de Encuentra24 de Chilibre; también en Trovit).
+  - Una tarjeta muestra 100 m² a US$1,500, sin confirmar que sea de este aviso.
+  - Con locales contiguos de 250 a 300 m² saldría en ~US$3,750–4,500.
+  - No se sabe si es una obra nueva. Antes de llamar, medir la distancia al Super 99 de La Cabima.
+- **Plaza Zaita (Proyecta):** 19 locales de 76 y 95 m², con Farmacias Arrocha como ancla y 133 estacionamientos, frente a la estación de Villa Zaita (Línea 1). La página no tiene fecha.
+  - Tres locales contiguos de 95 m² darían ~285 m².
+  - Preguntar a Proyecta si quedan contiguos en planta baja.
+- **Tiendas del Pueblo, tiendas estatales de comida básica a precio subsidiado:**
+  - una en el Mercado Municipal de Alcalde Díaz (inaugurada en mayo de 2026);
+  - otra en los Silos de Pan de Azúcar.
+  - Son competencia directa del formato en esas dos zonas.
+- **Brisas del Golf, 308 m²:**
+  - El buscador sigue sin poder ligar los US$1,500 a esta unidad.
+  - En el listado de Mitula hay un local «en planta baja dos niveles», con estacionamiento y A/A, que puede ser el mismo.
+  - La estación Brisas del Golf (Línea 2) queda sobre la Av. Domingo Díaz, junto a la Av. Paulo Zárate.
+- **Villa Zaita «junto a El Fuerte» (33072705): casi resuelto.** Son 100 m² a US$2,500, fuera de rango. La versión de 300 m² no aparece en ninguna parte.
+- **Sin aclarar:** la planta del local de 341.25 m² de City Plaza (Regency) y el local de 280 m² de La Cabima.
+- **Sin plazas nuevas útiles** en los proyectos residenciales de Las Cumbres, Villa Zaita y Chilibre, ni en las páginas de constructoras.
