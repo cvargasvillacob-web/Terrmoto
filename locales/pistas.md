@@ -915,3 +915,22 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Villa Zaita «junto a El Fuerte» (33072705): casi resuelto.** Son 100 m² a US$2,500, fuera de rango. La versión de 300 m² no aparece en ninguna parte.
 - **Sin aclarar:** la planta del local de 341.25 m² de City Plaza (Regency) y el local de 280 m² de La Cabima.
 - **Sin plazas nuevas útiles** en los proyectos residenciales de Las Cumbres, Villa Zaita y Chilibre, ni en las páginas de constructoras.
+
+## Oeste (corrida del 18 dic, ángulo plazas nuevas)
+
+- **Súper Xtra nuevo en Vista Alegre:** Panamá América informa de una sucursal de US$5 millones y 120 empleos. Según un resumen, abrió el 10 dic en Plaza Vista Alegre, junto a la estación del Metro; el año no está confirmado.
+  - Proyecta describe Plaza Vista Alegre con ~45 locales y el Xtra como ancla.
+  - Si ya opera, pesa en contra de todos los locales de esa plaza en la base (33129598 y de 32826015 a 32826022).
+  - Confirmarlo en el recorrido.
+- **La Espiga / Plaza Milenio, La Chorrera (B):** dos locales iguales que suman ~200 m², a US$2,000 (Grupo Gestión Inmobiliario 5895727). Queda bajo el rango aceptable.
+  - Plaza Milenio está sobre la Interamericana, en Guadalupe (Infoguía). Puede ser la plaza de Guadalupe «desde 136 m² a US$11/m²».
+  - Una sola llamada a Grupo Gestión puede cubrir ambas: preguntar si los locales son contiguos, en qué planta están y el nombre de la plaza.
+- **Esquinero de 351.90 m² en la Autopista:** son 238.77 m² en planta baja + 113.13 m² de mezanine. El precio de esa opción sigue sin aclararse.
+- **La Marquesa:**
+  - En el mismo listado hay otra unidad a B/.908 en planta alta.
+  - Capital Bienes Raíces también lista locales en esa plaza; sirve como otra vía de contacto.
+  - Siguen sin saberse el precio y la planta del local de 248.25 m².
+- **Burunga, «frente a la futura estación» de la Línea 3:** locales de 43, 80 y 100 m² (US$350, 500 y 700). Si son contiguos sumarían ~223 m² por ~US$1,550. Sin URL propia.
+- **Delta MetroPark (Proyecta):** en construcción, 784 m² en 5 locales, uno más grande, con gasolinera Delta. Está «junto al Corredor Sur», o sea probablemente en el Este: revisarlo en esa corrida.
+- **Sin plazas nuevas de barrio en el Oeste.** En Burunga y Nuevo Arraiján solo hay terrenos «para plaza comercial».
+- El aviso de «250 m² de terreno y 500 m² de construcción» a US$2,500 es de Barrio Sur, en la ciudad de Colón. No es de la zona.
