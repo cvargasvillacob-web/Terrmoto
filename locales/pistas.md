@@ -873,3 +873,24 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Aviso «para mini market» de Nuevo Arraiján (US$4,000):** un resumen habla de 60 m², sin confirmar que sea este aviso.
 - **Justo & Bueno en plazas de barrio del Oeste:** ninguna tiene un local libre de 200 a 350 m² en planta baja. Se buscaron La Marquesa, Plaza Total y Plaza Mundial, Juan D. Arosemena, Burunga, El Coco y Guadalupe.
 - **Cerro Silvestre:** ningún portal nombra Plaza Total ni Plaza Mundial. La plaza en preinauguración solo se va a poder identificar en el recorrido.
+
+## Este (corrida del 17 dic, ángulo Justo & Bueno)
+
+- **A de Las Mañanitas (32519383): queda en el Parque Logístico San Carlos.** Se republicó como Encuentra24 33211044 (ref. 26ML8624). El aviso de CZ Real Estate «en el PH Las Mañanitas, junto a la estación» es otro y no trae área. Sigue en A; falta confirmar que tenga frente comercial.
+- **Esquinero de Pedregal:**
+  - Galceb 10350953 lo sigue ofreciendo a US$3,000; panama-real-estate (69232/69233) lo marca como no disponible. Preguntar primero si sigue libre.
+  - Es más probable que sea el mismo de 315 m² (32952373): la descripción y la numeración de referencias son casi iguales. La planta baja sigue sin medida.
+  - El esquinero de 360 m² a US$3,800 es Cerro Viento (30777362), que ya está en la base.
+- **Juan Díaz, Encuentra24 32586517 (B):** 416 m² en 2 niveles a US$4,000, con 208 m² por planta. La planta baja no llega a 220 m².
+- **PH Metro City, Las Mañanitas (B, 31969295):** sin área ni precio. Puede estar cerca de la estación; probablemente es de 2025.
+- **C.C. La Doña (C):** 300 m² en planta baja, en la fachada, a US$7,000 (~US$23/m²), en el listado de Casas24. Puede ser el antiguo Justo & Bueno junto a Do It Center. Pasa el tope.
+- **Plaza El Trébol (Pacora), antiguo Justo & Bueno:** solo hay un local de 140 m² a US$2,200 (Bienes Online LOA61948, D). En el recorrido, preguntar si hay locales contiguos libres.
+- **A de Mitula «250 m² a US$1,200» (Juan Díaz / Plaza Galápagos):** podría ser una plaza con unidades «desde 54 m²» en planta baja y alta. Confirmarlo antes de tratarlo como A.
+- **Los Pueblos:** locales en planta baja de 80 a 350 m²; el de 350 m² cuesta US$7,200 (~US$20.6/m²). Sin URL, y queda frente al Super Xtra.
+- **Portal por revisar:** Cari Casas (casas.caripanama.com) tiene un listado de locales en Pacora.
+- **Sin avisos:**
+  - Felipillo y Nuevo Belén.
+  - Plaza Canaima: el buscador solo devuelve la de Obarrio.
+  - Plazas de Altos de Tocumen sobre la Vía 24 de Diciembre.
+  - Pacora centro y Plaza Más Santa Fe.
+  - Plaza Villalobos: solo un local de 157 m² en obra gris, sin precio.
