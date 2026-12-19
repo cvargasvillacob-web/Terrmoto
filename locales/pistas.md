@@ -934,3 +934,19 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Delta MetroPark (Proyecta):** en construcción, 784 m² en 5 locales, uno más grande, con gasolinera Delta. Está «junto al Corredor Sur», o sea probablemente en el Este: revisarlo en esa corrida.
 - **Sin plazas nuevas de barrio en el Oeste.** En Burunga y Nuevo Arraiján solo hay terrenos «para plaza comercial».
 - El aviso de «250 m² de terreno y 500 m² de construcción» a US$2,500 es de Barrio Sur, en la ciudad de Colón. No es de la zona.
+
+## Este (corrida del 18 dic, ángulo plazas nuevas)
+
+- **Delta MetroPark (Proyecta):** queda en Juan Díaz, «junto al Corredor Sur, a la altura de Metro Park», y está en construcción.
+  - Unos 784 m² en 5 locales: dos franquicias, dos tiendas de conveniencia, «una tienda de mayor tamaño» y la gasolinera Delta.
+  - No se publican el área del local grande, el promotor, la fecha ni los precios.
+  - En contra: dos tiendas de conveniencia en la misma plaza y un sitio pensado para quien pasa en carro, no para barrio a pie. Zona oportunista.
+  - Si se llama a Proyecta, preguntar cuánto mide la tienda grande.
+- **Gran Plaza Tocumen (24 de Diciembre):** según la constructora PCG sigue en movimiento de tierra y fundaciones, sin fecha de apertura. Preguntar si hay locales contiguos en planta baja en preventa o prealquiler.
+- **Parque Logístico San Carlos (Las Mañanitas):** Newmark lo publica como «Industrial - for Lease» sobre la Av. José María Torrijos, y Colliers lista unidades de 52.80 a 370 m². Es un indicio en contra del frente comercial del A 32519383/33211044. Entró un B de la misma serie (33157007), sin área ni precio. No llamarlos primero.
+- **PH Metro City (31969295):** son locales de ~71-82 m² en planta baja a unos US$900 (Casas24 da 121 m², 81 en planta baja). Solo serviría juntando 3 o 4 contiguos.
+- **Plaza del Este Center (Llano Bonito, Juan Díaz):** galera con local de 550 m² y local de 90 m² en planta baja sobre la vía (ambos D). Preguntar si hay locales contiguos en planta baja que sumen 220-400 m².
+- **24 de Diciembre, plaza de El Fuerte:** el aviso de Capital Bienes Raíces 4408591 (US$1,800) cita 36 m². D.
+- **Sin aclarar:** Breslau 240 m² (no aparece en Megamall) y el esquinero de Pedregal (Galceb 10350953, no reapareció).
+- **Cari Casas, Pacora:** unos 12 avisos, casi todos de 2021 a 2023, ninguno de 220-400 m².
+- **Sin plazas nuevas** en Ciudad del Este, Brisas de Pacora, Altos de Tocumen ni Nuevo Tocumen.
