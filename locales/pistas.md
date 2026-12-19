@@ -950,3 +950,24 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Sin aclarar:** Breslau 240 m² (no aparece en Megamall) y el esquinero de Pedregal (Galceb 10350953, no reapareció).
 - **Cari Casas, Pacora:** unos 12 avisos, casi todos de 2021 a 2023, ninguno de 220-400 m².
 - **Sin plazas nuevas** en Ciudad del Este, Brisas de Pacora, Altos de Tocumen ni Nuevo Tocumen.
+
+## Norte y San Miguelito (corrida del 19 dic, ángulo «para supermercado»)
+
+- **Ningún local en alquiler del grupo menciona minisúper, abarrotería, autoservicio, trifásico ni cuarto frío.** Solo salió una galera con 2 cuartos fríos en Las Cumbres (no sirve, sin enlace propio). Fuera de grupo: un local en Juan Díaz «ideal para minisúper» y un antiguo supermercado de 1,860 m² en Carrasquilla.
+- **Villa Zaita, local a US$3,500 (B, listado de iCasas de Las Cumbres):** sin área; encaja si mide ~233-437 m².
+  - En ese listado hay un aviso, sin saber cuál, que dice «en la plaza hay una politica que no se puede instalar un...». Preguntar si la plaza tiene exclusividades o prohíbe supermercados.
+  - Antes de llamar, descartar que sea un aviso de Villa Zaita que ya está en la base.
+- **Los Andes Mall:**
+  - 292 m² en el «PH Centro Comercial Los Andes» (B). Un resumen da US$3,796 (~US$13/m²), sin confirmar. Puede ser el mismo local de 290 m² de BienesOnLine y D&K Realty.
+  - El de 290 m² ahora figura como de Grupo D&K Realty. Un resumen le da US$2,500, que choca con los US$7,000-8,000 de la ficha de D&K. Si fueran US$2,500, pasaría a A.
+  - 186 m² en Compreoalquile (B), fuera de rango.
+  - Todos parecen estar dentro del mall, que el criterio excluye. Una sola llamada a Los Andes Mall los cubre.
+- **City Plaza El Crisol:** reapareció la bodega 33117742 (US$3,046, ref. LR26-3554, fecha «12/10/2026»). Sigue sin saberse la planta del local de 341.25 m².
+- **Brisas del Golf, 308 m²:** en Mitula hay un local «en planta baja de dos niveles» con «tres espacios arriba». Si es el mismo, la planta alta está dividida y la sala de ventas sería solo la planta baja. Siguen sin aclararse el precio y el área de la planta baja.
+- **Tiendas del Pueblo, Alcalde Díaz:** está dentro del Mercado Municipal de Alcalde Díaz (~2 ha, ~60 locales). Se inauguró el 22 may 2026, atiende unas 3,000 personas al día y es la tienda n.º 14 del IMA.
+  - El IMA proyecta pasar de 14 a 21 tiendas (Telemetro, 4 jun 2026); La Estrella dice que abrirán diez en 2026. Es competencia subsidiada que puede llegar a otras zonas del proyecto.
+  - A favor: según La Prensa, el mercado recibe pocos visitantes.
+  - En fiestas abre de 7:00 a 16:00 y cierra el 25 dic y el 1 ene (Telemetro, 9 dic 2026). Tenerlo en cuenta para el recorrido.
+- **Uso de suelo en Alcalde Díaz:** una consulta pública del Municipio en 2017 aprobó uso C-1 para un proyecto cuyo local principal es un minisúper. Es otro terreno, pero sirve de precedente para la pregunta de uso de suelo.
+- **Sin aclarar:** La Cabima 280 m² (solo salió Plaza Nueva a US$15/m², captura vieja), Altos de Panamá (196 o 296 m²) y los dos locales de 115 m².
+- Sin anuncios nuevos en Gonzalillo, Alcalde Díaz, Las Cumbres, Villa Lucre ni Brisas del Golf.
