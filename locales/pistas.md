@@ -971,3 +971,30 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Uso de suelo en Alcalde Díaz:** una consulta pública del Municipio en 2017 aprobó uso C-1 para un proyecto cuyo local principal es un minisúper. Es otro terreno, pero sirve de precedente para la pregunta de uso de suelo.
 - **Sin aclarar:** La Cabima 280 m² (solo salió Plaza Nueva a US$15/m², captura vieja), Altos de Panamá (196 o 296 m²) y los dos locales de 115 m².
 - Sin anuncios nuevos en Gonzalillo, Alcalde Díaz, Las Cumbres, Villa Lucre ni Brisas del Golf.
+
+## Oeste (corrida del 19 dic, ángulo «para supermercado»)
+
+- **Súper Xtra de Plaza Vista Alegre: confirmado.** Abrió el jueves 10 dic 2026 (en 2025 el 10 dic cayó miércoles), con US$5 millones, 120 empleos, autopago y Xtra Farma. Fuentes: Panamá América, Telemetro, Metro Libre y Día a Día.
+  - Pesa en contra de todos los locales de esa plaza y de los alrededores de la estación de Vista Alegre: 33129598 y de 32826015 a 32826022. Solo 33129598 y 32826016 llevan la nota en la base; el resto queda marcado aquí.
+- **Nuevo B en Nuevo Arraiján:** «GRAN OPORTUNIDAD… NUEVO ARRAIJAN 200MTS», 200 m² a US$2,200 (listado de iCasas de Arraiján, sin ficha propia). Queda bajo los 220 m².
+  - Faltan la planta, el anunciante y si incluye ITBMS.
+  - El título tiene el estilo de GGI, que ya tiene en la base un local de 222.49 m² en «Sector 9, Burunga» al mismo precio. Puede ser un duplicado.
+- **Una sola llamada a Grupo Gestión Inmobiliario (GGI) cubre 6 o 7 registros del Oeste:**
+  - La Espiga: 5895727 y 5871736.
+  - El local de 250 m² «DMFS», que ahora sale en Barrio Colón.
+  - Plaza 2.000 (225 m², US$2,250; ninguna ficha dice la planta).
+  - Sector 9 (222.49 m²). Preguntar si queda junto a Westland Mall.
+  - Juan D. Arosemena (310 m²).
+  - Posiblemente el nuevo de 200 m².
+- **Plaza Milenio / La Espiga:**
+  - Nada la liga a la plaza de Guadalupe «desde 136 m² a US$11/m²». Los precios de GGI rondan US$7-10/m².
+  - La ficha 5895727 dice 200 m² de construcción y 10 estacionamientos, pero también menciona 114 m². Preguntar el área real.
+  - iCasas pone otro local de GGI de La Espiga en El Coco.
+- **Westland Mall, 290 m²:** Mitula lo da ahora a US$1,910, no a US$4,350. Mitula llama «Sector 9» a las unidades del mall, lo que confirma que el local está dentro del mall y no sirve.
+- **La Chorrera Centro, 250 m²:** el de Compreoalquile y el «250MTS (DMFS)» de GGI parecen el mismo (250 m², 1 baño, 7 estacionamientos). Un resumen da US$4,200, sin confirmar.
+- **Traspasos de minisúper:** el de «Mini Super Félix» (Burunga) se hizo el 29 ene 2026 y conserva el nombre, así que probablemente sigue abierto. Los de El Coco y Nuevo Emperador (agosto) parecen los ya anotados el 5 dic.
+- **Sin aclarar:**
+  - Brisas del Golf (Arraiján), 304 m². El aviso puede estar vencido, porque los «30 días» se cuentan desde que se rastreó la página.
+  - Esquinero de 351.90 m² en la Autopista.
+  - La Marquesa, 248.25 m².
+- **Ángulo del sábado:** ningún local del Oeste menciona abarrotería, autoservicio, antiguo supermercado, cuarto frío, trifásico ni extractores. Solo salieron galeras trifásicas en La Chorrera.
