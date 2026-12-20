@@ -1,8 +1,8 @@
 *Locales para supermercado de 250 m²*
 Reporte del 19 dic 2026
 
-En seguimiento: 259 anuncios (33 A · 194 B · 32 C)
-Nuevos en las últimas 24 horas: 5
+En seguimiento: 260 anuncios (33 A · 194 B · 33 C)
+Nuevos en las últimas 24 horas: 6
 
 *Prioridad A: llamar primero (33)*
 1. Pacora — Locales en Centro Comercial Pacora (ID 13263) - US$4,503 USD
@@ -105,7 +105,7 @@ Nuevos en las últimas 24 horas: 5
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (5)*
+*Otros nuevos, con datos por confirmar (6)*
 • Nuevo Arraiján — GRAN OPORTUNIDAD, ALQUILO LOCAL EN ARRAIJAN NUEVO ARRAIJAN 200MTS
    200 m² · US$2,200/mes · US$11/m² · NUEVO
    https://www.icasas.com.pa/alquiler/locales/arraijan
@@ -121,5 +121,8 @@ Nuevos en las últimas 24 horas: 5
 • San Miguelito — Local comercial de 186 m² en Los Andes (listado de Compreoalquile de…
    186 m² · NUEVO
    https://www.compreoalquile.com/locales-comerciales-en-los-andes-ciudad-de-panama.html
+• Brisas del Golf (el aviso dice Juan Díaz) — Alquilo Local Comercial Juan Diaz Vía Principal - US$5,650 USD
+   226 m² · US$5,650/mes · US$25/m² · NUEVO
+   https://capital-bienesraices.com/local-alquiler-ciudad-de-panama/2317207
 
 _Datos tomados del buscador web: confirmar área, precio y vigencia al llamar._

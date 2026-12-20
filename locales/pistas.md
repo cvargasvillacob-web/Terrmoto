@@ -998,3 +998,21 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - Esquinero de 351.90 m² en la Autopista.
   - La Marquesa, 248.25 m².
 - **Ángulo del sábado:** ningún local del Oeste menciona abarrotería, autoservicio, antiguo supermercado, cuarto frío, trifásico ni extractores. Solo salieron galeras trifásicas en La Chorrera.
+
+## Este (corrida del 19 dic, ángulo «para supermercado»)
+
+- **El ángulo no dio avisos en el Este.** Ningún local en alquiler menciona abarrotería, autoservicio, extractores, trifásico ni antiguo supermercado. En Pacora y Las Mañanitas solo salieron galeras, ofibodegas y locales de 75 y 120 m².
+- **Nuevo C, «Alquilo Local Comercial Juan Diaz Vía Principal» (Capital Bienes Raíces 2317207):** 226 m² a US$5,650 (~US$25/m², sobre el tope).
+  - La descripción lo pone en el PH Plaza del Golf 2, local PA2-1, en Brisas del Golf, frente a Office Depot. Es del grupo Norte y San Miguelito, no de Juan Díaz.
+  - No se sabe la planta ni si el precio incluye mantenimiento. Puede ser la misma plaza que «Plaza Brisas del Golf 2», que ya está en la base sin datos.
+- **«Edificio de más de 400 apartamentos» (B de Tocumen): casi seguro no es de Tocumen.**
+  - Bienes Online describe con las mismas palabras un local de 102 m² en Vía España/Carrasquilla (LOA80702), igual a Encuentra24 32349632 (US$2,500, 20 estacionamientos, antes minisúper).
+  - Fuera de zona y muy chico: descartarlo. En la base sigue como B de Tocumen; solo tiene la nota.
+- **Esquinero de Pedregal (265 m²):** Galceb 10350953 lo sigue publicando a US$3,000; Mitula e Inmopanama, a US$3,500.
+  - La ficha de panama-real-estate que lo ubica cerca de la estación Pedregal figura como no disponible.
+  - Siguen sin saberse la medida de la planta baja y si es el mismo local que el de 315 m² (32952375).
+- **A de Las Mañanitas (32519383):** volvió a salir con 369.60 m², opción de mezanine del mismo tamaño, US$4,989, 7 baños y 40 estacionamientos. Encaja más con una unidad del Parque Logístico San Carlos que con un local de barrio (inferencia). No apareció el aviso de CZ Real Estate en el PH Las Mañanitas.
+- **Breslau:** solo salieron sus avisos de Albrook, Paitilla, Bal Harbour y Federal Mall (David). El aviso de Megamall que se le asociaba (32967479) es de Rent-A-House. Sigue sin saberse dónde está el de 240 m².
+- **Traspaso de «Mini Super Un Nuevo Comienzo»** en Monte Rico, corregimiento 24 de Diciembre (Gaceta 30461, 9 feb 2026). Es un traspaso del negocio, así que el local no queda libre; en el recorrido, ver si sigue abierto.
+- **«Mini Super Lovi»: datos contradictorios.** Un resumen liga las Gacetas 30589 y 30590 (13-14 ago 2026) a Pacora y menciona un «Supermercado Las Garzas» en Pacora. Aquí estaba en Omar Torrijos (San Miguelito). El texto escaneado se lee mal: revisar los PDF antes de usarlo.
+- **Sin aclarar:** Juan Díaz 32586386 (planta baja) y el esquinero de IVASI en La Doña (no reapareció).
