@@ -1055,3 +1055,25 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - C.C. La Doña (300 m²), Plaza El Trébol, el A de Mitula «250 m² a US$1,200», el esquinero de Pedregal y Breslau.
   - No salieron noticias de cierres de supermercados en el Este en 2025-2026.
   - Las plazas sobre la Vía José María Torrijos solo ofrecen galeras.
+
+## Norte y San Miguelito (corrida del 21 dic, ángulo Justo & Bueno + pendientes del 20 dic)
+
+La corrida del 20 dic (administradoras) se cortó por el límite de uso; esta retomó sus pendientes. No entró ningún anuncio nuevo.
+
+- **Plaza La Villa (A2 de la lista, 400 m² a US$3,200):** no tiene ficha propia; solo sale en el listado de iCasas de Las Cumbres: «ubicado en bella vistta, PLAZA LA VILLA, SOBRE LA CALLE PRINCIPAL».
+  - **Duda nueva:** «bella vistta» puede ser un sector de Las Cumbres o el corregimiento de Bella Vista, mal clasificado por iCasas. A ~US$8/m² sería muy barato para Bella Vista.
+  - Confirmar la dirección antes de llamar o ir.
+- **PH Plaza del Golf 2 (Brisas del Golf):**
+  - Está a ~120 m al sureste de la estación Brisas del Golf, según Mapcarta.
+  - Capital Bienes Raíces (10018088) ofrece «locales desde 86 m²» desde US$856. Es la misma oferta que el B 32734048, que según el resumen está en planta alta. Si se confirma la planta alta, ese B pasa a descartado.
+  - El código PA2-1 del C de 226 m² (Capital 2317207) podría significar «planta alta». Es una suposición.
+  - En la llamada a Capital: la planta del PA2-1 y si se pueden unir unidades en planta baja.
+  - No apareció la administración. eldeph.com ubica otro «P.H. Plaza del Golf» en la Av. Santa Elena (Parque Lefevre).
+- **Grupo Gestión 7488750 (B):** el resumen dice 80 m² en Plaza Villas del Golf II a US$1,000. Si es así, queda fuera de rango.
+- **Villa Zaita:** la frase «en la plaza hay una politica que no se puede instalar un...» es del aviso de ~100 m² a US$900, no del de US$3,500. Del de US$3,500 siguen sin saberse la plaza y el área.
+- **Posible antiguo Justo & Bueno en «Plaza Villa Lucre», Av. Rafael Alemán**, según un directorio (sin confirmar). Villa Lucre Mall queda en la misma avenida y puede ser el mismo centro. Preguntarlo en Villa Lucre Mall o verlo en el recorrido.
+- **Administraciones:** no salió ningún contacto oficial.
+  - Plaza Milla 8 está vendiendo locales de ~130 m² en dos niveles (Inmopanama, plaza-milla-8/venta).
+  - Plaza Conquistador solo sale por corredores (Servmor, Casa Solution).
+  - De Plaza Las Camelias y Brisas Mall no salió nada.
+- **Sin avisos nuevos** en Villa Zaita, Gonzalillo, Alcalde Díaz, Las Cumbres, Villa Lucre y Brisas del Golf. Solo salió un local de 159.79 m² en planta baja en Brisas del Golf a US$2,100 (Galceb 10280753), bajo el rango.
