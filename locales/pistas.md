@@ -1034,3 +1034,24 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
   - West Developers (La Marquesa): solo tiene página de Facebook.
   - La plaza de Guadalupe «desde 136 m²»: el nombre sigue sin aparecer; hay que abrir la ficha en Encuentra24.
   - Promotora La Ensenada (Plaza Vacamonte): el estudio ambiental no está indexado y el dominio de MiAmbiente no es accesible desde esta sesión.
+
+## Este (corrida del 21 dic, ángulo Justo & Bueno)
+
+- **Nuevo A, zona oportunista: Plaza Soluciones Industriales, Don Bosco (Vía Tocumen).** 294 m² en planta baja a US$4,500 (~US$15.3/m²), según la ficha Inmopanama P7348. Queda a ~390 m de la estación Don Bosco (Línea 2).
+  - **Puede estar vencido:** los resúmenes dicen que los avisos de la plaza están desactualizados, y una ficha de venta de MMP Realtors en la misma plaza figura como vendida (~796 días).
+  - **En contra:** los inquilinos conocidos son de servicios (sindicato, control de plagas, academia de baile, casillero). Puede ser una plaza de oficinas más que de barrio.
+  - Lo primero en la llamada: si sigue disponible. Falta abrir la ficha para ver el anunciante y el teléfono.
+- **Hiper Rey en La 25 Plaza, frente a la estación Nuevo Tocumen:** Grupo Rey invirtió US$24 millones (America Retail, 15 jul 2026; Revista E&N).
+  - Es competencia de cadena para los locales cercanos a la estación: Plaza Nuevo Tocumen (141 y 190 m²) y Megamall. Solo el registro 30587757 lleva la nota en la base.
+  - Un titular de 2025 («Primer Hiper Rey abre sus puertas en Los Pueblos») sugiere otra tienda en Los Pueblos. No está verificado.
+- **Supermercado Las Garzas (Pacora): se vendió el negocio, no cerró** (Gaceta Oficial 30589; aviso de ~30 jul 2026, según el resumen). Es competencia abierta y el local no queda libre. Aclara en parte la confusión con «Mini Super Lovi» del 19 dic; conviene leer el PDF.
+- **A del Parque Logístico San Carlos (32519383):** volvió a salir con «Lot Size 369». Refuerza la duda de que los 369 m² sean del lote y no área techada; los demás avisos del parque son galeras y bodegas.
+- **Los Pueblos (32576658):** son 158 m² de sala en planta baja, 17 m² de oficina en mezanine y 158 m² de depósito. La sala no llega a 220 m².
+- **Nuevos D:**
+  - 24 de Diciembre, 80 m² frente a una escuela (33323931; el precio de US$300 parece mal leído).
+  - Plaza Sur, 127 m² vacíos en planta baja (listado de Mitula de Tocumen). Es uno de los antiguos Justo & Bueno del recorrido.
+  - Llano Bonito, 160 m² con mezanine a US$1,800 + ITBMS (33180575).
+- **Sin novedades:**
+  - C.C. La Doña (300 m²), Plaza El Trébol, el A de Mitula «250 m² a US$1,200», el esquinero de Pedregal y Breslau.
+  - No salieron noticias de cierres de supermercados en el Este en 2025-2026.
+  - Las plazas sobre la Vía José María Torrijos solo ofrecen galeras.
