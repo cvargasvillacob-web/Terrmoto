@@ -1016,3 +1016,21 @@ Por confirmar las direcciones: el texto de los directorios salió desordenado.
 - **Traspaso de «Mini Super Un Nuevo Comienzo»** en Monte Rico, corregimiento 24 de Diciembre (Gaceta 30461, 9 feb 2026). Es un traspaso del negocio, así que el local no queda libre; en el recorrido, ver si sigue abierto.
 - **«Mini Super Lovi»: datos contradictorios.** Un resumen liga las Gacetas 30589 y 30590 (13-14 ago 2026) a Pacora y menciona un «Supermercado Las Garzas» en Pacora. Aquí estaba en Omar Torrijos (San Miguelito). El texto escaneado se lee mal: revisar los PDF antes de usarlo.
 - **Sin aclarar:** Juan Díaz 32586386 (planta baja) y el esquinero de IVASI en La Doña (no reapareció).
+
+## Oeste (corrida del 20 dic, ángulo administradoras de plazas)
+
+- **Grupo Gestión Inmobiliario (GGI):** tel. 236-3785 y grupogestioninmobiliario@gmail.com (su página de contacto y Páginas Amarillas). La oficina sería en Obarrio, Calle 55 Este; otros directorios dicen Av. Balboa, Torre BICSA.
+  - Una llamada cubre unos 7 registros del Oeste: La Espiga 5895727 y 5871736, el «250MTS (DMFS)», Plaza 2.000, Sector 9 (222.49 m²), Juan D. Arosemena 310 m² y quizá el de 200 m² de Nuevo Arraiján.
+  - **Sector 9:** Mitula etiqueta locales de Westland Mall como «Sector 9, Burunga». Es probable que el de 222.49 m² esté en Westland Mall o junto a él, lo que lo descartaría. Confirmarlo en la llamada.
+  - Preguntar también el área real de La Espiga (200 o 114 m²) y la planta de todos sus locales.
+- **Proyecta:** tel. 391-2838, info@proyecta.com.pa (proyecta.com.pa/contacto). Oficinas en Plaza 58 Obarrio y en Santa María Village Center. Tiene un servicio de «gestión comercial».
+  - Comercializa Plaza Vista Alegre, que ya tiene Súper Xtra.
+  - **Podría comercializar La Marquesa:** lista un proyecto de 60 locales en Arraiján con El Xtra y Titán de anclas, las mismas que se le atribuyen a La Marquesa (inferencia). Una sola llamada puede dar el precio y la planta del local de 248.25 m² y cubrir también Delta MetroPark.
+- **Uniplaza Vacamonte (ED Panamá, edpanama.com/uniplaza-vacamonte):** 55 locales modulares desde 60 m² que se pueden unir, y más de 300 estacionamientos. Cuatro módulos contiguos darían ~240 m². Preguntar cuáles están libres y en qué planta. No salió su teléfono.
+- **Plaza Milenio (Guadalupe, Av. Interamericana):** según reseñas tiene oficinas del Ministerio Público y de tránsito, y poco estacionamiento. Administradora sin identificar.
+- **Nuevo B en Barrio Balboa:** 200 m² en planta baja con salida trasera y estacionamiento, a US$2,000 (listado de Casas24). Queda bajo los 220 m². Puede ser el mismo que La Espiga 5895727 o el de 204 m² de Aldalay.
+- **Barrio Balboa, 375 m² a US$2,800:** el área está en duda. iCasas muestra «…180mt2» al mismo precio; si mide eso, queda fuera de rango.
+- **Sin contacto encontrado:**
+  - West Developers (La Marquesa): solo tiene página de Facebook.
+  - La plaza de Guadalupe «desde 136 m²»: el nombre sigue sin aparecer; hay que abrir la ficha en Encuentra24.
+  - Promotora La Ensenada (Plaza Vacamonte): el estudio ambiental no está indexado y el dominio de MiAmbiente no es accesible desde esta sesión.
