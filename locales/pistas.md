@@ -1099,3 +1099,21 @@ La corrida del 20 dic (administradoras) se cortó por el límite de uso; esta re
 - **Uniplaza Vacamonte:** iCasas la pone en venta con precio a consultar, y ED Panamá no da teléfono. Siguen sin saberse los módulos libres.
 - **Sin aclarar:** el A de Brisas del Golf (Arraiján), 304 m². Sale solo en el listado de Encuentra24 y puede estar vencido.
 - **No se cargaron:** dos locales de Westland Mall (50 y 100 m²) y uno de 300 m² en Panamá Pacífico a US$9,000.
+
+## Este (corrida del 22 dic, ángulo plazas nuevas)
+
+- **Nuevo A, zona oportunista: Pedregal, Iverpa 9995370.** 327 m² a US$2,500 (~US$7.6/m²), con bodega, oficina, 3 medios baños, 3 estacionamientos y vigilancia 24/7, «a pasos de bancos y hoteles».
+  - La planta está en duda: Iverpa dice planta baja y un registro de Cari Casas dice planta alta. Lo primero en la llamada es confirmarla.
+  - Faltan la dirección, la fecha del aviso y si tiene vitrina a la calle. IVERPA ya está en los contactos.
+- **Plaza Soluciones Industriales (Don Bosco): el A P7348 figura como «Anuncio Vencido» en Inmopanama.** Probablemente ya no está disponible; llamar solo para confirmarlo.
+  - Entró como B un aviso de 280 m² sin precio de la misma plaza (página «Soluciones Industriales» de Inmopanama, fecha antigua). Puede ser el mismo local.
+  - Es una plaza semiindustrial: Multibank vende ahí una finca reposeída de 1,001 m², y otra empresa ocupa una «Galera #2».
+- **Nuevo D: ofidepósito en el Centro Logístico Panamá Este (Las Mañanitas)**, coworkersrealty 3937456: 240 m² en planta baja + 99 m² de mezanine a US$2,300. Es industrial.
+- **Parque Logístico San Carlos (32519383 / 33211044):** Rent-A-House lo publica como PA 26-8624 a US$4,990, con antigüedad de 2019. La opción de mezanine «de igual tamaño» sugiere que los 369.60 m² son construidos, pero sigue sin frente comercial confirmado.
+- **Breslau, 240 m²:** según el resumen, en la página de Mitula el nombre de Breslau corresponde a otra unidad, de Bella Vista. Preguntarle a Breslau si el aviso de 240 m² es suyo antes de seguir buscando.
+- **Sin plazas nuevas útiles:**
+  - No hay estudios ambientales de 2025-2026 para «plaza comercial» en el Este, ni noticias de plazas nuevas junto a las estaciones de la Línea 2.
+  - Gran Plaza Tocumen (PCG) sigue sin comercialización visible.
+  - «A estrenar» solo devuelve Terranova Place y los locales de 38-89 m² de Nuevo Tocumen.
+- **Corredor Sur hasta Pacora:** la ENA está haciendo el estudio de impacto ambiental (Telemetro). A mediano plazo mejoraría el acceso a Pacora.
+- **Sin aclarar:** el esquinero de Pedregal (la planta baja sigue sin medida). En Pacora solo hay locales de 155 y 176 m² y uno de 300 m² en tres niveles, sin enlace propio.
