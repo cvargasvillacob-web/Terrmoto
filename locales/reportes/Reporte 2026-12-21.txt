@@ -1,8 +1,8 @@
 *Locales para supermercado de 250 m²*
 Reporte del 21 dic 2026
 
-En seguimiento: 262 anuncios (34 A · 195 B · 33 C)
-Nuevos en las últimas 24 horas: 2
+En seguimiento: 263 anuncios (34 A · 196 B · 33 C)
+Nuevos en las últimas 24 horas: 3
 
 *Prioridad A: llamar primero (34)*
 1. Pacora — Locales en Centro Comercial Pacora (ID 13263) - US$4,503 USD
@@ -108,7 +108,10 @@ Nuevos en las últimas 24 horas: 2
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (1)*
+*Otros nuevos, con datos por confirmar (2)*
+• La Chorrera — Se alquila local comercial de 220m2 en La Chorrera (DR) - US$1,700 USD
+   220 m² · US$1,700/mes · US$7.7/m² · NUEVO
+   https://veralrealestate.online/local-alquiler-la-chorrera/9653130
 • La Chorrera — Local en planta baja de 200 m² en Barrio Balboa, La Chorrera, con sal…
    200 m² · US$2,000/mes · US$10/m² · NUEVO
    https://www.casas24.com/panama-en/commercial-properties-commercial-espaces-to-rent/prov-panama-la-chorrera

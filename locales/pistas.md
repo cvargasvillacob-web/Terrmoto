@@ -1077,3 +1077,25 @@ La corrida del 20 dic (administradoras) se cortó por el límite de uso; esta re
   - Plaza Conquistador solo sale por corredores (Servmor, Casa Solution).
   - De Plaza Las Camelias y Brisas Mall no salió nada.
 - **Sin avisos nuevos** en Villa Zaita, Gonzalillo, Alcalde Díaz, Las Cumbres, Villa Lucre y Brisas del Golf. Solo salió un local de 159.79 m² en planta baja en Brisas del Golf a US$2,100 (Galceb 10280753), bajo el rango.
+
+## Oeste (corrida del 21 dic, ángulo Justo & Bueno)
+
+- **El ángulo Justo & Bueno está agotado en el Oeste.** No salió ninguna plaza nueva; los directorios repiten Barrio Colón, El Coco, Nuevo Chorrillo y la vía Puerto de Vacamonte. Lo que quede pendiente se ve en el recorrido de campo.
+- **Nuevo B: Veral Real Estate, «Se alquila local comercial de 220m2 en La Chorrera (DR)», US$1,700, Barrio Colón (9653130).** Solo 60 m² están en planta baja y 160 m² en planta alta, con mezanine, así que en la práctica no sirve. Quedó con planta «varios niveles».
+- **Una sola llamada a Veral Real Estate cubre 5 o 6 registros.** Los teléfonos y el correo están en el anuncio 9653130. Los registros:
+  - Barrio Balboa, 375 m² (32275280);
+  - Autopista «desde 168 m²» (7168055 / 32799024, US$3,597);
+  - los «(DR)» de Vista Alegre (33067945) y Costa Verde (32967601);
+  - el nuevo de 220 m².
+- **Barrio Balboa, 375 m² (A en la lista):** Veral da 375 m² de construcción, a US$2,500 el primer año con aumentos hasta US$3,000. iCasas habla de un «terreno titulado de 180 m²» a US$2,800.
+  - Lectura probable: 375 m² de construcción sobre un lote de 180 m², o sea una planta baja de ~180 m² como mucho.
+  - Lo primero en la llamada: cuánto mide la planta baja sola.
+- **La Marquesa:** un aviso, «Alquiler de local en Plaza La Marquesa», muestra B/.14.00. Si fuera por m², el local de 248.25 m² saldría en ~US$3,476 y entraría en el tope.
+  - La unidad de B/.908 está en planta alta (21-312 LT).
+  - El aviso de B/.1,560 es de Arraiján Town Center.
+  - En contra: la plaza tiene Xtra y hay un Super 99 enfrente.
+- **Esquinero de 351.90 m² en la Autopista:** los US$3,850 + ITBMS (mantenimiento de US$2.50/m²) son de otra unidad de 165 m² de la misma ficha. El precio del esquinero sigue sin aparecer.
+- **Plaza de Guadalupe «desde 136 m²»:** sigue sin nombre ni contacto. Salió otro aviso de 136 m² «a estrenar» a US$800 (24gc5590), sin barrio ni enlace. Probablemente es otro inmueble.
+- **Uniplaza Vacamonte:** iCasas la pone en venta con precio a consultar, y ED Panamá no da teléfono. Siguen sin saberse los módulos libres.
+- **Sin aclarar:** el A de Brisas del Golf (Arraiján), 304 m². Sale solo en el listado de Encuentra24 y puede estar vencido.
+- **No se cargaron:** dos locales de Westland Mall (50 y 100 m²) y uno de 300 m² en Panamá Pacífico a US$9,000.
