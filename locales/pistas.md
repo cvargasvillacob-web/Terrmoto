@@ -1117,3 +1117,20 @@ La corrida del 20 dic (administradoras) se cortó por el límite de uso; esta re
   - «A estrenar» solo devuelve Terranova Place y los locales de 38-89 m² de Nuevo Tocumen.
 - **Corredor Sur hasta Pacora:** la ENA está haciendo el estudio de impacto ambiental (Telemetro). A mediano plazo mejoraría el acceso a Pacora.
 - **Sin aclarar:** el esquinero de Pedregal (la planta baja sigue sin medida). En Pacora solo hay locales de 155 y 176 m² y uno de 300 m² en tres niveles, sin enlace propio.
+
+## Norte y San Miguelito (corrida del 22 dic, ángulo plazas nuevas)
+
+No entró ningún anuncio nuevo y no salió ninguna plaza abierta en 2025-2026 o en obra con locales de 200-350 m².
+
+- **Parada San Isidro (San Miguelito), junto a la estación San Isidro (Línea 1):** es una plaza existente, sin fecha.
+  - EGroup la describe conectada a la estación, con locales pequeños y espacios para anclas «como un supermercado».
+  - La sociedad San Isidro Plaza, S.A. figura con actividad de alquiler de locales (Panadata). Probablemente es la misma obra que ESCO llama «Centro Comercial San Miguelito – San Isidro Plaza» (más de 37,000 m²).
+  - Un resumen habla de locales en planta baja «desde ~150 m²», sin enlace.
+  - Preguntar a la administración si hay un ancla o locales contiguos libres, y si ya opera un supermercado ahí.
+- **Brisas del Golf: una sola llamada.** Según el listado «brisas golf» de Encuentra24, el de 308 m² se ofrece «como dos locales, uno de ~300 m² que hoy es gimnasio, a US$2,000 negociable». Puede ser el mismo local que el A del gimnasio de 300 m².
+  - CIMRealty vende en US$500,000 un «local comercial planta baja en Brisas del Golf, dos niveles» de 205 m². El aviso de Mitula «planta baja dos niveles» puede ser ese y no el de 308 m².
+- **PH Plaza del Golf 2:** Capital 10018088 da ahora 97 m² a US$856 con el mismo código «local PA2-1» que el C de 226 m² (2317207). PA2-1 sería una dirección que el corredor repite, no la unidad. Sigue sin confirmarse la planta.
+- **City Plaza El Crisol, 341.25 m²:** las dos páginas de Regency dan US$5,119 + US$426, sin la planta.
+- **Plaza La Villa:** la única fuente sigue siendo el listado de iCasas («ubicado en bella vistta»). Sin confirmar si es Las Cumbres o Bella Vista.
+- **Plaza Zaita (Proyecta):** sin datos de locales contiguos libres. Preguntárselo a Proyecta (391-2838).
+- **Estudios ambientales 2025-2026:** el buscador no indexa los recientes. Habría que revisarlos a mano en consulweb.miambiente.gob.pa, por corregimiento.
