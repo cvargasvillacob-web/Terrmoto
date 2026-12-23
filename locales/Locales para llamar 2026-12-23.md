@@ -1,6 +1,6 @@
 # Locales para llamar — 2026-12-23
 
-390 anuncios revisados: 36 de prioridad A, 199 de prioridad B, 33 de prioridad C y 122 descartados. Actualizado el 23 dic a las 05:01 (hora de Panamá).
+390 anuncios revisados: 36 de prioridad A, 199 de prioridad B, 33 de prioridad C y 122 descartados. Actualizado el 23 dic a las 06:35 (hora de Panamá).
 
 > Los datos salen de resultados del buscador web, no de la lectura del anuncio completo (los portales bloquean el acceso automatizado). Área, precio y vigencia deben confirmarse al abrir el anuncio y en la llamada.
 
@@ -180,7 +180,7 @@
 - **Confirmar en la llamada:** que sea planta baja a pie de calle
 - **Notas:** Zona oportunista. DATO DE PÁGINA DE LISTADO: la URL es la búsqueda «brisas golf» de locales en alquiler de Encuentra24; el mismo aviso aparece en el listado de Brisas del Golf de Casas24 (https://www.casas24.com/panama-es/propiedades-comerciales-espacios-comerciales/prov-panama-ciudad-de-panama-brisas-del-golf). Unos US$6.7/m² (cálculo propio), negociable. Hoy funciona ahí un gimnasio: confirmar si el local está libre o cuándo se desocupa, y si está en planta baja con frente a la calle (un gimnasio de 300 m² puede estar en planta alta). Se ofrece junto con otro local de ~100 m² a US$750; preguntar si son contiguos. Puede ser el mismo inmueble que otros avisos de 300 m² en Brisas del Golf: el de Plaza Brisas a US$3,500 (IVERPA, ya en la base), uno de C&M Bienes Raíces fechado el 30 jul 2026 en Mitula (https://casas.mitula.com.pa/alquiler-locales-comerciales-brisas-golf) y uno de Bienesonline que un resumen ubica en «Plaza Signature» (https://www.bienesonline.com.pa/buscar-local-brisas-del-golf-ciudad-de-panama.php). Sin fecha, anunciante ni teléfono en el resultado. [10 dic, 05:00, corrida Norte y San Miguelito del jueves] Reapareció (el listado y el resumen) en las búsquedas de Brisas del Golf: «Local 300 mts, currently a gym, can be used for any kind of business», US$2,000, cerca de la Vía Club de Golf. Sin datos nuevos; siguen pendientes la planta y el contacto. [22 dic, 14:00, corrida Norte y San Miguelito del martes, ángulo plazas nuevas] Reapareció en la búsqueda del local de 308 m² de Brisas del Golf. Según el resumen del buscador (fragmento cortado), el listado muestra «un local de 308 m² en la plaza de Brisas del Golf, ofrecido como dos locales; uno de ~300 m² que hoy es gimnasio, a US$2,000 negociable». Puede que el de 308 m² (registro propio, US$1,500) y este sean el mismo aviso o la misma plaza: preguntarlo en una sola llamada.
 
-### A21 · Pedregal — ALQUILER LOCAL COMERCIAL PEDREGAL - US$2,500 USD · NUEVO
+### A21 · Pedregal — ALQUILER LOCAL COMERCIAL PEDREGAL - US$2,500 USD
 - **Datos:** 327 m² · US$2,500/mes · US$7.6/m² · planta n/d · ola 3 · 7/9 puntos
 - **Ubicación:** Pedregal (dirección exacta no aparece); un resumen dice que está «a pasos de bancos y hoteles»
 - **Contacto:** Iverpa (teléfono en el anuncio)
@@ -1074,7 +1074,7 @@
 - **Confirmar en la llamada:** alquiler mensual, mantenimiento e ITBMS; que sea planta baja a pie de calle
 - **Notas:** DATO DE LISTADO: no salió la URL del anuncio individual; buscar la ficha de 292 m² en el listado de locales comerciales en alquiler de Los Andes de Encuentra24. Puede ser la ficha «Alquiler de Local Comercial en Los Andes» (Encuentra24 32995888, https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/alquiler-de-local-comercial-en-los-andes/32995888), que salió en la misma búsqueda sin datos; no está confirmado. PRECIO SIN ATRIBUIR: un resumen le asigna US$3,796 al mes y otro dice que esa cifra aparece al lado del aviso pero puede ser de otro; por eso el precio queda en blanco. Si fueran US$3,796, serían ~US$13/m² (cálculo propio), dentro del ideal. OJO CON EL TIPO: si el PH Centro Comercial Los Andes es Los Andes Mall, el local está dentro de un centro comercial y el criterio excluye los locales dentro de malls grandes (los demás avisos de Los Andes Mall de la base están en C o con la misma advertencia). Puede ser la misma unidad que los 290 m² de Los Andes Mall (BienesOnLine y dk-realty 1182758, con precios de US$2,500, US$7,000 y US$8,000): una sola llamada a la administración del mall cubre todos. Preguntar: precio y mantenimiento, planta, si da a la calle o al pasillo interior, acceso para camión. Sin planta, fecha, anunciante ni teléfono en el resultado; nada indica que sea dueño directo. Zona oportunista, cerca de las estaciones Los Andes y Pan de Azúcar (dato general, no del anuncio). Hallado el 19 dic (corrida Norte y San Miguelito del sábado).
 
-### B97 · Juan Díaz (Don Bosco) — Local de 280 m² en la plaza «Soluciones Industriales Tocumen 1» (página de Inmopanama «Soluciones Industriales») · NUEVO
+### B97 · Juan Díaz (Don Bosco) — Local de 280 m² en la plaza «Soluciones Industriales Tocumen 1» (página de Inmopanama «Soluciones Industriales»)
 - **Datos:** 280 m² · alquiler n/d · US$/m² n/d · planta n/d · ola 3 · 5/9 puntos
 - **Ubicación:** Plaza Soluciones Industriales, Calle Plaza Tocumen, Don Bosco (Vía Tocumen)
 - **Contacto:** buscar la ficha en el listado para ver el teléfono
