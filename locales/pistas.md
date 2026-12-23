@@ -1157,3 +1157,20 @@ No entró ningún anuncio nuevo y no salió ninguna plaza abierta en 2025-2026 o
   - La Marquesa: si los B/.14 son por m². Esta vez el resumen atribuyó el aviso a OLX.
   - La plaza de Cerro Silvestre en preinauguración: solo salió Paseo Arraiján (Proyecta), que ya existe.
 - **Sin plazas nuevas útiles:** el único estudio ambiental que salió es el de Vista Alegre, ya anotado. «A estrenar» solo devolvió Market Plaza y un local de 96 m².
+
+## Este (corrida del 23 dic, ángulo «para supermercado»)
+
+- **Caja de Ahorros cerró su sucursal de Plaza Nuevo Tocumen el 1 dic 2026**, junto con otras cinco y un autobanco (La Estrella, Telemetro). Puede haber quedado un local bancario libre en la plaza.
+  - Preguntar a la administración de la plaza el área, la planta y si está en alquiler.
+  - En contra: el Hiper Rey de La 25 Plaza queda frente a la estación Nuevo Tocumen.
+- **Nuevo B, 24 de Diciembre, «Avenida Central»:** 410 m² (240 m² en planta baja + 170 m² en primer piso) a US$6,000. Viene del listado de Mitula de 24 de Diciembre, sin ficha propia.
+  - Son ~US$14.6/m² sobre el total; si solo sirve la planta baja, ~US$25/m², sobre el tope.
+  - Faltan el anunciante, la fecha y el tramo de la vía.
+- **A de Pedregal, Iverpa 9995370:** volvió a salir igual, «a pasos de bancos, hoteles y los principales comercios». Iverpa publica en Pedregal una galera de 795 m² en un parque industrial con vigilancia 24/7. Que este local tenga bodega, oficina y vigilancia podría indicar el mismo formato de ofibodega (inferencia). Confirmar la planta, la dirección y si tiene vitrina.
+- **Breslau, 240 m²:** un resumen describe ese aviso de Mitula como «a ground-floor space at 240 m² for $3,600 per month in the Megamall area», sin nombrar al anunciante. Apunta otra vez a Megamall, que es un mall.
+- **Ángulos nuevos sin resultado en el Este:**
+  - «Rampa» y «área de carga» solo devuelven galeras de 377 a 2,738 m².
+  - «Donde funcionaba» (farmacia, banco, ferretería) no dio avisos.
+  - En Pacora, «estacionamientos frente a la vía» solo devolvió galeras y el local de 77.5 m² de Plaza Santa Fe.
+- **Sin aclarar:** el esquinero de Pedregal y el frente comercial del Parque Logístico San Carlos.
+- El aviso 32127725 (350 m² con bodegas, 7 estacionamientos) es de Parque Lefevre, fuera de zona.
