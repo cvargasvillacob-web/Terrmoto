@@ -1174,3 +1174,24 @@ No entró ningún anuncio nuevo y no salió ninguna plaza abierta en 2025-2026 o
   - En Pacora, «estacionamientos frente a la vía» solo devolvió galeras y el local de 77.5 m² de Plaza Santa Fe.
 - **Sin aclarar:** el esquinero de Pedregal y el frente comercial del Parque Logístico San Carlos.
 - El aviso 32127725 (350 m² con bodegas, 7 estacionamientos) es de Parque Lefevre, fuera de zona.
+
+## Norte y San Miguelito (corrida del 23 dic, ángulo «para supermercado»)
+
+- **Casa comercial de 2 niveles en Villa Zaita: una sola llamada cubre cuatro avisos:** 31792894, 33049750, el nuevo B 33404906 («2 NIVELES / 830M / 20 PARKING»; los 830 m² son del terreno) y el de US$3,500 de iCasas.
+  - iCasas lo describe ahora «a 50 metros de la estación del tren en Villa Zaita», lo que resuelve de qué local era el aviso de US$3,500.
+  - Confirmar cuánto mide la planta baja y el precio vigente (US$3,200 o US$3,500).
+- **Plaza Comercial Atenea, Villa Grecia (Las Cumbres)**, en el Lote Comercial n.º 1 de la urbanización Praderas del Norte.
+  - Su estudio ambiental (categoría I) prevé 5 locales con un supermercado como ancla, con depósito y 73 estacionamientos.
+  - Una modificación cambia el promotor (de Praderas del Norte, S.A. a Inversiones FA & Familia, S.A.) e incluye una remodelación interior.
+  - No se sabe si está construida ni quién la ocupa: puede ser competencia o un local ancla libre. Verla en el recorrido.
+- **Parada San Isidro:** hay un estudio ambiental de «P.H. Parada San Isidro», de San Isidro Plaza, S.A., en Omar Torrijos (agosto de 2019, expediente DRPM-I-D-11-2019, en documentoesia.miambiente.gob.pa). Siguen sin aparecer la administración, locales libres o un supermercado operando.
+- **City Plaza El Crisol, 341.25 m²:** un resumen cita otro aviso de 341 m² en planta baja a US$7,524 + US$682, con la regla «planta baja 35 por metro». Salió junto al local de 341 m² de Brisas Mall.
+  - Si esa regla es de Brisas Mall y no de City Plaza, pierde fuerza la idea de que el precio de Regency corresponda a una planta alta. Sin confirmar.
+  - La planta sigue siendo la primera pregunta de la llamada.
+- **Plaza La Villa:** sigue sin ubicarse. Wikipedia no lista ningún barrio «Bella Vista» en Las Cumbres, lo que es un indicio débil de que está en el corregimiento de Bella Vista.
+- **Cierres de Caja de Ahorros del 1 dic 2026:** Av. Balboa, Chanis, Plaza Nuevo Tocumen, Chorrera Centro, La Bolívar y el autobanco de San Francisco. Ninguno está en el Norte. El de Chorrera Centro queda para la corrida del Oeste.
+- **Nuevo D:** bodega en Villa Zaita sobre la Transístmica, a la entrada pasando Milla 8 (30711883). Probablemente es un aviso viejo.
+- **Sin nada nuevo:**
+  - Alcalde Díaz, Las Cumbres, Gonzalillo, Villa Lucre, los alrededores de las estaciones San Miguelito y Los Andes, y Brisas del Golf.
+  - Locales en esquina o con estacionamientos propios sobre la Transístmica y la Av. Domingo Díaz.
+  - Cierres de supermercados o sucursales en 2026 dentro del grupo.
