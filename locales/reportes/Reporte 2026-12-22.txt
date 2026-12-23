@@ -1,10 +1,10 @@
 *Locales para supermercado de 250 m²*
 Reporte del 22 dic 2026
 
-En seguimiento: 265 anuncios (35 A · 197 B · 33 C)
-Nuevos en las últimas 24 horas: 3
+En seguimiento: 267 anuncios (36 A · 198 B · 33 C)
+Nuevos en las últimas 24 horas: 4
 
-*Prioridad A: llamar primero (35)*
+*Prioridad A: llamar primero (36)*
 1. Pacora — Locales en Centro Comercial Pacora (ID 13263) - US$4,503 USD
    300.24 m² · US$4,503/mes · US$15/m²
    https://dpanamarealestate.com/local-alquiler-pacora/8256765
@@ -56,67 +56,70 @@ Nuevos en las últimas 24 horas: 3
 17. La Chorrera — LOCAL COMERCIAL SE ALQUILA CHORRERA CENTRO 379MT2
    379 m² · US$4,200/mes · US$11.1/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/local-comercial-se-alquila-chorrera-centro-379mt2/32444416
-18. San Miguelito — Alquiler de local sobre vía principal de San Miguelito (esquinero), s…
+18. La Chorrera — Local de 300 m² en La Chorrera, según el resumen en Plaza Panamá Oest…
+   300 m² · US$5,500/mes · US$18.3/m² · NUEVO
+   https://grupogestiones.com/propiedad-ubicacion/la-chorrera/
+19. San Miguelito — Alquiler de local sobre vía principal de San Miguelito (esquinero), s…
    300 m² · US$1,200/mes · US$4/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/local-rental-over-via-main-san-miguelito/32116919
-19. San Miguelito — Alquiler de locales en Brisas del Golf (Vía Club de Golf): local de 3…
+20. San Miguelito — Alquiler de locales en Brisas del Golf (Vía Club de Golf): local de 3…
    300 m² · US$2,000/mes · US$6.7/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial?q=keyword.brisas+golf
-20. Pedregal — ALQUILER LOCAL COMERCIAL PEDREGAL - US$2,500 USD
+21. Pedregal — ALQUILER LOCAL COMERCIAL PEDREGAL - US$2,500 USD
    327 m² · US$2,500/mes · US$7.6/m² · NUEVO
    https://iverpa.com/local-alquiler-pedregal/9995370
-21. San Miguelito — Alquiler de Local Comercial - Altos de Panama
+22. San Miguelito — Alquiler de Local Comercial - Altos de Panama
    296 m² · US$2,400/mes · US$8.1/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-andes
-22. San Miguelito — Local comercial de 300 m2 en planta baja, Plaza Brisas, Brisas del Go…
+23. San Miguelito — Local comercial de 300 m2 en planta baja, Plaza Brisas, Brisas del Go…
    300 m² · US$3,500/mes · US$11.7/m²
    https://www.compreoalquile.com/locales-comerciales-en-brisas-de-golf.html
-23. Juan Díaz — Alquilo local frente a la Estación del Metro 340 m2
+24. Juan Díaz — Alquilo local frente a la Estación del Metro 340 m2
    340 m² · US$4,760/mes · US$14/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/alquilo-local-frente-a-la-estacion-del-metro-340-m2/33141622
-24. San Miguelito — Local de 341.25 m² en City Plaza El Crisol
+25. San Miguelito — Local de 341.25 m² en City Plaza El Crisol
    341.25 m² · US$5,119/mes · US$15/m²
    https://regency.com.pa/en/property/bodega-de-341-25-m%C2%B2-en-city-plaza-el-crisol/
-25. Burunga — Local de 225 m2 en Burunga, Plaza 2.000 (titulo exacto no visible en…
+26. Burunga — Local de 225 m2 en Burunga, Plaza 2.000 (titulo exacto no visible en…
    225 m² · US$3,500/mes · US$15.6/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-nuevo-emperador
-26. La Chorrera — Local en planta baja de 250 m² en La Chorrera (título exacto no visib…
+27. La Chorrera — Local en planta baja de 250 m² en La Chorrera (título exacto no visib…
    250 m² · US$4,000/mes · US$16/m²
    https://www.bienesonline.com.pa/buscar-alquiler-local-la-chorrera.php
-27. Juan Díaz — Local de 250 m² en PH, Juan Díaz (título exacto no visible en el resu…
+28. Juan Díaz — Local de 250 m² en PH, Juan Díaz (título exacto no visible en el resu…
    250 m² · US$1,200/mes · US$4.8/m²
    https://casas.mitula.com.pa/alquiler-locales-comerciales-juan-diaz-1200-dolares
-28. Juan Díaz — Locales Comerciales en Alquiler – Plaza Costa Sur
+29. Juan Díaz — Locales Comerciales en Alquiler – Plaza Costa Sur
    355 m² · US$2,485/mes · US$7/m²
    https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/locales-comerciales-en-alquiler-plaza-costa-sur/32591520
-29. San Miguelito — alquiler Local en Omar Torrijos, San Miguelito (8137040)
+30. San Miguelito — alquiler Local en Omar Torrijos, San Miguelito (8137040)
    260 m² · US$2,600/mes · US$10/m²
    https://www.icasas.com.pa/propiedad/5090-9571-19246fe-49e5ad2d80c5-7329
-30. Juan Díaz — LOCALES EN PLANTA BAJA, CRYSTAL PLAZA (unidad de 277 m²)
+31. Juan Díaz — LOCALES EN PLANTA BAJA, CRYSTAL PLAZA (unidad de 277 m²)
    277 m² · US$2,800/mes · US$10.1/m²
    https://capital-bienesraices.com/local-alquiler-juan-diaz/9399665
-31. San Miguelito — ¡LOCAL COMERCIAL EN ALQUILER EN SAN MIGUELITO – GRAN ESTACIÓN!
+32. San Miguelito — ¡LOCAL COMERCIAL EN ALQUILER EN SAN MIGUELITO – GRAN ESTACIÓN!
    352 m² · US$3,780/mes · US$10.7/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito/p_4
-32. San Miguelito — Local de 224 m² en Plaza Premier, Brisas del Golf (título exacto no v…
+33. San Miguelito — Local de 224 m² en Plaza Premier, Brisas del Golf (título exacto no v…
    224 m² · US$2,500/mes · US$11.2/m²
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/local-rental-in-brisas-del-golf-plaza-premier-kc/32691244
-33. Juan Díaz — Alquiler de Local Comercial con 369m2 en C.C. Los Pueblos - US$4,500…
+34. Juan Díaz — Alquiler de Local Comercial con 369m2 en C.C. Los Pueblos - US$4,500…
    369 m² · US$4,500/mes · US$12.2/m²
    https://dk-realty.com/local-alquiler-los-pueblos-ciudad-de-panama/6241716
-34. Juan Díaz (Don Bosco) — Alquiler de local comercial en plaza soluciones industriales - P7348
+35. Juan Díaz (Don Bosco) — Alquiler de local comercial en plaza soluciones industriales - P7348
    294 m² · US$4,500/mes · US$15.3/m²
    https://www.inmopanama.com/alquiler-de-local-comercial-en-plaza-soluciones-industriales_p-7348.htm
-35. San Miguelito — Local Comercial sobre la vía España (icasas lo lista en Victoriano Lo…
+36. San Miguelito — Local Comercial sobre la vía España (icasas lo lista en Victoriano Lo…
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
 *Otros nuevos, con datos por confirmar (2)*
-• La Chorrera — Se alquila local comercial de 220m2 en La Chorrera (DR) - US$1,700 USD
-   220 m² · US$1,700/mes · US$7.7/m² · NUEVO
-   https://veralrealestate.online/local-alquiler-la-chorrera/9653130
 • Juan Díaz (Don Bosco) — Local de 280 m² en la plaza «Soluciones Industriales Tocumen 1» (pági…
    280 m² · NUEVO
    https://www.inmopanama.com/soluciones-industriales
+• La Chorrera — Plaza Panamá Oeste: local en planta baja desde 300.31 m² con division…
+   datos por confirmar · NUEVO
+   https://www.inmopanama.com/plaza-panama-oeste
 
 _Datos tomados del buscador web: confirmar área, precio y vigencia al llamar._

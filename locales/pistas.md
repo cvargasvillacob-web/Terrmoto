@@ -1134,3 +1134,26 @@ No entró ningún anuncio nuevo y no salió ninguna plaza abierta en 2025-2026 o
 - **Plaza La Villa:** la única fuente sigue siendo el listado de iCasas («ubicado en bella vistta»). Sin confirmar si es Las Cumbres o Bella Vista.
 - **Plaza Zaita (Proyecta):** sin datos de locales contiguos libres. Preguntárselo a Proyecta (391-2838).
 - **Estudios ambientales 2025-2026:** el buscador no indexa los recientes. Habría que revisarlos a mano en consulweb.miambiente.gob.pa, por corregimiento.
+
+## Oeste (corrida del 22 dic, ángulo plazas nuevas)
+
+- **Plaza Panamá Oeste (Barrio Colón, La Chorrera): una sola llamada cubre unos 6 registros.** Preguntar qué unidades en planta baja están libres y qué supermercado queda más cerca. Los registros:
+  - el A de 379 m² (32127874 / 32444416);
+  - los de 376 y 278 m² de Compreoalquile;
+  - los dos nuevos de hoy (abajo).
+- **Nuevo A provisional:** «Local de 300 m²» a US$5,500 (~US$18.3/m²), de Grupo Gestiones (no es GGI). Sale en su listado de La Chorrera, sin ficha propia.
+  - El área, el precio y la plaza salen de un solo resumen, y la verificación no volvió a encontrar el aviso.
+  - En la misma plaza hay un local de 370 m² en planta alta y otro de 300 m² en dos niveles.
+  - Lo primero es confirmar la planta.
+- **Nuevo B:** local en planta baja «desde 300.31 m²», con 3 oficinas, área de caja, bóveda y buzón; parece una antigua sucursal bancaria (Inmopanama, plaza-panama-oeste).
+  - Resuelve la pista sin enlace del 6 dic («desde 300.31 m²», con US$8,500 al lado).
+  - Área y precio quedan vacíos porque el aviso dice «desde».
+- **Plaza Arraiján (Proyecta):** figura en construcción, con 60 locales y foodcourt sobre la Interamericana. Preguntar a Proyecta (391-2838) si es La Marquesa o un proyecto aparte, y si tiene locales en planta baja de 200-350 m².
+- **Línea 3:** por las obras de la estación Arraiján movieron la parada frente a Plaza Xtra. Las fuentes no coinciden en la fecha de apertura de la línea (fin de 2026 o 2028). No hay noticias de plazas nuevas junto a las estaciones.
+- **Barrio Balboa, 375 m² (Veral):** el aviso es del 30 jul 2026 (US$2,500 el primer año, hasta US$3,000) y repite «local alto». La ficha de Mitula es del 27 feb 2026. Sigue sin saberse cuánto mide la planta baja.
+- **Puerto Caimito (Vistamar, La Chorrera):** un resumen citó un local de 300 m² a US$1,800, sin enlace. No se cargó.
+- **Sin aclarar:**
+  - La plaza de Guadalupe «desde 136 m²»: sigue sin nombre ni contacto.
+  - La Marquesa: si los B/.14 son por m². Esta vez el resumen atribuyó el aviso a OLX.
+  - La plaza de Cerro Silvestre en preinauguración: solo salió Paseo Arraiján (Proyecta), que ya existe.
+- **Sin plazas nuevas útiles:** el único estudio ambiental que salió es el de Vista Alegre, ya anotado. «A estrenar» solo devolvió Market Plaza y un local de 96 m².
