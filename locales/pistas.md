@@ -1195,3 +1195,25 @@ No entró ningún anuncio nuevo y no salió ninguna plaza abierta en 2025-2026 o
   - Alcalde Díaz, Las Cumbres, Gonzalillo, Villa Lucre, los alrededores de las estaciones San Miguelito y Los Andes, y Brisas del Golf.
   - Locales en esquina o con estacionamientos propios sobre la Transístmica y la Av. Domingo Díaz.
   - Cierres de supermercados o sucursales en 2026 dentro del grupo.
+
+## Oeste (corrida del 23 dic, ángulo «para supermercado»)
+
+- **Caja de Ahorros, Chorrera Centro: cerrada desde el 1 dic 2026** (Telemetro, La Estrella, La Prensa). Waze la ubica en la Ruta 1 (Interamericana) de La Chorrera, sin plaza ni número.
+  - No apareció ningún aviso de alquiler del local. Verlo en el recorrido.
+  - La sucursal Parque Libertador (Av. Las Américas) sigue abierta.
+- **Multibank, sucursal Chorrera:** una resolución de 2026 de la Superintendencia de Bancos autorizó cerrarla desde el 1 de mayo o el 1 de junio de 2026 (las versiones no coinciden).
+  - En 2021 se había mudado al local E.2-2 de Market Plaza, en Costa Verde (Resolución SBP 50-2021). Antes estaba en la Av. de las Américas, junto a Plaza Italia.
+  - Si la que cerró fue la de Market Plaza, ese local pudo quedar libre (suposición). La nota quedó en el registro 32502661.
+- **Nuevo B: Venture Plaza, Av. Las Américas, La Chorrera** (Inmopanama P129251), sin área, precio ni planta. Abrirlo antes de llamar y descartarlo si mide menos de 180 m² o está en planta alta.
+  - El WhatsApp que el resumen le atribuye es el mismo que salió el 21 dic para la venta de Plaza Milla 8. Probablemente es la línea general de Inmopanama, no la del dueño.
+- **A provisional de Grupo Gestiones (300 m², Plaza Panamá Oeste):** el aviso dice «Ideal para Banco» y muestra US$340,000 sin aclarar qué es; podría ser un precio de venta.
+  - Puede ser el mismo local en planta baja «desde 300.31 m²», con caja y bóveda, de Inmopanama (suposición).
+  - Confirmar si es alquiler o venta, y la planta.
+- **Plaza Panamá Oeste:** iCasas repite la unidad de primer piso a US$4,200 (sería la de 379 m²) y la de 370 m² en planta alta a US$4,000. No salió la administración.
+- **La Marquesa:** en el mismo listado de Arraiján hay otro aviso de la plaza a B/.15.00 por 100 m², lo que solo tiene sentido por m². Es probable que los B/.14 también sean por m²: el de 248.25 m² saldría en ~US$3,476-3,724. Sigue sin saberse la planta.
+- **Vacamonte:** un local en Plaza Ayin a US$3,650, sin área ni enlace. No se cargó.
+- **Sin resultado:**
+  - Ningún aviso dice «trato directo», «dueño directo» ni «sin comisión».
+  - En la Av. de las Américas, ningún aviso en esquina con estacionamientos propios.
+  - No hubo cierres de farmacias ni tiendas en 2026.
+  - La plaza de Guadalupe «desde 136 m²» sigue sin nombre: hay que abrir la ficha a mano.
