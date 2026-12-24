@@ -1233,3 +1233,27 @@ No entró ningún anuncio nuevo y no salió ninguna plaza abierta en 2025-2026 o
 - **A1 de la lista, Centro Comercial Pacora (300.24 m², dpanamarealestate 8256765):** el resumen de hoy dice «local dentro de un centro comercial». Confirmar que no sea un local interior de mall antes de llamar.
 - **Nuevo B, zona oportunista:** «ALQUILER LOCAL COMERCIAL PLANTA BAJA COSTA DEL ESTE CP», 352 m² en planta baja, sin precio (listado de Mercad de Juan Díaz). Costa del Este no es de barrio: llamarlo después de los de Ola 1.
 - **El ángulo Justo & Bueno está agotado en el Este.** Los directorios solo repiten direcciones ya anotadas: Pty 507, City Plaza, Galería de Juan Díaz, Plaza Sur y Pedregal. El único sitio fuera de la lista, Chanis, queda en Parque Lefevre, fuera del grupo. Lo que falte se ve en el recorrido.
+
+## Norte y San Miguelito (corrida del 24 dic, ángulo Justo & Bueno)
+
+- **No entró ningún anuncio nuevo.** Volvieron a salir 4 conocidos:
+  - la casa comercial de Villa Zaita (31792894);
+  - el local de Regency en City Plaza El Crisol;
+  - el de 253 m² de Brisas Mall;
+  - el de La Gran Estación (Capital, 10440925).
+- **Casa comercial de 2 niveles en Villa Zaita:** LuxuryEstate (p132106523) la describe con «830 m2 de terreno, 400 m2 de construcción, 2 niveles», oficina, depósitos y 20 estacionamientos, con acceso por dos calles y una calle interna.
+  - Pide €3,070 al mes; probablemente es el precio en dólares convertido por el portal.
+  - Con 400 m² en dos niveles, la planta baja podría rondar los 200 m² (inferencia). Lo primero en la llamada: cuánto mide la planta baja.
+- **Supermercado Acrux en Villa Grecia:** según su web, opera en «Entrada de Villa Grecia, Plaza Delta, Local #2», de 7:00 a 21:00. Es competencia ya instalada junto a Plaza Comercial Atenea.
+  - No se sabe si Plaza Delta y Atenea son la misma plaza.
+  - Verlo en el recorrido.
+- **Plaza Comercial Atenea:** la modificación del estudio ambiental (71008) dice que Inversiones FA & Familia, S.A. es «el actual propietario» y que «se mantiene el alcance del proyecto» (5 locales).
+  - No aparece construcción, ocupante del ancla ni comercializadora.
+- **City Plaza El Crisol:** Regency sigue en US$5,119 + US$426, sin planta.
+  - Un aviso de San Miguelito en Compreoalquile cobra US$20/m² por el espacio cerrado y US$10/m² por el abierto, más US$2.15/m² de mantenimiento. No se sabe de qué plaza es.
+- **Plaza La Villa:** sigue sin ubicarse; la única fuente es el listado de iCasas.
+- **No cargados:**
+  - dos galeras de 2,900 m² en Villa Grecia (33009391, 33069627);
+  - una plaza en venta en Las Camelias (33371479);
+  - un esquinero de 253 m² en planta baja en El Dorado a US$4,500 (31103553), fuera de las zonas.
+- **El ángulo Justo & Bueno está agotado en el Norte**, igual que en el Este y el Oeste. Lo que falte se ve en el recorrido.
