@@ -1217,3 +1217,19 @@ No entró ningún anuncio nuevo y no salió ninguna plaza abierta en 2025-2026 o
   - En la Av. de las Américas, ningún aviso en esquina con estacionamientos propios.
   - No hubo cierres de farmacias ni tiendas en 2026.
   - La plaza de Guadalupe «desde 136 m²» sigue sin nombre: hay que abrir la ficha a mano.
+
+## Este (corrida del 24 dic, ángulo Justo & Bueno)
+
+- **Contacto de la administración de Plaza Nuevo Tocumen (por primera vez):** según su Facebook, tel. 386-7107 y plazanuevotocumen@gmail.com. Un perfil viejo en Empleos Panamá («PH Plaza Nuevo Tocumen») da administracion@plazapnt.com.
+  - Preguntar por el local de la sucursal de Caja de Ahorros que cerró el 1 dic 2026 (confirmado por La Prensa, Mi Diario y El Siglo) y por locales contiguos que sumen 220-400 m².
+  - El de 190 m² (30158837) figura como ya no activo. El de 141 m² (30587757) sigue a US$2,800, con 20 estacionamientos.
+  - IVASI (ficha 5686849) también ofrece locales en la plaza; su fijo es el 236-8353.
+- **Esquinero de Pedregal (Galceb 10350953):** panama-real-estate lo describe como «espacio en planta baja de 265 m²», frente a una parada de Metrobús, y Galceb menciona solo «1 altillo».
+  - Si los 265 m² son de planta baja, pasaría a A (inferencia).
+  - Lo primero en la llamada: si sigue libre. Galceb pide US$3,000, Inmopanama US$3,500, y panama-real-estate lo marca como no disponible.
+- **A de Pedregal, Iverpa 9995370:** la ficha da 327 m² de construcción y 327 m² de terreno, lo que encaja mejor con una sola planta. La dirección y el formato (ofibodega o local con vitrina) siguen sin saberse.
+- **B «Avenida Central», 410 m² (Mitula, 24 de Diciembre):** con el título exacto solo salen locales de la Avenida Central de Calidonia, Santa Ana y el Casco. Mitula ya mezcló sectores antes, así que hay que confirmar que esté en 24 de Diciembre.
+- **Breslau, 240 m²:** Mitula lo fecha ahora el 8 sept 2026 y lo sitúa en Nuevo Tocumen, a US$15/m². Sigue sin saberse si está dentro de Megamall.
+- **A1 de la lista, Centro Comercial Pacora (300.24 m², dpanamarealestate 8256765):** el resumen de hoy dice «local dentro de un centro comercial». Confirmar que no sea un local interior de mall antes de llamar.
+- **Nuevo B, zona oportunista:** «ALQUILER LOCAL COMERCIAL PLANTA BAJA COSTA DEL ESTE CP», 352 m² en planta baja, sin precio (listado de Mercad de Juan Díaz). Costa del Este no es de barrio: llamarlo después de los de Ola 1.
+- **El ángulo Justo & Bueno está agotado en el Este.** Los directorios solo repiten direcciones ya anotadas: Pty 507, City Plaza, Galería de Juan Díaz, Plaza Sur y Pedregal. El único sitio fuera de la lista, Chanis, queda en Parque Lefevre, fuera del grupo. Lo que falte se ve en el recorrido.
