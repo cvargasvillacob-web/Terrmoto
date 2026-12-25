@@ -1275,3 +1275,28 @@ No entró ningún anuncio nuevo y no salió ninguna plaza abierta en 2025-2026 o
 - **Sin resultado:**
   - Ningún local en planta baja de PH nuevo ni galera de 200-350 m² con frente a calle.
   - Mercad, Properati e Inmuebles24 no tienen nada indexado en estas zonas.
+
+## Este (corrida del 25 dic, ángulo plazas nuevas + pendientes)
+
+No entró ningún anuncio nuevo. Volvieron a salir 15 conocidos, solo con notas añadidas.
+
+- **Plaza Canaima (Felipillo, frente a la Interamericana):** un aviso de venta, actualizado en noviembre de 2026, ofrece tres locales del primer nivel que suman 428 m² (Encuentra24 28646303). Un banco vende ahí otro de 140 m², frente a una parada de Metrobús y junto a un residencial en obra (29284315).
+  - Son ventas, así que no se cargaron.
+  - Preguntar al vendedor si alquilaría los tres locales juntos. Antes, confirmar que «primer nivel» es la planta baja.
+- **Permiso comercial en la Panamericana de Pacora:** según los datos abiertos de permisos de 2025 de la Alcaldía, hay un permiso «RLA-1364 · 03/04/25 · COMERCIAL · PACORA · PANAMERICANA · ÁREA CERRADA: 567.77 MT2». Podría ser una plaza pequeña.
+  - Un informe de la Dirección de Obras de abril de 2025 menciona un anteproyecto de «plaza comercial» ligado a Las Garzas.
+  - El proxy bloquea datosabiertos.gob.pa: el PDF lo tiene que abrir una persona para ver propietario y constructor.
+- **A1, Centro Comercial Pacora (8256765):** la ficha no da la planta. Mitula lo ubica en «Los Rosales, Pacora», a US$4,503.
+  - Cari Casas habla de una plaza de Pacora con 91 locales. Si es esta, se parece más a un mall que a una plaza de barrio (inferencia).
+  - En la llamada: planta, si es interior y la dirección exacta.
+- **Esquinero de Pedregal (Galceb 10350953):** panama-real-estate lo marca como no disponible; Galceb lo sigue publicando a US$3,000. Sigue sin medida de la planta baja aparte del altillo.
+  - Ya tiene el fijo de Galceb (830-5860).
+- **A de Pedregal (Iverpa 9995370):** sin dirección ni planta segura. Contacto del aviso: sales@iverpa.com.
+- **Plaza Nuevo Tocumen:** ningún aviso ofrece el local que dejó Caja de Ahorros. El de 141 m² sigue a US$2,800-2,850; su corredor ya está en el registro.
+- **B «Avenida Central», 410 m² (Mitula):** el resumen le pone fecha del 16 sep 2026 y anunciante «Panamá Investment Group and Services». Puede estar mezclado con el aviso de Breslau, y sigue sin barrio.
+- **Parque Logístico San Carlos:** Compreoalquile lo da a US$4,990 + US$314 de expensas, con 30 estacionamientos.
+- **Plaza Las Colinas:** está en Juan Demóstenes Arosemena (Arraiján), no en Pacora. Le toca al grupo Oeste.
+- **Sin resultado:**
+  - Gran Plaza Tocumen (PCG): sin comercialización visible.
+  - Ningún residencial nuevo del Este con plaza. Valles del Este (Las Garzas) es solo vivienda.
+  - Ningún aviso de dueño directo en rango.
