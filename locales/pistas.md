@@ -1257,3 +1257,21 @@ No entró ningún anuncio nuevo y no salió ninguna plaza abierta en 2025-2026 o
   - una plaza en venta en Las Camelias (33371479);
   - un esquinero de 253 m² en planta baja en El Dorado a US$4,500 (31103553), fuera de las zonas.
 - **El ángulo Justo & Bueno está agotado en el Norte**, igual que en el Este y el Oeste. Lo que falte se ve en el recorrido.
+
+## Oeste (corrida del 24 dic, pendientes y PH nuevos; sin ángulo Justo & Bueno)
+
+- **Multibank, sucursal Chorrera, en el «Centro Comercial Costa Verde, Puerto Caimito»:** la Resolución SBP 2026-00216 (16 abr) autorizó cerrarla dentro de la integración con BAC, y la 2026-00294 (19 may) fijó la fecha en el 1 jun 2026.
+  - Desde 2021 la sucursal estaba en el local E.2-2 de Market Plaza (Res. 50-2021; la Res. 2022-02699 la mantiene ahí), así que lo más probable es que ese local esté libre (inferencia).
+  - Preguntar a la administración de Market Plaza (tel. de directorio 396-7030, en el registro 32502661) si está libre, cuánto mide y en qué planta. Ojo: según La Prensa (5 nov), el BNP compró 10 locales de esa plaza.
+- **Venture Plaza (P129251), casi descartado:** Inmopanama y GGI ofrecen ahí locales de 85 y 98 m² a US$650-800, repartidos en dos niveles. Descartarlo salvo que al abrir el anuncio aparezca una unidad grande o locales que se puedan unir.
+- **Nuevos B:**
+  - Veral, Costa Verde (10374556), US$5,943, sin área. Tendría que medir 283 m² o más para quedar dentro del tope. Puede ser el 32967601 (162 m², descartado) con otro precio.
+  - Local sobre la Panamericana en Burunga, «alto tráfico», 15 estacionamientos, US$5,000, sin área (listado de Cari Casas).
+- **Plaza Ayin (Vacamonte):** el local de US$3,650 no aparece. Solo salieron uno de 140 m² a US$900 y dos de segundo piso de 59.5 m² y 80.32 m². Pista cerrada.
+- **Plaza de Guadalupe:** el aviso de 136 m² a US$800 queda en El Trapichito, no en Guadalupe. La plaza «desde 136 m²» sigue sin nombre.
+- **Grupo Gestiones, 300 m²:** Inmopanama repite un local de 300 m² en planta baja en una plaza de La Chorrera, con divisiones de oficina y bóveda. Apoya que «Ideal para Banco» sea ese local, sin confirmarlo. Siguen sin saberse si es alquiler o venta (US$340,000) y la planta.
+- **Plaza 2.000:** Mitula volvió a dar US$2,250 (la base tiene US$3,500). Sigue como A con cualquiera de los dos precios.
+- **Caja de Ahorros, Chorrera Centro:** ninguna fuente da la plaza. Ubicarla en el recorrido sobre la Ruta 1.
+- **Sin resultado:**
+  - Ningún local en planta baja de PH nuevo ni galera de 200-350 m² con frente a calle.
+  - Mercad, Properati e Inmuebles24 no tienen nada indexado en estas zonas.
