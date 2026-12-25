@@ -1300,3 +1300,21 @@ No entró ningún anuncio nuevo. Volvieron a salir 15 conocidos, solo con notas 
   - Gran Plaza Tocumen (PCG): sin comercialización visible.
   - Ningún residencial nuevo del Este con plaza. Valles del Este (Las Garzas) es solo vivienda.
   - Ningún aviso de dueño directo en rango.
+
+## Norte y San Miguelito (corrida del 25 dic, ángulo plazas nuevas)
+
+- **Nuevo B, Brisas del Golf: Coworkers Realty 9959092, «Alquiler Local /Brisas del Golf - US$3,800».** Un resumen le atribuye 253 m², pero lo mezclaba con el local de 253 m² en planta baja de Brisas Mall. Si mide 253 m² (~US$15/m²), pasaría a A.
+  - En la llamada: área, planta y si está en un mall o en una plaza de barrio.
+- **Nuevo B, Brisas del Golf: CIM Realty, local «en planta baja de dos niveles» a US$2,800.** No da área. Puede ser el de 205 m² en dos niveles que CIM vendía en US$500,000; si es ese, la planta baja no llega al rango.
+- **Anteproyecto de «CENTRO COMERCIAL» en Brisas de Las Cumbres, sobre la Transístmica:** sale en el informe de agosto de 2025 de la Dirección de Obras de la Alcaldía (INF_-_C_AGO_25.pdf), junto con otros anteproyectos en Villa Zaita.
+  - El proxy bloquea doyc.mupa.gob.pa: una persona tiene que abrir el PDF para ver promotor, área y etapa.
+- **Plaza Comercial Atenea:** según un resumen, una modificación del estudio ambiental añade un mezanine y una losa para condensadores de A/A, y nombra el «supermercado» y el «Local No. 5» entre las áreas afectadas. Es indicio de que funciona o se diseñó con un supermercado como ancla.
+  - «Plaza Delta», donde opera Acrux, podría llamarse así por la gasolinera Delta cercana (inferencia).
+- **PH Las Cumbres del Lago:** el informe de octubre de 2025 de la Dirección de Obras registra un monolito en su plaza comercial. Probablemente es Plaza del Lago (Ciudad del Lago).
+- **Datos abiertos:** existe «Permiso de Construcción 2026», con un CSV de enero a marzo. En los fragmentos solo salen remodelaciones en malls. Hay que filtrarlo a mano por corregimiento.
+- **Sin aclarar:**
+  - Casa comercial de Villa Zaita: planta baja, precio en US$ y anunciante.
+  - Plaza La Villa: no es ninguna de las plazas conocidas de Bella Vista.
+  - Parada San Isidro: administración (estudio ambiental 9252).
+  - City Plaza El Crisol: planta del local de 341.25 m². Solo reaparecieron sus bodegas de 468 m².
+- **No cargado:** «espacio frontal dividido» de 250 m² a US$4,000 en el listado de Mitula de Las Cumbres. Puede ser el de la Vía España (31947690), fuera de zona.
