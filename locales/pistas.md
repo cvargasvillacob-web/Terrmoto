@@ -1318,3 +1318,24 @@ No entró ningún anuncio nuevo. Volvieron a salir 15 conocidos, solo con notas 
   - Parada San Isidro: administración (estudio ambiental 9252).
   - City Plaza El Crisol: planta del local de 341.25 m². Solo reaparecieron sus bodegas de 468 m².
 - **No cargado:** «espacio frontal dividido» de 250 m² a US$4,000 en el listado de Mitula de Las Cumbres. Puede ser el de la Vía España (31947690), fuera de zona.
+
+## Oeste (corrida del 25 dic, ángulo plazas nuevas + pendientes)
+
+- **Veral, Costa Verde (10374556): descartado.** Es el mismo local de 162 m² que el 32967601, en Plaza Terrazas de Costa Verde. Los US$5,943 son el total: US$5,022 + ITBMS + administración.
+- **Nuevo B: esquinero en Costa Verde (Encuentra24 33371892, «27-4258CM»).** Solo se conoce el título. Abrirlo antes de llamar y descartarlo si mide menos de 180 m² o está en planta alta.
+  - En las plazas de Costa Verde casi todas las unidades miden 44-162 m² y cuestan US$23-31/m².
+- **Grupo Gestiones, 300 m², Plaza Panamá Oeste:** el resumen dice que es alquiler, a US$5,500. La planta sigue sin salir y los US$340,000 no reaparecieron.
+- **Plaza Arraiján (Proyecta): sigue en obra** sobre la Interamericana, con Xtra y Titán como anclas y sin fecha de apertura.
+  - Las cifras no cuadran: la ficha dice 60 locales, y otra sección habla de un módulo nuevo de 11 locales y 23 en total.
+  - Una llamada a Proyecta (391-2838) cubre la fecha de apertura, si hay unidades de 200 m² o más en planta baja y si es La Marquesa.
+- **Titán en La Chorrera:** RC Group publicó «Apertura Titán sucursal La Chorrera» (URL del 9 oct 2026). Ver en qué plaza quedó y si comparte plaza con un Xtra.
+- **Municipio de Arraiján:** una nota de hace unos 16 meses (Panamá América) dice que se muda a un centro comercial privado de 27 locales y 2,998.41 m², sin nombrarlo.
+  - Vale la pena identificarlo: las oficinas públicas atraen tráfico y la plaza podría tener locales libres.
+- **Plaza Las Colinas (Juan D. Arosemena):** edificio comercial sobre la Interamericana, cerca de Nuevo Arraiján. Probablemente no es nueva (registro en el mapa de 2015-2016). Sin locales libres ni contacto.
+- **Burunga, sobre la Panamericana (Cari Casas):** el resumen lo atribuye a un aviso de Encuentra24 del 20 mar 2026, así que puede estar vencido. Sigue sin área.
+- **Market Plaza:** ningún resultado menciona el local E.2-2 que dejó Multibank. Solo hay unidades de 44-126 m². Preguntar a la administración (396-7030).
+- **La Marquesa:** sin precio ni planta. Capital ofrece ahí locales a US$1,100, sin área.
+- **Sin resultado:**
+  - Ningún anteproyecto ni permiso de plazas de 2025-2026 en los municipios de Arraiján o La Chorrera.
+  - La búsqueda normal en Arraiján solo devolvió locales dentro de Westland Mall.
+  - No hubo búsqueda propia en Barrio Colón, Barrio Balboa, El Coco, Guadalupe, Vacamonte ni Cerro Silvestre. Darles prioridad en la próxima corrida del Oeste.
