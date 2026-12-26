@@ -1363,3 +1363,29 @@ No entró ningún anuncio nuevo. Volvieron a salir 15 conocidos, solo con notas 
   - El permiso RLA-1364 de la Panamericana de Pacora sigue sin plaza visible.
   - El esquinero de Pedregal no salió.
   - El B «Avenida Central» sigue sin barrio confirmado.
+
+## Norte y San Miguelito (corrida del 26 dic, ángulo «para supermercado»)
+
+- **Coworkers 9959092 (Brisas del Golf, US$3,800) y «Brisas Mall Planta Baja, 253 m²» (Compreoalquile, sin precio): probablemente son el mismo local.** Un resumen ya no mezclado atribuye al de Coworkers «253 m² de construcción, un baño», sin decir en qué planta está.
+  - Juntos darían 253 m² en planta baja a US$3,800 (~US$15/m²), es decir, un A.
+  - Siguen en B hasta confirmarlo con una llamada: si es el mismo local, si está en planta baja y si tiene frente a la calle o es interior.
+  - El proxy bloquea coworkersrealty.com.
+- **Ex Multibank Brisas del Golf: P.H. Point Plaza, local 10, nivel 00, calles 29 y 30 Norte (Rufina Alfaro).** Se mudó ahí en 2023 (Res. SBP-BAN-R-2023-00936) y cerró el 1 jun 2026 (Res. 2026-00216 y 2026-00294).
+  - «Nivel 00» sugiere planta baja. Está cerca de la estación Brisas del Golf.
+  - No hay anuncio. Verlo en el recorrido y buscar la administración del P.H.
+  - Según un resumen sin verificar, BAC también fue autorizado en abril de 2026 a trasladar su sucursal de Brisas del Golf.
+- **Casa comercial de Villa Zaita:** la anuncia Galceb Group (ficha 9678816, B, US$3,500); Doomos y Encuentra24 dan el mismo precio. El aviso de US$3,200 puede ser de otro corredor.
+  - Ya son cinco avisos del mismo inmueble. La planta baja sigue sin medida (400 m² en 2 niveles).
+- **Plaza Delta (Acrux):** Av. Boyd Roosevelt, a la entrada de Villa Grecia, local #2. Acrux da el tel. 390-3615 y Waze el 320-1077.
+  - Unos directorios de pago ponen ahí a «Super Mega Carnes»; uno de los dos datos puede estar viejo.
+  - Que sea Atenea no está confirmado. Praderas del Norte, S.A. desarrolló Ciudad Atenas en Villa Grecia, así que Atenea sería su lote comercial (inferencia).
+- **Plaza 507 (frente a PriceSmart):** tiene rotación de locales, con unidades de 145 m² (US$1,675) y 874.72 m². Ahí estaría el esquinero de 384 m² con drive-thru (32580472, US$9,000). Preguntar a la administración por unidades contiguas en planta baja.
+- **Nuevos D (Brisas del Golf):**
+  - 117 m² en Brisas Mall (Coworkers 3941358).
+  - 145 m² en Plaza 507 (Easyland 10144587).
+  - 874.72 m² en Plaza 507 (RE/MAX).
+  - Planta alta de Brisas 507 de 129.63 m² (Casa Solution).
+- **Sin resultado:**
+  - Ningún otro cierre de sucursales en el grupo en 2026, ni supermercados de barrio en venta.
+  - El centro comercial de Brisas de Las Cumbres sigue sin promotor visible: hay que abrir el PDF de la Dirección de Obras.
+- **Fuera de zona:** local para minisúper en Torrijos Carter, 292 m², en venta por US$110,000.
