@@ -1339,3 +1339,27 @@ No entró ningún anuncio nuevo. Volvieron a salir 15 conocidos, solo con notas 
   - Ningún anteproyecto ni permiso de plazas de 2025-2026 en los municipios de Arraiján o La Chorrera.
   - La búsqueda normal en Arraiján solo devolvió locales dentro de Westland Mall.
   - No hubo búsqueda propia en Barrio Colón, Barrio Balboa, El Coco, Guadalupe, Vacamonte ni Cerro Silvestre. Darles prioridad en la próxima corrida del Oeste.
+
+## Este (corrida del 26 dic, ángulo «para supermercado»)
+
+- **Advertencia sobre el A1 de Pacora (Centro Comercial Pacora, 8256765): puede tener Super Xtra en la misma plaza.**
+  - Según el resumen del buscador, la página de sucursales de Xtra Farma la ubica en el «local #2» del centro y dice que Super Xtra también está ahí. Un directorio de «Xtra Market Pacora» da la misma ubicación, diagonal a la entrada de Pacora.
+  - Si se confirma, no cumple la distancia mínima a una cadena (700-1,000 m). El script lo sigue poniendo primero porque no mide la competencia.
+  - Confirmarlo antes de llamar. Los «91 locales» vienen de un aviso de 2021 en Cari Casas y no están verificados.
+- **Plaza Canaima (Felipillo): sí hay locales en alquiler.**
+  - Grupo Mi Vivienda (9703769) ofrece 140 m² en planta baja a US$1,680. Ya está en la base como D por el área.
+  - El aviso de venta 28646303 son tres locales del primer nivel de 140, 140 y 143 m² (423 m²). La plaza tiene dos niveles con entrada directa desde la Interamericana, así que «primer nivel» sería la planta baja (inferencia).
+  - Preguntar si alquilan dos o tres locales contiguos: unos US$3,360 por ~280 m² o US$5,040 por ~423 m² (cálculo propio).
+  - El esquinero de 280 m² en venta en MercadoLibre (MPA-571485450) ya está alquilado.
+  - La ficha P113014 de Inmopanama, «plaza canaima (id 12066)», puede ser de la plaza de Felipillo o del PH Plaza Canaima de Obarrio: abrirla a mano.
+- **Nuevo B, zona oportunista:** Costa del Este, 264.18 m² en planta baja, sin precio (listado de Mitula). No es zona de barrio: llamarlo después de los de Ola 1.
+- **Nuevos D:**
+  - Megamall, 559 m² en planta baja (32883755).
+  - Ofibodega en Tocumen, 280 m² + 97 m² de mezanine a US$3,500 (32594030).
+  - Galera de 972 m² en el Parque Industrial de Las Américas, Pacora (33113971).
+- **Multibank:** según un resumen de las resoluciones de 2026 de la Superintendencia, también cerró la sucursal de **Brisas del Golf** desde el 1 jun 2026, además de la de La Chorrera. Pista para el grupo Norte.
+- **Sin resultado:**
+  - Ningún otro cierre de farmacia, tienda o banco en el Este, ni supermercados de barrio en venta.
+  - El permiso RLA-1364 de la Panamericana de Pacora sigue sin plaza visible.
+  - El esquinero de Pedregal no salió.
+  - El B «Avenida Central» sigue sin barrio confirmado.
