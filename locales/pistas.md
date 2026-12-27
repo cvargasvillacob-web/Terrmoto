@@ -1433,3 +1433,20 @@ No entró ningún anuncio nuevo. Volvieron a salir 15 conocidos, solo con notas 
 - **Sin resultado:**
   - El permiso RLA-1364 de Pacora sigue sin plaza visible.
   - El B «Avenida Central» sigue sin barrio confirmado.
+
+## Norte y San Miguelito (corrida del 27 dic, ángulo administradoras de plazas)
+
+No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas añadidas.
+
+- **Plaza La Villa (nuevo A1, 400 m² a US$3,200): probablemente la anuncia Galceb Group.** En su sitio aparece «SE ALQUILA LOCAL COMERCIAL LA VILLA 400M PLANTA BAJA VIA PRINCIPAL», de 400 m² y 1 baño (galceb 868184, una página que mezcla varios avisos). El fijo de Galceb es 830-5860.
+  - Ninguna fuente ubica la plaza en Las Cumbres ni en Bella Vista.
+  - **Ojo:** «La Villa» también es La Villa de Los Santos (Azuero), fuera de las zonas. Lo primero en la llamada: la dirección exacta.
+- **Brisas Mall, 253 m²:** la base tiene en Casas24 un esquinero de Brisas Mall de 211 m² internos + 42 m² de terraza a US$5,000. 211 + 42 = 253, y Encuentra24 y Mitula anuncian un esquinero de 253 m² en planta baja a US$5,000.
+  - Lo más probable es que el «Brisas Mall Planta Baja, 253 m²» de Compreoalquile sea ese esquinero y no el de Coworkers (inferencia).
+  - **Coworkers 9959092** (253 m² construidos según tres resúmenes, US$3,800) sigue sin planta. Con una llamada se aclara si es el mismo esquinero y en qué planta está.
+  - Los demás locales de Brisas Mall miden 53-178 m².
+- **Plaza 507:** su nombre registral sería «P.H. Las Brisas 507» (aviso de venta de RE/MAX). Con ese nombre se puede buscar la administración en el Registro Público o en Panamá Emprende.
+- **City Plaza El Crisol:** según la página del proyecto de Regency, tiene 30 locales y un área industrial, con unidades comerciales de 290 a 873 m². Preguntar a Regency por unidades en planta baja de 290-350 m², empezando por la de 341.25 m².
+- **Brisas Mall:** un estudio ambiental del «Centro Comercial Paseo Drive», promovido por Brisas del Norte Development, S.A., salió en la búsqueda (documentoesia 59461, 62514, 51034 o 55963). No se sabe si es el mismo edificio.
+- **Los Andes I, 300 m²:** los US$7,500 salen junto a otro aviso del listado de iCasas y pueden no ser de este local.
+- **Sin administración localizable:** Point Plaza (ex Multibank), Plaza Delta, Atenea, Parada San Isidro, Plaza Fortuna, Plaza Conquistador, Plaza Milla 8 y Plaza Las Camelias.
