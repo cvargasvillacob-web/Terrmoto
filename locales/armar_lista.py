@@ -164,6 +164,13 @@ def evaluar(item):
         p_renta, incumple = min(p_renta, 1), True
         confirmar.append(f"si el total es negociable (supera el máximo de US${TOTAL_MAXIMO:,}/mes)")
 
+    # Competencia confirmada en la misma plaza o a menos de la distancia mínima a una cadena.
+    # No se descarta del todo (puede servir otra unidad o cambiar el dato), pero sale de las A.
+    competencia = str(item.get("competencia") or "").strip()
+    if competencia and not descarte:
+        incumple = True
+        confirmar.append(f"competencia cercana: {competencia}")
+
     n_ola = ola(item.get("zona"))
     p_zona = {1: 3, 2: 2, 3: 1}[n_ola]
 

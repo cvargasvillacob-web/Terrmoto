@@ -1410,3 +1410,26 @@ No entró ningún anuncio nuevo. Volvieron a salir 15 conocidos, solo con notas 
   - Vacamonte: solo Westland Mall.
   - Cerro Silvestre: solo el local conocido de 150 m².
   - Ningún cierre de farmacias ni de otros bancos en 2026. Banistmo solo se mudó en 2024 de Westland a Plaza Paseo Costa Verde.
+
+## Este (corrida del 27 dic, ángulo administradoras de plazas)
+
+- **Centro Comercial Pacora: Xtra Market confirmado dentro del mismo centro.** Lo confirman tres fuentes:
+  - Panamá 24 Horas: inauguración en 2017, unos 3,828 m².
+  - Waze: «Centro Comercial Pacora, diagonal a la entrada de Carr. Interamericana», tel. 290-9000.
+  - Xtra Farma y Sucursales.net: local #2.
+  - **El ex-A1 (8256765) pasa a C por competencia.** `armar_lista.py` acepta ahora un campo `competencia`: si trae texto, el anuncio sale de las A y la razón aparece en «confirmar».
+  - Solo serviría si Xtra hubiera cerrado. Ninguna fuente lo indica.
+  - La administración del centro sigue sin aparecer. El proxy bloquea el registro 952393 de Panamá Emprende: tiene que abrirlo una persona.
+- **C.C. La Doña:** Infoguía da el 295-9345 / 1026 (8:00-21:00) para el «Centro Comercial La Doña (Sede Principal)». Puede ser la administración. Una llamada cubre los tres avisos del centro.
+- **Costa Sur:** los avisos mencionan una oficina de administración dentro del centro, sin teléfono. Preguntar en persona; cubre la veintena de avisos de esa plaza.
+- **Plaza Canaima:** la ficha P113014 de Inmopanama es del PH Plaza Canaima de Obarrio (128.5 m², US$2,900), no de la plaza de Felipillo. En Felipillo sigue solo el local de 140 m² a US$1,680.
+- **Crystal Plaza:** el P.H. figura como «PH Crystal Plaza Mall» (clasificado de Banco General). No sale la empresa administradora.
+- **Terranova y Plaza Las Mañanitas:** solo hay corredores. Galceb republica en Plaza Las Mañanitas el local de 353 m² «a estrenar» a US$7,500, con mantenimiento incluido.
+- **Esquinero de Pedregal:** Galceb lo sigue publicando a US$3,000. Sigue sin medida de la planta baja aparte del altillo.
+- **Nuevos:**
+  - B: Costa Sur, bienesonline LOA53849, solo título.
+  - D: Costa Sur, sansondiaz 7340980, 205 m² en segunda planta a US$1,500.
+  - D: galera en Pacora, Encuentra24 33392629.
+- **Sin resultado:**
+  - El permiso RLA-1364 de Pacora sigue sin plaza visible.
+  - El B «Avenida Central» sigue sin barrio confirmado.
