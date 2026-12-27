@@ -1389,3 +1389,24 @@ No entró ningún anuncio nuevo. Volvieron a salir 15 conocidos, solo con notas 
   - Ningún otro cierre de sucursales en el grupo en 2026, ni supermercados de barrio en venta.
   - El centro comercial de Brisas de Las Cumbres sigue sin promotor visible: hay que abrir el PDF de la Dirección de Obras.
 - **Fuera de zona:** local para minisúper en Torrijos Carter, 292 m², en venta por US$110,000.
+
+## Oeste (corrida del 26 dic, búsqueda por barrio + ángulo «para supermercado»)
+
+- **Nuevos B (los cuatro sin área confirmada):**
+  - **El Coco, «para minisúper o bodega», US$2,500** (listado «mall» de Mitula en La Chorrera). El resumen lo ubica en Uni Plaza, en planta baja o mezzanine.
+    - Confirmar el área (120 m² o más), la planta y que no esté dentro de un mall.
+    - Puede ser otra unidad de Los Guayacanes / Uni Plaza.
+  - **Plaza Italia (Barrio Colón), 200 m² en dos niveles, US$1,800** (iCasas). Puede ser el Veral 9653130, de 220 m² con solo 60 m² en planta baja. Preguntar cuánto mide la planta baja.
+  - **Costa Verde, local con terraza de 200 m², US$3,750** (Bienes Online). La terraza puede indicar planta alta o un restaurante.
+  - **«Boulevard Costa Verde», US$2,800** (Encuentra24 30713162). Probablemente es viejo: confirmar si sigue vigente y cuánto mide.
+- **Esquinero de Costa Verde (33371892): descartado.** Mide 44 m², cuesta US$1,200 y es solo para restaurante.
+- **Titán La Chorrera:** abrió el 8 oct 2026 en la Av. de las Américas, frente a Domino's Pizza, sin nombre de plaza. No es supermercado (hogar, tecnología, juguetes).
+  - En esa avenida coinciden Titán, Plaza Italia, Venture Plaza y la antigua sede de Multibank. Recorrer la cuadra y ver qué locales hay libres y a qué distancia queda el supermercado más cercano.
+- **Town Center Arraiján (Burunga, Calle La 2000):** ahí se muda el Municipio de Arraiján. El arrendador es Good Year Investment Corp. (TVN). La Gaceta Oficial confirma 27 locales y 2,998.41 m².
+  - Es un mall cerrado, así que sus locales no sirven. Pero el tráfico de las oficinas municipales favorece al A de 225 m² de Plaza 2.000 si queda cerca: medir la distancia en el recorrido.
+- **Plaza de Guadalupe sobre la Interamericana:** tiene una unidad en planta baja de 143 m² a US$1,562, con precio promocional de US$11/m² (normal US$16). Si hay unidades contiguas, dos darían ~286 m² por ~US$3,150 (cálculo propio). Sigue sin nombre.
+- **Sin resultado:**
+  - Barrio Balboa: los resultados eran de la Av. Balboa de la capital.
+  - Vacamonte: solo Westland Mall.
+  - Cerro Silvestre: solo el local conocido de 150 m².
+  - Ningún cierre de farmacias ni de otros bancos en 2026. Banistmo solo se mudó en 2024 de Westland a Plaza Paseo Costa Verde.
