@@ -1450,3 +1450,27 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
 - **Brisas Mall:** un estudio ambiental del «Centro Comercial Paseo Drive», promovido por Brisas del Norte Development, S.A., salió en la búsqueda (documentoesia 59461, 62514, 51034 o 55963). No se sabe si es el mismo edificio.
 - **Los Andes I, 300 m²:** los US$7,500 salen junto a otro aviso del listado de iCasas y pueden no ser de este local.
 - **Sin administración localizable:** Point Plaza (ex Multibank), Plaza Delta, Atenea, Parada San Isidro, Plaza Fortuna, Plaza Conquistador, Plaza Milla 8 y Plaza Las Camelias.
+
+## Oeste (corrida del 27 dic, ángulo administradoras de plazas)
+
+- **Contactos oficiales de las plazas de Costa Verde** (web.costaverde.com.pa):
+  - Market Plaza: tel. **246-0555** e info@marketplaza.com.pa. Es la línea oficial; el 396-7030 era de directorio. Preguntar por el local E.2-2 que dejó Multibank.
+  - Plaza Central: info@plazacentral.com.pa.
+  - Fortune Plaza: fortuneplaza@fortunepty.com.
+  - La página trae además un celular por plaza.
+- **Terrazas de Costa Verde:** la construyó Construcciones RJT en 2025 (35 locales). Tel. 203-2831, info@construcciones-rjt.com. Es la constructora, no necesariamente la administración.
+- **Competencia de cadena en la Av. de las Américas:** hay un Super 99 en Plaza Italia, y un aviso de GGI dice «cerca a supermercado 99 de plaza Italia». La cuadra de Plaza Italia, Venture Plaza y Titán pierde interés para el recorrido.
+  - Plaza Italia (GGI 1973225) mide 150 m² en planta baja + 50 m² de mezzanine y es un aviso antiguo. Pasa a C por competencia; no sirve.
+- **La Marquesa (West Developers, west-developers.com/la-marquesa):** strip mall de más de 50 locales en 3 plantas, desde 45 m², con más de 150 estacionamientos. La promotora es Punto Oeste, S.A. (estudio ambiental).
+  - Está frente a un Super 99 y tiene a Súper Xtra como ancla. El registro de 248.25 m² y el nuevo aviso de Mercado Libre (96-250 m², B/.1,440, de hace un año) pasan a C por competencia.
+- **Plaza Panamá Oeste:** sin administración ni registro P.H. El canal práctico es el WhatsApp general de Inmopanama (+507 6847-7001), ya anotado en el registro «desde 300.31 m²».
+- **Plaza de Guadalupe «desde 136 m²»:** probablemente no es Plaza Milenio, que aloja oficinas del Sistema Penal Acusatorio y la DIJ y tiene poco estacionamiento (inferencia).
+  - Hoy el listado de Guadalupe de Encuentra24 solo muestra el aviso de 142.84 m². La promoción de 136 m² puede haber salido: abrir el listado a mano pronto.
+- **Grupo Gestiones, 300 m²:** el resumen dice ahora que los US$340,000 son precio de venta, así que se ofrece en alquiler y en venta. La planta sigue sin salir.
+- **Datos que no cuadran:**
+  - Un resumen atribuye Plaza 2.000 a C&M Bienes Raíces y no a GGI.
+  - Otro ubica la plaza de «125 a 251.24 m²» en Plaza Ayin (vía Puerto Vacamonte).
+- **Nuevos:**
+  - C: El Coco, 700 m² en obra gris a US$4,200, con 6 estacionamientos (Compreoalquile). Preguntar si se subdivide.
+  - D: Plaza Las Colinas, 150 m² a B/.2,000.
+- **Sin administración localizable:** Uni Plaza / Los Guayacanes (los avisos la mezclan con Uniplaza de Costa Verde), Plaza Italia, Venture Plaza y Plaza Las Colinas.
