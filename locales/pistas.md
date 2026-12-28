@@ -1474,3 +1474,25 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - C: El Coco, 700 m² en obra gris a US$4,200, con 6 estacionamientos (Compreoalquile). Preguntar si se subdivide.
   - D: Plaza Las Colinas, 150 m² a B/.2,000.
 - **Sin administración localizable:** Uni Plaza / Los Guayacanes (los avisos la mezclan con Uniplaza de Costa Verde), Plaza Italia, Venture Plaza y Plaza Las Colinas.
+
+## Este (corrida del 28 dic, revisión de competencia de las A; sustituye al ángulo Justo & Bueno, agotado)
+
+- **Tres A pasan a C por un supermercado de cadena en la misma plaza o al lado (campo `competencia`):**
+  - **Plaza Costa Sur, 355 m² (32591520):** Supermercados Rey es ancla del C.C. Costa Sur. La cercanía de El Machetazo no está medida.
+  - **Crystal Plaza, 277 m² (Capital 9399665):** está al lado del Super Xtra Los Pueblos («C.C. Crystal Plaza, alado del Xtra»), con un Super 99 enfrente, dentro de Los Pueblos.
+  - **C.C. Los Pueblos, 369 m² (dk-realty 6241716):** tiene un Super 99 dentro del centro y el Super Xtra enfrente.
+  - Por las mismas fuentes también pasan a C los B de esas plazas: Costa Sur 33001920, 32613080, 32692457 y 32758093; Crystal Plaza 31243554; Los Pueblos 32576658.
+- **Los Pueblos está saturado:** Super 99, Super Xtra y posiblemente un Hiper Rey (titular de 2025, sin verificar). Bajar el resto de avisos de Los Pueblos cuando reaparezcan (el esquinero de Sansón Díaz, 31798217).
+- **Megamall tiene un Super 99 dentro** (Panamá América, 2019). Sumado al Hiper Rey de La 25, el entorno de Nuevo Tocumen queda muy cubierto.
+  - El A de Breslau (240 m²) sigue en A porque ninguna fuente lo ubica en Megamall. Puede ser el mismo que el nuevo C de Megamall de 244 m² «cerca de la entrada del Super 99» (US$4,200).
+- **Siguen en A, con duda:**
+  - Kaf, 241 m² en 24 de Diciembre: sin dirección. Century Administradora tiene ahí la «Plaza La Onda y El Fuerte»: preguntar si es esa.
+  - Local frente al Metro, 340 m² (Domingo Díaz): sin cadena en la plaza, pero hay un Rey y un Super 99 en Villa Lucre sin distancia medida.
+  - PH de Juan Díaz (US$1,200) y Pedregal (Iverpa): sin dirección.
+  - Las Mañanitas (32519383): parece una nave de un parque logístico de ~118,000 m² con 7 baños. El anteproyecto está en documentoesia 37039: abrirlo a mano.
+- **Nuevos:**
+  - B: Encuentra24 33346330 en Llano Bonito, 340 m² en planta baja, construcción de 2025, frente a la estación de la Línea 2. Casi seguro es el mismo local que la A 33141622: una sola llamada.
+  - B: Llano Bonito 32654005 y 32654120, sin datos, de la misma plaza.
+  - C: Megamall 244 m² (arriba); Crystal Plaza 31932130 y 33199547.
+  - D: 33346358 (170 m², misma plaza frente al Metro); 32998618 (Don Bosco, planta alta).
+- El geocodificador de OpenStreetMap está bloqueado en esta sesión: las distancias no se pueden medir en mapa. Solo cuentan las fuentes que dicen «misma plaza», «al lado» o «frente a».
