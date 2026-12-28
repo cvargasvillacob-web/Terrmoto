@@ -1496,3 +1496,24 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - C: Megamall 244 m² (arriba); Crystal Plaza 31932130 y 33199547.
   - D: 33346358 (170 m², misma plaza frente al Metro); 32998618 (Don Bosco, planta alta).
 - El geocodificador de OpenStreetMap está bloqueado en esta sesión: las distancias no se pueden medir en mapa. Solo cuentan las fuentes que dicen «misma plaza», «al lado» o «frente a».
+
+## Norte y San Miguelito (corrida del 28 dic, revisión de competencia de las A)
+
+- **Dos A pasan a C por un supermercado de cadena (campo `competencia`):**
+  - **La Gran Estación, 352 m² a US$3,780:** el supermercado El Fuerte está al otro lado de la calle (La Estrella 2016, Panamá América; Compreoalquile anuncia el local en «El Fuerte - La Gran Estación»). Falta confirmar que El Fuerte siga abierto: la fuente más reciente es de hace unos 4 años.
+    - Por la misma razón pasan a C tres B del centro: Encuentra24 32079586, Servmor 22630 y Capital 10440925 (US$3,250).
+  - **Plaza Premier, Brisas del Golf, 224 m² (32691244):** Riba Smith Brisas del Golf queda a ~170 m (Mapcarta W630076033, visto solo en el resumen del buscador). La sucursal está en la Av. Club de Golf con Calle Manuel A. Zárate.
+- **Brisas del Golf está saturado:** Super 99, Rey, Riba Smith y PriceSmart.
+  - Pasar a C cuando reaparezcan: la B 32590145 de Golf Park Plaza («justo al lado de PriceSmart») y las B de Brisas Mall (253 y 341 m²), que según un resumen queda junto a Super 99 y Rey.
+- **Siguen en A, con duda:**
+  - Plaza Brisas, 300 m²: si es «Plaza Brisas Mall» (RE/MAX 507) tiene competencia al lado. Pero el aviso de 2022 dice 80 estacionamientos y Brisas Mall anuncia más de 220.
+  - Vía Club de Golf, 300 m² (hoy gimnasio): medir la distancia al Riba Smith.
+  - Plaza La Villa, 400 m²: sigue sin ubicarse; no se pudo revisar la competencia.
+  - Esquinero de Paraíso, Altos de Panamá (296 m²) y Omar Torrijos (260 m²): sin dirección exacta; ninguna fuente pone una cadena en esos barrios.
+  - Vía España / Victoriano Lorenzo, 307 m²: la ubicación está en conflicto. Si es Victoriano Lorenzo, puede quedar cerca de El Fuerte.
+- **Sigue en A sin cadena encontrada:** City Plaza El Crisol, 341.25 m² (Regency). La primera pregunta sigue siendo la planta.
+- **Contactos:**
+  - La Gran Estación: fijo 388-7595 (Infoguía), Av. Simón Bolívar con Calle 100 Oeste. Foursquare lista un Justo & Bueno dentro: el local de 352 m² podría ser el antiguo J&B (sin confirmar).
+  - Plaza Premier: fijo 200-0191 (Facebook, según el resumen), quizá la administración.
+- **Nuevo:** D, bodega de 1,008 m² a US$4,700 detrás de La Gran Estación (smcrealestatepty 9011061).
+- Sin resultados: dueño directo en Las Cumbres, Gonzalillo y Villa Zaita (solo reapareció la casa de Villa Zaita); Nuevo Méjico, Lucha Franco, Chivo Chivo y Villa Unida; Monte Oscuro, Mano de Piedra, Cerro Batea y Samaria. Salió sin enlace un local de 288 m² a US$3,350 en Mano de Piedra, que puede ser el de 288 m² de Capital en La Gran Estación.

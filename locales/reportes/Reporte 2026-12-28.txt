@@ -1,10 +1,10 @@
 *Locales para supermercado de 250 m²*
 Reporte del 28 dic 2026
 
-En seguimiento: 289 anuncios (32 A · 207 B · 50 C)
+En seguimiento: 289 anuncios (30 A · 204 B · 55 C)
 Nuevos en las últimas 24 horas: 8
 
-*Prioridad A: llamar primero (32)*
+*Prioridad A: llamar primero (30)*
 1. Las Cumbres — Local en Plaza La Villa, Las Cumbres, 400 m2 sobre la calle principal
    400 m² · US$3,200/mes · US$8/m²
    https://www.icasas.com.pa/alquiler/locales/ciudad-panama/cumbres-cumbres
@@ -89,16 +89,10 @@ Nuevos en las últimas 24 horas: 8
 28. San Miguelito — alquiler Local en Omar Torrijos, San Miguelito (8137040)
    260 m² · US$2,600/mes · US$10/m²
    https://www.icasas.com.pa/propiedad/5090-9571-19246fe-49e5ad2d80c5-7329
-29. San Miguelito — ¡LOCAL COMERCIAL EN ALQUILER EN SAN MIGUELITO – GRAN ESTACIÓN!
-   352 m² · US$3,780/mes · US$10.7/m²
-   https://www.icasas.com.pa/alquiler/locales/san-miguelito/p_4
-30. San Miguelito — Local de 224 m² en Plaza Premier, Brisas del Golf (título exacto no v…
-   224 m² · US$2,500/mes · US$11.2/m²
-   https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/local-rental-in-brisas-del-golf-plaza-premier-kc/32691244
-31. Juan Díaz (Don Bosco) — Alquiler de local comercial en plaza soluciones industriales - P7348
+29. Juan Díaz (Don Bosco) — Alquiler de local comercial en plaza soluciones industriales - P7348
    294 m² · US$4,500/mes · US$15.3/m²
    https://www.inmopanama.com/alquiler-de-local-comercial-en-plaza-soluciones-industriales_p-7348.htm
-32. San Miguelito — Local Comercial sobre la vía España (icasas lo lista en Victoriano Lo…
+30. San Miguelito — Local Comercial sobre la vía España (icasas lo lista en Victoriano Lo…
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
