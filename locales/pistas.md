@@ -1533,3 +1533,26 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
 - **El Machetazo No. 18 (La Chorrera):** no tiene dirección publicada. Hay un estudio ambiental de «Tienda y Supermercado Chorrera» en Barrio Colón (documentoesia 84488) que podría ser esa sucursal. Es una hipótesis: abrir el PDF a mano.
 - **Nuevo:** B, «Alquilo Amplio Local Comercial En Arraiján, Orilla De Calle», US$3,500, con estacionamiento al frente y 35 techados en sótano. Sin área, barrio ni página concreta.
 - **Sin resultados útiles:** Guadalupe (110 m²), El Coco (55 m²), Cerro Silvestre (una «galera» de 300 m²), Vista Alegre (300 m² dentro de Westland Mall) y Vacamonte (Plaza Ayin, 140 m²). Tampoco salieron anuncios de dueño directo.
+
+## Este (corrida del 29 dic, ángulo plazas nuevas + pendientes)
+
+- **Llano Bonito, frente a la Línea 2: una sola llamada.** Los avisos 33346330, 33141622 (A) y 32654120 son la misma oferta. Es un complejo nuevo sobre la Domingo Díaz, cerca de Villa Lucre, que ofrece «los 2 últimos locales disponibles»: dos de 170 m² que se unen en 340 m², a US$2,380 cada uno (US$4,760 juntos) más US$1.50/m² de mantenimiento.
+  - Al 32654120 (fechado 03/07/2026) no se le llenaron área ni precio, para que la misma oferta no salga dos veces como A.
+  - Sin nombre de plaza ni administración. La dirección (Horacio Clare Lewis) remite a los estudios ambientales 69695 y 95778 de documentoesia, que el proxy bloquea: abrirlos a mano para ver el promotor.
+  - Competencia sin resolver: ninguna fuente pone una cadena en la plaza ni enfrente. Hay un Rey y un Super 99 en Villa Lucre, sin distancia medida.
+- **Plaza Nuevo Tocumen es de Proyecta** (proyecta.com.pa/proyectos/440): está sobre la Interamericana y tiene unos 13,800 m² rentables. TVN y En Mayúscula confirman que la Caja de Ahorros cerró ahí el 1 dic.
+  - Preguntar a Proyecta (391-2838) por ese local, además de a la administración (386-7107).
+- **Kaf, 241 m², 24 de Diciembre (A):**
+  - Sin dirección. Según el resumen, el aviso también sale en la página de 24 de Diciembre de Encuentra24, a B/.5,000. Ahí se puede buscar la ficha con el contacto.
+  - Expensas en conflicto: US$1,500 según el resumen, contra US$541 anotados antes.
+  - Probablemente no está en la Plaza La Onda y El Fuerte, que tiene más de 500 estacionamientos techados; el Kaf dice 29 (inferencia).
+- **Breslau, 240 m² (A):** ninguna fuente lo pone dentro de Megamall. No cuadra con el C de Megamall de 244 m² a US$4,200, aunque podría ser el mismo local con otro precio.
+- **Nuevo C en Megamall:** panamainv 5088429, 285.75 m² a US$2,850 (~US$10/m²), en venta o alquiler. Es interior de mall, Megamall tiene un Super 99 dentro y la planta no aparece.
+- **Plaza Canaima:** nadie ofrece en alquiler los tres locales del primer nivel que se venden (28646303). En alquiler solo sigue el de 140 m² en planta baja a US$1,680 (Grupo Mi Vivienda). Un resumen cita otro de 140 m² a US$2,100, sin enlace.
+- **Gran Plaza Tocumen (PCG):** según la página del promotor, la obra va por el movimiento de tierra y las fundaciones, sin fecha de apertura.
+- **Sin plazas nuevas** en Las Garzas, San Antonio, Cabra, Ciudad Belén, Altos de Tocumen, Ciudad Radial, 24 de Diciembre ni Felipillo. Tampoco salieron avisos de dueño directo en rango.
+- **Nuevos D (13):**
+  - dos locales en planta alta frente al Metro en Don Bosco (32729551 y 33345020);
+  - un local de 54 m² en Ciudad Radial;
+  - ocho galeras o bodegas (Llano Bonito, Juan Díaz, Tocumen y Pacora);
+  - dos «oficina-local» en Plaza Tocumen.
