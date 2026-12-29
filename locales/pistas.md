@@ -1556,3 +1556,27 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - un local de 54 m² en Ciudad Radial;
   - ocho galeras o bodegas (Llano Bonito, Juan Díaz, Tocumen y Pacora);
   - dos «oficina-local» en Plaza Tocumen.
+
+## Norte y San Miguelito (corrida del 29 dic, ángulo plazas nuevas + pendientes)
+
+- **Plaza La Villa (A1): sigue sin ubicarse.**
+  - La única fuente es la página de Galceb 868184, que mezcla avisos: un local de 54 m² amoblado, un apartamento en Margarita (Colón) y US$4,470.
+  - Las fichas individuales de Galceb llevan el sector en la URL (p. ej. `local-alquiler-la-cabima-chilibre/7855565`). Pedirle a Galceb (830-5860) el código del aviso resuelve dónde está.
+  - Mientras tanto, tratarlo como A dudoso: no hay confirmación de que esté en el Norte.
+- **Brisas del Golf: más registros pasan a C.**
+  - Golf Park Plaza 32590145 y 33092317: el propio aviso dice «justo al lado de PriceSmart». La plaza está en la Av. Mauricio F. Zárate.
+  - Brisas Mall, 253 y 341 m², y el esquinero de 211 m²: «junto al Super 99 y Rey de Brisas», según un aviso de corredor (probablemente el 29852176).
+  - Nuevo C: Brisas Mall 341 m² (Encuentra24 33270730). Un resumen da US$7,250 (~US$21.3/m²) sin ligarlo al enlace. Probablemente es la ficha del B de 341 m² de Compreoalquile.
+- **Coworkers 9959092 sube a A (253 m² a US$3,800, ~US$15/m²).** Un resumen de esa ficha dice «253 m² de área construida».
+  - Ojo: 253 m² es la misma cifra que la unidad de Brisas Mall. Si es ese local, tiene competencia al lado y pasa a C. La planta sigue sin confirmar.
+  - En la llamada, preguntar primero la plaza y la planta.
+- **Plaza Brisas, 300 m² (A):** puede ser uno de tres edificios:
+  - «Plaza Brisas Mall», en Calle 29 Norte, Rufina Alfaro (Postnet). Tiene Super 99 y Rey al lado.
+  - «Plaza Brisas 507», frente a PriceSmart.
+  - «PH Plaza Brisas del Golf» (Waze).
+  - Si es cualquiera de los dos primeros, pasa a C.
+- **Vía Club de Golf, 300 m² (gimnasio, A):** sigue sin dirección ni planta. No se puede medir la distancia al Riba Smith.
+- **Otro Rey en Brisas del Golf:** «Rey Brisas Norte», en Plaza North Side Galleries (La Prensa). Puede ser el mismo de Brisas Mall.
+- **Conconcreto, «Plaza comercial Transístmica»:** sótano, planta baja y un nivel, ~11,640 m², en etapa de diseño. La página es de hace ~3.8 años y no dice el tramo. Averiguar si se construyó.
+- **Nuevo B:** «Se Alquilan Locales en Kennedy Golf Plaza Brisas del Golf» (Prime List Panama). La URL sugiere una plaza nueva «para 2026». No se sabe si está en San Miguelito o en Arraiján.
+- **Sin plazas nuevas:** Las Cumbres, Alcalde Díaz, Villa Zaita/Gonzalillo, Chilibre, Altos de Las Cumbres, Ciudad del Lago, Villa Grecia, Los Andes 2, Cerro Viento y la vía Domingo Díaz. Tampoco salieron avisos de dueño directo en rango.
