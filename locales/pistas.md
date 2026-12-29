@@ -1517,3 +1517,19 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - Plaza Premier: fijo 200-0191 (Facebook, según el resumen), quizá la administración.
 - **Nuevo:** D, bodega de 1,008 m² a US$4,700 detrás de La Gran Estación (smcrealestatepty 9011061).
 - Sin resultados: dueño directo en Las Cumbres, Gonzalillo y Villa Zaita (solo reapareció la casa de Villa Zaita); Nuevo Méjico, Lucha Franco, Chivo Chivo y Villa Unida; Monte Oscuro, Mano de Piedra, Cerro Batea y Samaria. Salió sin enlace un local de 288 m² a US$3,350 en Mano de Piedra, que puede ser el de 288 m² de Capital en La Gran Estación.
+
+## Oeste (corrida del 28 dic, revisión de competencia de las A)
+
+- **Ninguna A del Oeste pasa a C.** No hay ninguna fuente que diga «misma plaza», «al lado» o «frente a», ni una distancia menor de ~700 m. Eso significa «sin confirmar», no «limpias»: no salieron las direcciones de El Machetazo No. 18, Xtra Market Chorrera ni de ningún Romero en La Chorrera.
+- **Revisar primero en campo (indicios de competencia):**
+  - **Plaza 2.000 (225 m²) y Sector 9 (222.49 m²), Burunga:** el aviso dice «cerca a supermercado». El Arraiján Town Center, en la misma vía La 2000, tiene a Super 99 como ancla (atc.com.pa), y Paseo Plaza Arraiján (Panamericana) tiene un Rey. Si la distancia es menor de ~700 m, las dos pasan a C. Pueden ser el mismo local (mismo anunciante, GGI).
+  - **Brisas del Golf de Arraiján (304 m²):** hay un Super 99 frente a La Marquesa, pero el aviso no da plaza ni calle.
+  - **Costa Verde (339 m², iCasas):** la plaza no está identificada. Hoy la página 2 de iCasas solo muestra el 339 m² de Barrio Balboa (Galceb), así que probablemente es el mismo inmueble.
+  - **250 m² de Barrio Colón (bienesonline):** «cerca del XTRA», sin distancia.
+- **Av. de las Américas:** el 379 m² (32127874 y 32444416) y el de Grupo Gestiones (300 m²) estarían en Plaza Panamá Oeste (YAJOIS, local 1-A), sobre la misma avenida que el Super 99 de Plaza Italia y el Titán. Una sola visita cubre las tres A y las dos cadenas.
+- **RAH PA 24-6302 (306 m²):** el «Trivimar» del aviso es una fábrica de muebles en Nuevo Arraiján (Av. Los Pinos, Calle 2.ª, «entrando por Hopsa segunda»), no un supermercado. La cadena conocida más cercana es el Super 99 Valle Hermoso, sin distancia. Puede ser el mismo local que el de GGI en Juan D. Arosemena (310 m²).
+- **Sin ninguna cadena ubicada cerca:** Galceb Barrio Balboa (339 m²), Veral Barrio Balboa (375 m²), 32275280 (375 m²), El Coco Id2781 (300 m²) y Av. Mariano Rivera (350 m²).
+- **Galceb (339 m²):** iCasas lo muestra a US$1,500 con un «-46%», probablemente rebajado desde ~US$2,795. Eso explicaría el conflicto de precio.
+- **El Machetazo No. 18 (La Chorrera):** no tiene dirección publicada. Hay un estudio ambiental de «Tienda y Supermercado Chorrera» en Barrio Colón (documentoesia 84488) que podría ser esa sucursal. Es una hipótesis: abrir el PDF a mano.
+- **Nuevo:** B, «Alquilo Amplio Local Comercial En Arraiján, Orilla De Calle», US$3,500, con estacionamiento al frente y 35 techados en sótano. Sin área, barrio ni página concreta.
+- **Sin resultados útiles:** Guadalupe (110 m²), El Coco (55 m²), Cerro Silvestre (una «galera» de 300 m²), Vista Alegre (300 m² dentro de Westland Mall) y Vacamonte (Plaza Ayin, 140 m²). Tampoco salieron anuncios de dueño directo.

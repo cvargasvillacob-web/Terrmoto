@@ -1,8 +1,8 @@
 *Locales para supermercado de 250 m²*
 Reporte del 28 dic 2026
 
-En seguimiento: 289 anuncios (30 A · 204 B · 55 C)
-Nuevos en las últimas 24 horas: 8
+En seguimiento: 290 anuncios (30 A · 205 B · 55 C)
+Nuevos en las últimas 24 horas: 7
 
 *Prioridad A: llamar primero (30)*
 1. Las Cumbres — Local en Plaza La Villa, Las Cumbres, 400 m2 sobre la calle principal
@@ -96,10 +96,13 @@ Nuevos en las últimas 24 horas: 8
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (8)*
+*Otros nuevos, con datos por confirmar (7)*
 • Juan Díaz — Retail spaces for rent across from the metro station (título tomado d…
    340 m² · NUEVO
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/retail-spaces-for-rent-across-from-the-metro-station/33346330
+• Arraiján — Alquilo Amplio Local Comercial En Arraiján, Orilla De Calle
+   US$3,500/mes · NUEVO
+   https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/prov-panama-arraijan-arraijan
 • Juan Díaz — Premises for rent opposite the metro station (título tomado del slug…
    datos por confirmar · NUEVO
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/premises-for-rent-opposite-the-metro-station/32654005
@@ -109,12 +112,6 @@ Nuevos en las últimas 24 horas: 8
 • Tocumen — Local de 244 m² en planta baja en Megamall, cerca de la entrada del S…
    244 m² · US$4,200/mes · US$17.2/m² · NUEVO
    https://www.encuentra24.com/panama-es/bienes-raices-alquiler-comercios/prov-panama-ciudad-de-panama-tocumen
-• La Chorrera — Local comercial de 700 m² en El Coco, La Chorrera, en obra gris (títu…
-   700 m² · US$4,200/mes · US$6/m² · NUEVO
-   https://www.compreoalquile.com/locales-comerciales-en-alquiler-en-la-chorrera.html
-• Arraiján — Se Alquilan Locales Comerciales En Marquesa Plaza, Nuevo Emperador
-   datos por confirmar · NUEVO
-   https://inmueble.mercadolibre.com.pa/MPA-565621508-se-alquilan-locales-comerciales-en-marquesa-plaza-nuevo-emperador-_JM
 • Juan Díaz — Alquiler de Local Comercial Los Pueblos- P.H Crystal Plaza
    datos por confirmar · NUEVO
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/alquiler-de-local-comercial-los-pueblos-p-h-crystal-plaza/31932130
