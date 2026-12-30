@@ -1599,3 +1599,22 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
 - **Nuevo B:** Encuentra24 33249268, «local comercial en El Centro de La Chorrera (DR)», en Barrio Colón: 460 m² de construcción sobre 800 m² de terreno, a US$3,800.
   - El área y el precio se ligaron por el orden del resultado: abrir el aviso antes de llamar. Preguntar cuánto mide la planta baja; puede ser una casa adaptada.
 - **Sin resultados:** plazas nuevas en Vacamonte, Cerro Silvestre, Nuevo Arraiján, Vista Alegre, Burunga, Juan D. Arosemena, Guadalupe y El Coco; residenciales Altos de Vacamonte, Nuevo Chorrillo, Valle Hermoso y Lago Emperador; búsquedas «locales a estrenar» y «plaza en construcción». Tampoco salieron avisos de dueño directo.
+
+## Este (corrida del 30 dic, ángulo «para supermercado»)
+
+- **Kaf de la 24 de Diciembre: lo publica GGI** (Grupo Gestión Inmobiliario), según el listado de Encuentra24 de 24 de Diciembre. Lo respalda que GGI publica también el aviso hermano «…289M2 KAF» a US$6,200.
+  - Se llenó `anunciante` en el A de 241 m² y en el C de 289 m². Con una sola llamada a GGI (236-3785) se cubren los tres avisos Kaf: 241, 289 y 336 m².
+  - Siguen sin salir la ficha individual, la dirección, la plaza y la planta. El precio de B/.5,000 no está ligado con certeza a esta ficha, y las expensas no cuadran (US$541 o US$1,500).
+- **No hay cierres de 2026 en el Este:** ni bancos (Banistmo, Banco General, BAC, Banesco, Global Bank), ni farmacias (Arrocha, Metro, El Javillo), ni tiendas (Conway, Rodelag, Novey, Cochez).
+  - BAC absorbió Multibank y traslada sucursales, pero ninguna del Este: Brisas del Golf, Las Tablas, San Francisco, Santiago Central, Street Mall y Transístmica (Res. SBP 2026-00360). La de Brisas del Golf ya está anotada para el grupo Norte.
+- **Traspasos de minisúper en la Gaceta Oficial** (venden el negocio, el local no queda libre; sirven como competencia de barrio en el recorrido):
+  - «Mini Super Hong No. 1», en Las Garzas de Pacora (calle principal, manzana 3, lote 32);
+  - un negocio en la calle 41-A de Tocumen (24 de Diciembre).
+- **Centro Comercial Pacora:** ninguna unidad de 200-350 m² se anuncia aparte. Sigue en C por el Xtra Market.
+- **Pacora, 176 m² a US$750, «ideal para minisúper»,** cerca de la Panamericana y de la policía. Salió sin enlace. Puede ser el 33071652, anotado a US$650. Queda bajo los 180 m², así que no se cargó.
+- **Nuevos D (6):**
+  - Galera de 1,330 m² con 4 andenes en Tocumen (32280667), a ~US$11,310. Que «fue un supermercado» no se confirmó.
+  - En Las Mañanitas, galeras de 1,330 m² (31299242, probablemente la misma) y de 1,534 m², y una bodega de 550 m².
+  - Galera de 2,586 m² en Juan Díaz.
+  - Ofidepósito de Coworkers en Tocumen (4929920), de 228 m² en planta baja + 105 m² de mezanine, a US$2,300.
+- **Sin nada nuevo en rango:** Altos de Tocumen, La Doña, Felipillo, Pacora y Pedregal. No salió ningún aviso «apto para supermercado» ni «ex banco», ni de dueño directo.
