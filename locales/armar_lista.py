@@ -169,7 +169,7 @@ def evaluar(item):
     competencia = str(item.get("competencia") or "").strip()
     if competencia and not descarte:
         incumple = True
-        confirmar.append(f"competencia cercana: {competencia}")
+        confirmar.append(f"competencia cercana: {competencia.rstrip('. ')}")
 
     n_ola = ola(item.get("zona"))
     p_zona = {1: 3, 2: 2, 3: 1}[n_ola]

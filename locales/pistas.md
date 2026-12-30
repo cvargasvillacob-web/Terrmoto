@@ -1580,3 +1580,22 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
 - **Conconcreto, «Plaza comercial Transístmica»:** sótano, planta baja y un nivel, ~11,640 m², en etapa de diseño. La página es de hace ~3.8 años y no dice el tramo. Averiguar si se construyó.
 - **Nuevo B:** «Se Alquilan Locales en Kennedy Golf Plaza Brisas del Golf» (Prime List Panama). La URL sugiere una plaza nueva «para 2026». No se sabe si está en San Miguelito o en Arraiján.
 - **Sin plazas nuevas:** Las Cumbres, Alcalde Díaz, Villa Zaita/Gonzalillo, Chilibre, Altos de Las Cumbres, Ciudad del Lago, Villa Grecia, Los Andes 2, Cerro Viento y la vía Domingo Díaz. Tampoco salieron avisos de dueño directo en rango.
+
+## Oeste (corrida del 29 dic, ángulo plazas nuevas + pendientes)
+
+- **Kennedy Golf Plaza no está en Arraiján:** queda en la Brisas del Golf de San Miguelito (Av. Domingo Díaz, San Pedro, Juan Díaz) y debe estar lista a fines de 2026.
+  - Cuesta US$50/m² (unidad de 30 m² a US$1,650), más del doble del tope.
+  - Una publicación en X de mayo 2025 la sitúa «frente al Riba Smith». Pasa a C por competencia y precio.
+- **Arraiján Town Center:** está en La 2000, Burunga, con acceso por «la calle de la Policía» (KFC), por la Panamericana y por la autopista del Puente Centenario (estudio ambiental de 2020).
+  - Hoy no se confirmó el Super 99 ni la distancia a Plaza 2.000 o al Sector 9. Por el nombre, Plaza 2.000 estaría sobre la misma vía (inferencia). Medir en campo.
+  - El teléfono no coincide entre fuentes: 210-1425 en una, 6948-0554 en otra.
+- **El Machetazo No. 18 (La Chorrera):** más de 18,000 m², abierta 24 horas (Telemetro, 14 oct 2026), pero sin dirección publicada. Xtra Market Chorrera tampoco tiene dirección.
+  - Sigue sin poder medirse la competencia de los A de Barrio Balboa, Barrio Colón y la Av. Mariano Rivera.
+- **Grupo Gestiones, 300 m² (Plaza Panamá Oeste):** sigue sin planta. El uso sugerido «para banco» encaja con el local de Inmopanama en planta baja «desde 300.31 m²», con caja y bóveda. Podría ser el mismo (inferencia).
+- **250 m² en «La Chorrera Centro» (Compreoalquile):** un segundo resumen lo ubica en Feuillet a US$4,200 (~US$16.8/m²). El precio quedó en blanco porque el dato no está ligado sin ambigüedad. Si se confirma, pasa a A.
+- **El Coco «para minisúper o bodega»:** sin área ni planta. Un resumen puso bajo ese rótulo un aviso de 100 m² a US$750; está anotado como conflicto.
+- **Plaza Paseo de Gracia (Vista Alegre):** 23 locales de varios tamaños, a 7 min del Puerto de Vacamonte (SlideShare, probablemente viejo). Es nueva para la base. Falta la administración y saber si tiene unidades de 200 m² o más.
+- **Vía al Puerto de Vacamonte:** hace ~21 meses desalojaron unos 16 locales por estar sobre una servidumbre pública (Panamá América). Revisar ese tema antes de considerar locales en esa vía.
+- **Nuevo B:** Encuentra24 33249268, «local comercial en El Centro de La Chorrera (DR)», en Barrio Colón: 460 m² de construcción sobre 800 m² de terreno, a US$3,800.
+  - El área y el precio se ligaron por el orden del resultado: abrir el aviso antes de llamar. Preguntar cuánto mide la planta baja; puede ser una casa adaptada.
+- **Sin resultados:** plazas nuevas en Vacamonte, Cerro Silvestre, Nuevo Arraiján, Vista Alegre, Burunga, Juan D. Arosemena, Guadalupe y El Coco; residenciales Altos de Vacamonte, Nuevo Chorrillo, Valle Hermoso y Lago Emperador; búsquedas «locales a estrenar» y «plaza en construcción». Tampoco salieron avisos de dueño directo.
