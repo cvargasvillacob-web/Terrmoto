@@ -1,6 +1,6 @@
 # Locales para llamar — 2026-12-30
 
-453 anuncios revisados: 31 de prioridad A, 201 de prioridad B, 62 de prioridad C y 159 descartados. Actualizado el 30 dic a las 05:03 (hora de Panamá).
+453 anuncios revisados: 31 de prioridad A, 201 de prioridad B, 62 de prioridad C y 159 descartados. Actualizado el 30 dic a las 06:35 (hora de Panamá).
 
 > Los datos salen de resultados del buscador web, no de la lectura del anuncio completo (los portales bloquean el acceso automatizado). Área, precio y vigencia deben confirmarse al abrir el anuncio y en la llamada.
 
@@ -1878,7 +1878,7 @@
 
 ## Prioridad C: incumplen algo negociable (alquiler o tamaño)
 
-### C1 · Tocumen — SE VENDE O ALQUILA LOCAL COMERCIAL EN MEGAMALL 5312JP - US$500,000 USD · NUEVO
+### C1 · Tocumen — SE VENDE O ALQUILA LOCAL COMERCIAL EN MEGAMALL 5312JP - US$500,000 USD
 - **Datos:** 285.75 m² · US$2,850/mes · US$10/m² · planta n/d · ola 1 · 9/9 puntos
 - **Ubicación:** Megamall, Nuevo Tocumen (dentro del centro comercial; la URL lo clasifica en Nuevo Tocumen)
 - **Contacto:** abrir el anuncio para ver el teléfono
