@@ -1606,7 +1606,7 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - Se llenó `anunciante` en el A de 241 m² y en el C de 289 m². Con una sola llamada a GGI (236-3785) se cubren los tres avisos Kaf: 241, 289 y 336 m².
   - Siguen sin salir la ficha individual, la dirección, la plaza y la planta. El precio de B/.5,000 no está ligado con certeza a esta ficha, y las expensas no cuadran (US$541 o US$1,500).
 - **No hay cierres de 2026 en el Este:** ni bancos (Banistmo, Banco General, BAC, Banesco, Global Bank), ni farmacias (Arrocha, Metro, El Javillo), ni tiendas (Conway, Rodelag, Novey, Cochez).
-  - BAC absorbió Multibank y traslada sucursales, pero ninguna del Este: Brisas del Golf, Las Tablas, San Francisco, Santiago Central, Street Mall y Transístmica (Res. SBP 2026-00360). La de Brisas del Golf ya está anotada para el grupo Norte.
+  - BAC absorbió Multibank y traslada sucursales, pero ninguna del Este: Brisas del Golf, Las Tablas, San Francisco, Santiago Central, Street Mall y Transístmica (Res. SBP 2026-00360, según un resumen; el de la corrida Norte del 30 dic pone el traslado de Transístmica en la 2026-00362 y la 00360 como traslados de Multibank en Penonomé, David y Chitré). La de Brisas del Golf ya está anotada para el grupo Norte.
 - **Traspasos de minisúper en la Gaceta Oficial** (venden el negocio, el local no queda libre; sirven como competencia de barrio en el recorrido):
   - «Mini Super Hong No. 1», en Las Garzas de Pacora (calle principal, manzana 3, lote 32);
   - un negocio en la calle 41-A de Tocumen (24 de Diciembre).
@@ -1618,3 +1618,24 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - Galera de 2,586 m² en Juan Díaz.
   - Ofidepósito de Coworkers en Tocumen (4929920), de 228 m² en planta baja + 105 m² de mezanine, a US$2,300.
 - **Sin nada nuevo en rango:** Altos de Tocumen, La Doña, Felipillo, Pacora y Pedregal. No salió ningún aviso «apto para supermercado» ni «ex banco», ni de dueño directo.
+
+## Norte y San Miguelito (corrida del 30 dic, ángulo «para supermercado»)
+
+- **Nuevo A (oportunista, fuera de las olas): Chilibre Centro, 321 m² a US$2,500 (~US$7.8/m²), Rent-A-House PA 27-1732.** Encuentra24 y BienesOnLine repiten los mismos datos. La ficha individual no salió; el enlace es el listado de Rent-A-House de Chilibre.
+  - **Ojo con el tipo:** un resumen cita «Altura de la Bodega 7.5 m» y «piso de 3,000 psi». Puede ser un campo de plantilla del corredor o puede ser una galera. En la llamada, lo primero es preguntar si tiene frente comercial a la calle; si es bodega, se descarta.
+  - Un resumen habla de «un supermercado cerca», sin nombre ni distancia: confirmar la competencia.
+  - El mismo corredor tiene otro local de 104 m² a US$1,000 (Encuentra24 33130352, D). Una sola llamada cubre los dos.
+- **BAC «Transístmica» queda fuera de zona.** Según el resumen de la Res. SBP 2026-00362, BAC traslada la sucursal de la Av. Simón Bolívar con Calle 64 Oeste a un local entre las calles 63 y 64 Oeste desde el 15 jun 2026. Es Bethania/Pueblo Nuevo, no el Norte. El proxy bloquea superbancos.gob.pa.
+- **Villa Zaita Mall tiene como anclas a Super 99 y El Fuerte,** además de Doit Center y La Onda (aviso dk-realty 3741948). Se llenó `competencia` en ese D.
+  - El B dk-realty 238828 (mismo mall, planta baja, US$2,700) no lo tiene porque no reapareció. Llenarlo cuando vuelva a salir.
+- **Point Plaza (ex Multibank Brisas del Golf):** los directorios la ponen en la «Calle Ramal F. Zárate», en Brisas del Golf Occidente. Brisas Mall está en la Calle 29 Norte. No hay fuente que diga que están en la misma cuadra.
+- **Coworkers 9959092 (A, 253 m² a US$3,800):** volvió a salir con la etiqueta «Centros comerciales». Ninguna fuente lo liga a Brisas Mall ni da la planta. Sigue en A, con la duda.
+- **Conconcreto, «Plaza comercial Transístmica»:** Conconcreto solo hizo la estructura y el BIM; el arquitecto es Mallol & Mallol. Siguen sin saberse el tramo, el nombre actual y si se construyó.
+- **Competencia de barrio para el recorrido:** la Gaceta Oficial solo muestra traspasos viejos de minisúper:
+  - Mini Súper Villa Zaita, a la entrada de Villa Zaita (2018);
+  - Mini Súper Qui Yau No. 2, en la calle principal de Alcalde Díaz (2016);
+  - Mini Súper Colinas de Las Cumbres (2022).
+  
+  No salieron minisúper en venta ni cierres de 2026 de bancos, farmacias o tiendas en el Norte.
+- **Nuevo D:** bodega en Chilibre Centro, US$7,500 (32533532).
+- **Sin anuncios nuevos en rango:** Las Cumbres, Alcalde Díaz y Villa Zaita/Gonzalillo. Panama Plaza (33279557) ahora aparece en 2 niveles y sigue descartado.
