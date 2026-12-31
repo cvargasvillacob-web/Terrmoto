@@ -1639,3 +1639,25 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   No salieron minisúper en venta ni cierres de 2026 de bancos, farmacias o tiendas en el Norte.
 - **Nuevo D:** bodega en Chilibre Centro, US$7,500 (32533532).
 - **Sin anuncios nuevos en rango:** Las Cumbres, Alcalde Díaz y Villa Zaita/Gonzalillo. Panama Plaza (33279557) ahora aparece en 2 niveles y sigue descartado.
+
+## Oeste (corrida del 30 dic, ángulo «para supermercado»)
+
+- **Caja de Ahorros Chorrera Centro (cerró el 1 dic 2026):** directorios viejos la ubican en la «Av. Libertador, frente al Parque Feuillet» (otro dice «Vía Principal, frente al Parque Feuillet»). El banco no lo confirma.
+  - Siguen sin salir el tamaño, la planta, si el local es propio o alquilado y si se anuncia. Según la prensa, el banco prevé «aperturas y traslados» en 2027.
+  - **Para el recorrido, Feuillet / Av. Libertador:** en una sola visita se ven la antigua sucursal, el nuevo B de 180 m² y el B de 250 m² de Compreoalquile (Centro/Feuillet, sin precio). Ese B está en la base desde el 19 nov, antes del cierre; no hay fuente que lo ligue al banco.
+- **Nuevo B: 180 m² en planta baja sobre la Av. Libertador (Feuillet) a US$1,500** (listado de Casas24). Probablemente es la pista de Galceb que antes salió sin URL. Preguntar si hay un local contiguo libre para llegar a 220-350 m².
+- **Arraiján Town Center:** los directorios confirman el Super 99 ancla (Waze «Super 99 | Arraiján Town Center», sucursales.net). No hay distancia publicada a Plaza 2.000 ni al Sector 9: medirla en campo. Si es menor de ~700 m, las dos A de Burunga pasan a C.
+- **El Machetazo No. 18:** machetazo.com la lista como «La Chorrera Nueva», sin dirección. Abrió el 13 oct, atiende 24 h y tiene dos niveles de estacionamiento.
+- **Locales de 143 m² «en el edificio Banco Delta» y «al lado de Banco Delta»** (US$1,600 y US$2,600, unos 45 estacionamientos). Banco Delta está desde 2018 en el Edificio Versalles, Calle Principal Central, planta baja (Res. SBP 031-2018). Por eso estarían en el centro y no en la plaza de Guadalupe (inferencia).
+  - No se cargaron: miden menos de 180 m² y no tienen URL individual. Si hay dos contiguos, sumarían ~286 m².
+- **A de 250 m² de Bienes Online (US$4,000):** el anunciante no cuadra. Según un resumen, en Mitula lo publica Breslau Properties, S.A.; la base dice GGI.
+- **Aperturas de 2026 en el Oeste (no hubo cierres):**
+  - Banco Lafise en Uniplaza Costa Verde (mayo);
+  - Super Carnes, tercera sucursal en La Chorrera (competencia);
+  - Caja de Ahorros en Plaza Paseo Arraiján (fecha sin verificar);
+  - Metrocredit, que se mudó dentro de la Av. de las Américas.
+- **Competencia de barrio (traspasos de 2026 en la Gaceta Oficial, sin dirección):**
+  - Mini Super Full Market (Barrio Colón);
+  - Mini Super Yun (Juan D. Arosemena);
+  - un «Mega Super» en Guadalupe (sin fecha).
+- **Sin anuncios nuevos:** Barrio Balboa, El Coco, Guadalupe, Vista Alegre, Nuevo Arraiján, Juan D. Arosemena, Burunga, Cerro Silvestre y Vacamonte. Tampoco salieron avisos «ex banco» ni «antiguo supermercado».
