@@ -1661,3 +1661,25 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - Mini Super Yun (Juan D. Arosemena);
   - un «Mega Super» en Guadalupe (sin fecha).
 - **Sin anuncios nuevos:** Barrio Balboa, El Coco, Guadalupe, Vista Alegre, Nuevo Arraiján, Juan D. Arosemena, Burunga, Cerro Silvestre y Vacamonte. Tampoco salieron avisos «ex banco» ni «antiguo supermercado».
+
+## Este (corrida del 31 dic, ángulo portales secundarios y dueño directo; sustituye al ángulo Justo & Bueno, agotado)
+
+- **Los portales secundarios aportaron poco.**
+  - Casas24 dio un B nuevo y Rent-A-House solo confirmó una republicación.
+  - En MercadoLibre el buscador ignora `site:` y solo devuelve listados sin fichas.
+  - Bienes Online no trajo nada nuevo.
+  - Properati, Lamudi, Nestoria, Point2 y los clasificados de La Prensa y Mi Diario no dieron resultados. Doomos solo repitió su aviso viejo de Las Mañanitas.
+  - Para cubrirlos habría que revisarlos a mano; el buscador web no los indexa bien.
+- **Dueño directo:** ningún aviso del Este dice «trato directo» ni «sin intermediarios».
+- **Mitula etiqueta mal los sectores:** sus páginas de «planta baja» de la provincia mezclan zonas.
+  - Hoy, un 253 m² a US$4,000 que un resumen ponía en Pedregal resultó estar en Obarrio. Se descartó.
+  - Antes pasó con Breslau.
+  - Confirmar con una búsqueda dirigida cualquier dato que venga de un resumen de Mitula.
+- **Local al lado de El Machetazo (24 de Diciembre, 32610627 y su republicación 33328695):** se llenó `competencia`. Ya era C.
+- **Pendientes sin resolver (requieren llamada):**
+  - Plaza Nuevo Tocumen: nadie anuncia el local que dejó la Caja de Ahorros. Solo siguen el de 141 m² a US$2,800 (aviso de marzo de 2026) y el de 190 m² a US$4,650. Preguntar a Proyecta (391-2838) o a la administración (386-7107).
+  - Llano Bonito frente a la Línea 2 (A, 340 m² a US$4,760): el aviso sigue publicado, sin nombre de plaza ni administración.
+  - Breslau 240 m² (A3): sin dirección. Preguntar a Breslau (279-5500).
+- **Plaza por niveles en Altos de Tocumen (sin enlace):** locales de 10 a 154 m² en planta baja y hasta 438 m² en el nivel 2. Solo serviría si hay locales contiguos en planta baja que se puedan unir.
+- **Nuevo B:** 180 m² en el PH Airport Commercial, Las Mañanitas (SR25-1407, listado de Casas24). Sin precio, planta ni contacto. El PH tiene bodegas y el código sugiere un aviso de 2025.
+- **Nuevo D:** galera de 190 m² en Tocumen (32225506).
