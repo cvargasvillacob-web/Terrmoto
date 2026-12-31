@@ -1683,3 +1683,20 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
 - **Plaza por niveles en Altos de Tocumen (sin enlace):** locales de 10 a 154 m² en planta baja y hasta 438 m² en el nivel 2. Solo serviría si hay locales contiguos en planta baja que se puedan unir.
 - **Nuevo B:** 180 m² en el PH Airport Commercial, Las Mañanitas (SR25-1407, listado de Casas24). Sin precio, planta ni contacto. El PH tiene bodegas y el código sugiere un aviso de 2025.
 - **Nuevo D:** galera de 190 m² en Tocumen (32225506).
+
+## Norte y San Miguelito (corrida del 31 dic, barrios sin cubrir + pendientes; sustituye al ángulo Justo & Bueno, agotado)
+
+- **Plaza del Lago (Ciudad del Lago, Las Cumbres): el espacio de 3,058 m² parece ofrecerse por partes.** Es esquinero, con doble entrada y 40 estacionamientos (Encuentra24 31152710).
+  - El listado de Mitula de Las Cumbres pone bajo el mismo aviso tres opciones: un «espacio frontal dividido» de 250 m² a US$4,000 con 6 estacionamientos, 422 m² a US$6,330 y unidades de 240 m² a US$3,600 («US$15 por m²»).
+  - Se cargó como B con área y precio vacíos, porque las cifras no cuadran entre sí. Si se confirma el de 250 m² (~US$16/m²), pasa a A.
+  - **Hipótesis (sin confirmar):** el A3 «Locales de 120 m² y 240 m² a $15/m² (Breslau Properties)», que Mitula etiqueta en la 24 de Diciembre, podría ser esta misma oferta de Plaza del Lago. Mitula mezcla sectores y las cifras coinciden (240 m², US$15/m², US$3,600). Una llamada a Breslau (279-5500) lo resuelve.
+  - Preguntas para la administración de la plaza (UNESA, plazadellago.net): qué negocio ocupaba el espacio, si se alquila por partes y si hay un supermercado Xtra en la plaza (está anotado como duda).
+- **Villa Zaita Mall:** el B dk-realty 238828 pasa a C. Super 99 es ancla del mismo mall (aviso dk-realty 3741948), y según Coworkers 3889688 llega además el almacén Campeón a la planta alta. No conviene buscar más en ese mall.
+- **Chilibre, PA 27-1732 (A):** Rent-A-House lo describe en «una plaza con mucho tránsito peatonal». Un resumen da 321.12 m² a US$2,500 en Encuentra24 («MMC-27-1732»), sin enlace propio. Hoy no se repitió lo de «altura de bodega». Sigue en A: lo primero al llamar es preguntar si es local o bodega.
+- **Plaza La Villa (A1):** sigue sin ficha individual de Galceb. La página 868184 mezcla avisos y pone US$3,200 y US$4,470 en entradas distintas. Es una A con datos débiles: hay que pedirle a Galceb (830-5860) el código del aviso.
+- **Coworkers 9959092 (A):** sin plaza ni planta. Un resumen da a la ficha de Brisas Mall 117 m² construidos y 253 m² en total, así que la coincidencia de los 253 m² no prueba que sea el mismo local.
+- **Barrios:**
+  - Con resultado: Ciudad del Lago (el B nuevo), Villa Grecia (galera, D), La Cabima (solo reapareció Plaza Nueva) y Los Andes 2 (168.8 m² dentro de Los Andes Mall, D).
+  - Sin resultado: Altos de Las Cumbres, Tinajitas, Cerro Cocobolo, San Vicente, Santa Marta, Milla 7 a 9, Torrijos Carter, San Isidro y Belisario Porras.
+  - En esos barrios rinde más una visita en carro que los portales. Para las consultas, añadir «San Miguelito» o «Panamá Norte»: «San Isidro» trae Lima y «Santa Marta», Colombia.
+- **Nuevos D:** Los Andes Mall, 168.8 m² a US$3,038 (33311049), y una galera de ~2,900 m² en Villa Grecia a US$8,000 (33009391 / 33069627).
