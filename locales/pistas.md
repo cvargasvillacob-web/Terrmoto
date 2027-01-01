@@ -1700,3 +1700,28 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - Sin resultado: Altos de Las Cumbres, Tinajitas, Cerro Cocobolo, San Vicente, Santa Marta, Milla 7 a 9, Torrijos Carter, San Isidro y Belisario Porras.
   - En esos barrios rinde más una visita en carro que los portales. Para las consultas, añadir «San Miguelito» o «Panamá Norte»: «San Isidro» trae Lima y «Santa Marta», Colombia.
 - **Nuevos D:** Los Andes Mall, 168.8 m² a US$3,038 (33311049), y una galera de ~2,900 m² en Villa Grecia a US$8,000 (33009391 / 33069627).
+
+## Oeste (corrida del 31 dic, barrios y vías sin cubrir + pendientes; sustituye al ángulo Justo & Bueno, agotado)
+
+- **250 m² en Feuillet: una sola llamada.**
+  - El B de Compreoalquile está en Feuillet, con 250 m², 1 baño y 7 estacionamientos; el precio no aparece.
+  - Coincide en todo con el A de GGI/Breslau «250MTS (DMFS)» a US$4,000, así que probablemente es el mismo local (inferencia).
+  - Según un resumen, el aviso del A dice «cerca del Xtra», sin distancia. Si en el recorrido resulta estar a menos de ~700 m, pasa a C.
+- **Antigua Caja de Ahorros Chorrera Centro:** Waze la llama «Caja de Ahorros | Parque Feuillet, Sucursal Nº 1». Todavía nadie la ofrece en alquiler y no se sabe el tamaño. La visita a Feuillet cubre esto y el punto anterior.
+- **Edificio de Banco Delta (Edificio Versalles, Calle Principal Central):**
+  - Un aviso de US$1,600 ofrece unidades de 143, 65 y 57 m². Si son contiguas, sumarían ~265 m² (inferencia): preguntarlo al anunciante.
+  - El de US$2,600 («al lado de Banco Delta, cerca del Ministerio de Educación», 143 m²) es el mismo que Encuentra24 «26jack7712» y Slideprop «Chorrera YD» (29 ago 2026).
+  - No se cargaron: miden menos de 180 m² y no tienen enlace propio.
+- **Plaza Paseo de Gracia (parada Loma Bonita 2, Panamericana):** tiene 23 locales de ~92 a 343 m² en dos plantas con ascensor (SlideShare, probablemente viejo). Sin administración localizable. En el recorrido, buscar el letrero y preguntar qué unidades están en planta baja.
+- **Nuevo D:** 290 m² en Barrio Colón a US$8,700 (~US$30/m², listado de iCasas). Es exactamente el doble del precio del B de 290 m² a US$4,350 de iCasas Arraiján; puede ser un error del resumen o del portal.
+- **Por confirmar:**
+  - Los US$1,200 de Aldalay (Casas24): el resumen no los liga a esa unidad.
+  - El precio de Plaza 2.000: US$2,250 o US$3,500 + ITBMS.
+  - El barrio del A de Bienes Online.
+- **Sin resultados:**
+  - Los Guayacanes y Hato Montaña.
+  - Pueblo Nuevo: solo salió el de la capital.
+  - Potrero Grande: solo lotes y Airbnb.
+  - Santa Clara y la Carretera Vieja de Arraiján: solo locales de 165 m² y de 57-65 m² en Town Center.
+  - Loma Cová y Vista Alegre centro: solo Westland Mall, que tiene un local de 293.67 m² en planta baja, pero es un mall grande.
+  - Ningún aviso de dueño directo.
