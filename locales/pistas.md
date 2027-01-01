@@ -1725,3 +1725,20 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - Santa Clara y la Carretera Vieja de Arraiján: solo locales de 165 m² y de 57-65 m² en Town Center.
   - Loma Cová y Vista Alegre centro: solo Westland Mall, que tiene un local de 293.67 m² en planta baja, pero es un mall grande.
   - Ningún aviso de dueño directo.
+
+## Este (corrida del 1 ene, ángulo plazas nuevas / anuncios recientes)
+
+- **No hay anuncios en rango con fecha de diciembre de 2026.** Los portales republican los mismos avisos. El único fechado en diciembre fue una galera de 746 m² en Pacora (16/12/2026), que ya estaba como D. No salieron plazas con «apertura 2027» ni avisos de dueño directo.
+- **GGI en la 24 de Diciembre: una sola llamada (236-3785).**
+  - Cubre los tres Kaf (241, 289 y 336 m²) y quizá el «ALQUILER LOCAL 1000M2 EN LA 24 DICIEMBRE PLAZA COMERCIAL», que tiene el mismo estilo de título (sin confirmar).
+  - Compreoalquile lista los Kaf de 289 y 336 m² en su página «Locales comerciales hasta 5 años en Tocumen». La plaza tendría 5 años o menos (inferencia).
+  - Expensas del Kaf 241: los US$1,500 anotados el 29 dic probablemente son del local de 1,000 m². Al Kaf le corresponden los US$541.
+- **Plaza Las Palmeras, Juan Díaz (C, 32409450):** locales nuevos de dos plantas (aviso del 06/09/2026) con 288 m² por planta, a US$2,000 por los 576 m². Preguntar si alquilan solo la planta baja: 288 m² es el área ideal.
+- **Pedregal, Iverpa 9995370 (A):** Iverpa sigue diciendo planta baja y Cari Casas, planta alta. Siguen sin dirección. Planta y dirección son lo primero en la llamada.
+- **Pacora 33071652 (B, 15/10/2026):** otro resumen describe los espacios de 176 y 42 m² como «dos galeras de doble altura pensadas como bodega», aunque no lo liga al enlace. Si se confirma, pasa a D.
+- **Local al lado de El Machetazo (C):** precio en conflicto, US$6,500 o US$6,300. El edificio es del año 2000.
+- **Nuevo B:** Encuentra24 33361696, «Local Comercial en Alquiler en Juan Diaz. 27-2930.», solo con título. Abrir el aviso antes de llamar.
+- **Nuevos D (18):**
+  - Galeras y bodegas en Tocumen, Las Mañanitas, Pacora y Juan Díaz.
+  - Una galera de 748 m² y un terreno en la 24 de Diciembre.
+  - Dos locales chicos: 164 m² en dos plantas en Las Mañanitas (Sansón Díaz 2635565) y 128 m² en Juan Díaz.
