@@ -1742,3 +1742,17 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - Galeras y bodegas en Tocumen, Las Mañanitas, Pacora y Juan Díaz.
   - Una galera de 748 m² y un terreno en la 24 de Diciembre.
   - Dos locales chicos: 164 m² en dos plantas en Las Mañanitas (Sansón Díaz 2635565) y 128 m² en Juan Díaz.
+
+## Norte y San Miguelito (corrida del 1 ene, anuncios recientes + Plaza del Lago)
+
+- **Plaza del Lago tiene un Súper Xtra dentro (confirmado).** Lo dicen Infoguía («Súper Xtra Las Cumbres», Vía Panamá Norte con Boulevard El Lago), la página de sucursales de superxtra.com («El Lago, Plaza del Lago»), Uber Eats y el directorio de la propia plaza.
+  - Se llenó `competencia` en los cinco registros de la plaza. Pasan de B a C: E24 28853594, la página de plazadellago.net y la opción de 250 m² del listado de Mitula. Los dos de 3,058 m² (31152710 y 33381193) siguen en D por tamaño.
+  - Ninguna fuente fecha la sucursal en 2026. Confirmar que sigue abierta.
+  - El espacio de 3,058 m² (esquina, 40 estacionamientos) tiene tamaño de supermercado. Preguntar a UNESA (302-7238 / 302-7239, plazadellago@unesa.com) qué negocio lo ocupaba. Si el Xtra se mudó o cerró, cambia la competencia de toda la plaza.
+  - El B de 260 m² en Ciudad del Lago no lleva `competencia`: ninguna fuente lo ubica dentro de la plaza.
+- **Corrección a la hipótesis del 31 dic:** las opciones de 250 m² a US$4,000 y 422 m² a US$6,330 probablemente no son de Plaza del Lago.
+  - La frase «espacio frontal dividido» sale en páginas de Mitula de toda la provincia.
+  - Un resumen describe un local de 422 m² en dos pisos, ex Turbo Cash de Plaza Mirage (Ricardo J. Alfaro), «disponible a partir de enero de 2027». 422 m² a US$15/m² dan exactamente US$6,330.
+  - Queda fuera de zona. Sin confirmar.
+- **A3 de Breslau (240 m² a US$15/m²):** ninguna fuente lo liga a Plaza del Lago; sigue en A3. Un resumen atribuye a Breslau unas bodegas en Milla 9 / Princesa de Gales (Las Cumbres), sin enlace. Al llamar (279-5500), preguntar primero dónde está el local de 240 m².
+- **Sin anuncios recientes en rango:** nada con «a estrenar», «entrega inmediata» o «enero 2027» en Las Cumbres, Alcalde Díaz, Villa Zaita, Gonzalillo, Los Andes, Villa Lucre ni Brisas del Golf. No hay plazas con «próxima apertura 2027» en la Transístmica ni avisos de dueño directo. Lo más reciente fue Plaza Milla 8 (130 m², 05/09/2026).
