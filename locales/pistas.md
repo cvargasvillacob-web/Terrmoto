@@ -1795,3 +1795,29 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
 - **Nuevo B, E24 33116791 («Alquiler de local comercial en Juan Díaz»):** el slug dice «los-pueblos». Si está en el C.C. Los Pueblos o en Crystal Plaza, pasa a C por competencia.
 - **Posible Súper 99 dentro del C.C. La Doña (Infoguía):** afecta al B de 273 m² y al C de la fachada de 300 m². Hay que confirmarlo con la administración (295-9345, según Infoguía). Por ahora solo va como duda en `notas`.
 - **En el recorrido por Las Mañanitas:** medir la distancia del Super 99 Mañanitas y del Xtra de Monterrico a Plaza Las Mañanitas (C), Silver Plaza, Metro City, el esquinero y el local de 255 m² (todos B).
+
+## Norte y San Miguelito (corrida del 2 ene, «para supermercado»: zonas sin cadena)
+
+- **Sucursales de cadena que salieron hoy en el Norte.** Son adicionales a Xtra en Plaza del Lago, Super 99 y El Fuerte en Villa Zaita Mall y Riba Smith frente a Kennedy Golf Plaza.
+  - **Super 99 La Cabima (Alcalde Díaz):** Acodeco mar 2023 y Foursquare, sin dirección.
+  - **Super 99 Los Andes Mall:** confirmado en Panama50 y super99.com. Puede haber además un «Super 99 Los Andes» aparte.
+  - **El Fuerte Villa Zaita:** sobre la Transístmica, tel. 280-7500 (Infoguía).
+  - **Maxi Feria Xtra Chilibre:** Telemetro, 28 ene 2026, y Vale General. Sin dirección.
+  - **Xtra Los Andes:** Vale General.
+  - **Xtra Pan de Azúcar y Xtra Ojo de Agua (San Miguelito), y Rey Villa Lucre:** Acodeco.
+  - **Súper Xtra «Transístmica», 14310 Av. Ramón Arias:** solo un directorio de usuarios (Expat Exchange), sin confirmar. Si existe, queda cerca del B de 500 m² en la Av. Ramón Arias (Alcalde Díaz).
+  - **No salieron** Romero, Riba Smith (fuera de Kennedy), Super Carnes ni El Machetazo. Según Panama50 tampoco hay Super 99 en Las Cumbres.
+  - **Super Centro El Lago:** supermercado independiente grande sobre la Transístmica, en Las Cumbres y Alcalde Díaz (399-0211/0212 y 231-1196, según Infoguía). No es de cadena, pero es competencia de barrio.
+- **Zonas blancas (inferencia, sin distancias medidas):**
+  - **Sin cadena en las fuentes:** Altos de Las Cumbres, Cerro Cocobolo, La Esperanza, Lucha Franco, Sonsonate, Agua Buena, Caimitillo, Pedernal y Villa Grecia.
+  - **Dependen de dónde esté el Xtra de Chilibre:** Chilibre Centro, Nuevo Chilibre, San Vicente y Las Palmitas.
+  - **No son blancas:** La Cabima, Los Andes, Villa Zaita, Ciudad del Lago y Villa Lucre.
+  - **Sin anuncios en rango en las zonas blancas,** salvo Pedernal y Las Palmitas (ver abajo).
+- **Nuevos B:**
+  - **Rent-A-House PA 25-7363, Pedernal (Chilibre):** 300 m² a US$1,400, clasificado como «Comercial (Edificio)» y a 150 m de la vía. Puede ser una galera, y el código «25-» sugiere un aviso viejo.
+  - **Transístmica a la altura de Las Palmitas (Chilibre):** locales de 109 a 328 m², de Grupo D&K Realty según un resumen (BienesOnLine). Los B/.1,635 citados equivalen a 109 m² × US$15; 328 m² a esa tarifa darían ~US$4,920 (cálculo propio).
+- **Nuevo C:** 800 m² a US$1,800 en Las Cumbres / La Cabima, frente a un McDonald's y una Delta («apto para taller u oficinas»).
+- **Nuevos D:** 4 galeras en Villa Grecia. Dos son la de 2,900 m² (E24 33009391) repetida y dos son otra («amplia galera», E24 33174318 / 10518610).
+- **Plaza La Villa (A1): sin resolver.** La búsqueda extendida solo devuelve el listado de iCasas de Las Cumbres («bella vistta, PLAZA LA VILLA, SOBRE LA CALLE PRINCIPAL», US$3,200). Plaza Las Cumbres, en la Boyd Roosevelt, es otra plaza. Solo lo resuelve pedirle a Galceb (830-5860) el código del aviso.
+- **Chilibre Centro, PA 27-1732 (A):** en Encuentra24 sale como «27GC1732» (Rent A House Balboa), con 11 a 14 días publicado. Tipo y planta siguen sin confirmar. Si el Maxi Feria Xtra Chilibre queda en la misma plaza o a menos de unos 700 m, pasa a C.
+- **Aviso de Mitula fuera de zona:** «3 locales de 137, 180 y 314 m² a US$20/m² en SMOP», que Mitula pone en Chilibre, está en SMOP71 (Santa María Business District). No se cargó.

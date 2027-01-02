@@ -1,8 +1,8 @@
 *Locales para supermercado de 250 m²*
 Reporte del 2 ene 2027
 
-En seguimiento: 301 anuncios (32 A · 203 B · 66 C)
-Nuevos en las últimas 24 horas: 3
+En seguimiento: 304 anuncios (32 A · 205 B · 67 C)
+Nuevos en las últimas 24 horas: 6
 
 *Prioridad A: llamar primero (32)*
 1. Las Cumbres — Local en Plaza La Villa, Las Cumbres, 400 m2 sobre la calle principal
@@ -102,7 +102,10 @@ Nuevos en las últimas 24 horas: 3
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (3)*
+*Otros nuevos, con datos por confirmar (6)*
+• Chilibre (Pedernal) — RAH - Comercial (Edificio) en Alquiler, Pedernal, Panama, RAH: PA 25-…
+   300 m² · US$1,400/mes · US$4.7/m² · NUEVO
+   https://rentahouse.com.pa/comercial_en_alquiler_en_chilibre_en_pedernal_rah-25-7363.html
 • La Chorrera — ALQUILER LOCAL COMERCIAL LA CHORRERA, 290 mt2 (título según el resume…
    290 m² · NUEVO
    https://panama.slideprop.com/alquiler/local/panama-oeste/la-chorrera
@@ -112,5 +115,11 @@ Nuevos en las últimas 24 horas: 3
 • Juan Díaz — ALQUILER DE LOCAL COMERCIAL EN JUAN DIAZ
    datos por confirmar · NUEVO
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/alquiler-de-local-comercial-en-juan-diaz-los-pueblos/33116791
+• Chilibre (Las Palmitas) — Locales comerciales en alquiler en Chilibre, sobre la carretera Trans…
+   datos por confirmar · NUEVO
+   https://www.bienesonline.com.pa/inmuebles/compra-venta/panama/chilibre
+• Las Cumbres (La Cabima) — ALQUILO LOCAL EN LAS CUMBRES/LA CABIMA 800m2 - US$1,800 USD
+   800 m² · US$1,800/mes · US$2.2/m² · NUEVO
+   https://myminmobiliariamonteria.com/local-alquiler-las-cumbres-las-cumbres/9964779
 
 _Datos tomados del buscador web: confirmar área, precio y vigencia al llamar._
