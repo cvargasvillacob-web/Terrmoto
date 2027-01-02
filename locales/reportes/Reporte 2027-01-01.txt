@@ -1,8 +1,8 @@
 *Locales para supermercado de 250 m²*
 Reporte del 1 ene 2027
 
-En seguimiento: 299 anuncios (32 A · 201 B · 66 C)
-Nuevos en las últimas 24 horas: 1
+En seguimiento: 301 anuncios (32 A · 203 B · 66 C)
+Nuevos en las últimas 24 horas: 3
 
 *Prioridad A: llamar primero (32)*
 1. Las Cumbres — Local en Plaza La Villa, Las Cumbres, 400 m2 sobre la calle principal
@@ -102,7 +102,13 @@ Nuevos en las últimas 24 horas: 1
    307 m² · US$4,928/mes · US$16.1/m²
    https://www.icasas.com.pa/alquiler/locales/san-miguelito
 
-*Otros nuevos, con datos por confirmar (1)*
+*Otros nuevos, con datos por confirmar (3)*
+• La Chorrera — ALQUILER LOCAL COMERCIAL LA CHORRERA, 290 mt2 (título según el resume…
+   290 m² · NUEVO
+   https://panama.slideprop.com/alquiler/local/panama-oeste/la-chorrera
+• Arraiján — Central Plaza, Arraiján: 28 locales en planta baja de 50 a 227 m² (tí…
+   datos por confirmar · NUEVO
+   https://panama.slideprop.com/alquiler/local/panama-oeste/arraijan
 • Juan Díaz — Local Comercial en Alquiler en Juan Diaz. 27-2930.
    datos por confirmar · NUEVO
    https://www.encuentra24.com/panama-en/real-estate-for-rent-comercial/local-comercial-en-alquiler-en-juan-diaz-27-2930/33361696

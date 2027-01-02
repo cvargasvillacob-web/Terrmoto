@@ -1756,3 +1756,19 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
   - Queda fuera de zona. Sin confirmar.
 - **A3 de Breslau (240 m² a US$15/m²):** ninguna fuente lo liga a Plaza del Lago; sigue en A3. Un resumen atribuye a Breslau unas bodegas en Milla 9 / Princesa de Gales (Las Cumbres), sin enlace. Al llamar (279-5500), preguntar primero dónde está el local de 240 m².
 - **Sin anuncios recientes en rango:** nada con «a estrenar», «entrega inmediata» o «enero 2027» en Las Cumbres, Alcalde Díaz, Villa Zaita, Gonzalillo, Los Andes, Villa Lucre ni Brisas del Golf. No hay plazas con «próxima apertura 2027» en la Transístmica ni avisos de dueño directo. Lo más reciente fue Plaza Milla 8 (130 m², 05/09/2026).
+
+## Oeste (corrida del 1 ene, anuncios recientes + Burunga)
+
+- **Plaza 2.000, Burunga (A):** hoy todos los resultados dan **US$2,250** (Mitula, iCasas). Los US$3,500 + ITBMS no han vuelto a salir desde el 20 nov. En la base sigue US$3,500 porque no se sobrescriben campos llenos; el dato nuevo quedó en `notas`. Con cualquiera de los dos precios sigue en A.
+  - Según un resumen, la anuncia C&M Bienes Raíces en Mitula. Tiene varias unidades «en la zona de Plaza 2000», de ~50 a 225 m² y de US$580 a US$2,250; una de ellas es de 57.92 m² en «Sector 9, Burunga».
+  - **Sector 9 (A, 222.49 m²):** un resumen lo pone «en la Plaza 2000, US$2,200». Lo más probable es que sea la misma plaza, pero el dato viene de Mitula, que también usa «Sector 9» para la Vía Juan D. Arosemena y para Westland Mall.
+  - Sin dirección: ningún directorio registra una «Plaza 2000»; en «La 2000» solo aparece el Arraiján Town Center, con el Súper 99 dentro (ANPanamá 2023). Tampoco hay distancia publicada. Ninguna de las dos A lleva `competencia`.
+- **Central Plaza (nuevo B):** 28 locales en planta baja, de 50 a 227 m² (Slideprop Arraiján). Precio en conflicto: «desde US$20/m²» o US$1,800 por 72 m².
+  - Slideprop la ubica en Vista Alegre e iCasas en Cocolí. El rango de tamaños y el texto de los estacionamientos coinciden con Plaza 2.000, así que puede ser la misma plaza (inferencia).
+- **Plaza Arraiján (Proyecta) sería La Marquesa:** Titán abrió en La Marquesa Plaza en oct 2022 (RC Group), y Plaza Arraiján figura con Xtra y Titán como anclas. Sin confirmar. Una llamada a Proyecta (391-2838) lo resuelve. Los registros de La Marquesa ya están en C.
+- **Plaza Vista Alegre tiene un Súper Xtra** (Telemetro, Panamá América). Se llenó `competencia` en el D 32826022. El B 33129598 de la misma plaza pasa a C cuando reaparezca.
+- **Veral 375 m² (A, Barrio Balboa):** probablemente es el mismo que «La Chorrera Guadalupe (DR), 375 mt2» de Slideprop (Mitula, 16 ago 2026). Hay que preguntar en qué barrio está.
+- **Taller de 250 m² (B, E24 33288989):** está en Guadalupe, Calle 103-6.
+- **Recorrido por La 2000:** en una sola visita se resuelven la distancia del Super 99 del Town Center a Plaza 2.000 y al Sector 9, y dónde quedan Plaza 2.000 y Central Plaza.
+- **Nuevo B:** «ALQUILER LOCAL COMERCIAL LA CHORRERA, 290 mt2» (Slideprop), sin precio, barrio ni planta. Puede ser el mismo que el D de 290 m² de Barrio Colón o el B de 290 m² de iCasas Arraiján.
+- **Sin anuncios recientes en rango:** ninguno con fecha de diciembre ni «enero 2027» en el Oeste. Solo reapareció la plaza en obra de Nuevo Arraiján (Compreoalquile 50112881), con unidades de 106 m².
