@@ -1772,3 +1772,26 @@ No entró ningún anuncio nuevo. Volvieron a salir 22 conocidos, solo con notas 
 - **Recorrido por La 2000:** en una sola visita se resuelven la distancia del Super 99 del Town Center a Plaza 2.000 y al Sector 9, y dónde quedan Plaza 2.000 y Central Plaza.
 - **Nuevo B:** «ALQUILER LOCAL COMERCIAL LA CHORRERA, 290 mt2» (Slideprop), sin precio, barrio ni planta. Puede ser el mismo que el D de 290 m² de Barrio Colón o el B de 290 m² de iCasas Arraiján.
 - **Sin anuncios recientes en rango:** ninguno con fecha de diciembre ni «enero 2027» en el Oeste. Solo reapareció la plaza en obra de Nuevo Arraiján (Compreoalquile 50112881), con unidades de 106 m².
+
+## Este (corrida del 2 ene, «para supermercado»: zonas sin cadena)
+
+- **Sucursales de cadena que salieron hoy en el Este.** Son adicionales a las ya conocidas: Megamall, Hiper Rey de La 25, C.C. Pacora, El Machetazo y El Fuerte en la 24 de Diciembre, Costa Sur y Los Pueblos. Las fuentes se contradicen en varias direcciones.
+  - **Super 99 Mañanitas:** Infoguía da la Av. José María Torrijos, Panama50 «C. Parque de Alicante Principal» y Moovit la Calle 16B de Tocumen.
+  - **Super 99 Plaza Tocumen:** sale en la encuesta de Acodeco de ene 2024. Infoguía pone además un Súper 99 en el C.C. La Doña (Panamericana), que puede ser otra sucursal o un dato viejo.
+  - **Super 99 Pedregal:** sale en Acodeco 2024. Estaría en el C.C. El Parador, sobre la Av. Domingo Díaz, según una lista de puntos de pago de 2021.
+  - **Xtra 24 de Diciembre:** en el centro comercial de la Urb. Monterrico, sobre la Vía Panamericana (Acodeco 2024 y puntos de pago).
+  - **Feria Xtra Mañanitas:** Telemetro la menciona en ene 2026, sin dirección.
+  - **Super 99 Las Garzas (Pacora):** Panamá América la reportó en construcción hacia may 2025, con apertura prevista en 12 meses. No hay confirmación de que haya abierto.
+  - No salieron sucursales de Romero, Riba Smith ni Super Carnes en estas zonas.
+- **Zonas blancas (inferencia: el geocodificador sigue bloqueado y no se midieron distancias):**
+  - **Sin ninguna cadena en las fuentes:** Altos de Tocumen, Ciudad Belén, Cabuya, San Antonio de Pacora, la entrada de Cerro Azul, Villa Catalina y San Cristóbal.
+  - **Las Garzas:** es blanca solo si el Super 99 no abrió. Puede ser el mismo anteproyecto de plaza anotado el 25 dic.
+  - **Dejan de ser blancas:** Las Mañanitas interior, el centro de la 24 de Diciembre, el centro de Pacora y Pedregal.
+  - **Sin anuncios en las zonas blancas:** hoy en esos barrios solo salieron galeras y ofibodegas, nada en rango. Tanara y Chepo no se buscaron por separado.
+- **A de Las Mañanitas (32519383, Parque Logístico San Carlos):** casi seguro es una nave. Los listados describen el parque como «galeras de estándar internacional», con unidades de 53 a 2,879 m², y nadie menciona vitrina ni frente a la vía.
+  - `tipo` sigue en «local», así que no sale de A hasta que el anunciante lo confirme o se decida bajarlo.
+  - No llamarlo primero.
+- **B 33361696 de Juan Díaz («27-2930»): resuelto.** Es un local de 78 m² en el PH Viva Plaza, frente a Plaza Los Pueblos, a US$2,100 (Rent-A-House). Pasa a D por área; las dos republicaciones (33139022 y 33158277) entraron como D.
+- **Nuevo B, E24 33116791 («Alquiler de local comercial en Juan Díaz»):** el slug dice «los-pueblos». Si está en el C.C. Los Pueblos o en Crystal Plaza, pasa a C por competencia.
+- **Posible Súper 99 dentro del C.C. La Doña (Infoguía):** afecta al B de 273 m² y al C de la fachada de 300 m². Hay que confirmarlo con la administración (295-9345, según Infoguía). Por ahora solo va como duda en `notas`.
+- **En el recorrido por Las Mañanitas:** medir la distancia del Super 99 Mañanitas y del Xtra de Monterrico a Plaza Las Mañanitas (C), Silver Plaza, Metro City, el esquinero y el local de 255 m² (todos B).
